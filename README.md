@@ -1,6 +1,6 @@
 ## Welcome to GitHub Pages
 
-### [About me](https://about.html)
+### [About me](https://polaris000.github.io/about.html)
 ### [Projects](https://github.com/Polaris000/polaris000.github.io/edit/master/projects.html)
 ### [Achievements](https://github.com/Polaris000/polaris000.github.io/edit/master/achievements.html)
 
