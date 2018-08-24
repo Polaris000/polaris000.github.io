@@ -1,14 +1,6 @@
-## Welcome to GitHub Pages  
+---
+# Feel free to add content and custom Front Matter to this file.
+# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
-### [About me](https://polaris000.github.io/about.html)  
-### [Projects](https://github.com/Polaris000/polaris000.github.io/edit/master/projects.html)  
-### [Achievements](https://github.com/Polaris000/polaris000.github.io/edit/master/achievements.html)  
-
-You can use the [editor on GitHub](https://github.com/Polaris000/polaris000.github.io/edit/master/README.md) to maintain and preview the content for your website in Markdown files.
-  
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
-  
-
-**Bold** and _Italic_ and `Code` text  
-
-[Link](url) and ![Image](src)  
+layout: home
+---
