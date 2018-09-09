@@ -1,26 +1,18 @@
 ---
 layout: post
-title:  "Welcome to Jekyll!"
+title:  "My First Post"
 date:   2018-08-24 13:29:30 +0530
 categories: jekyll update
 comments: true
 ---
-You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
 
-To add new posts, simply add a file in the `_posts` directory that follows the convention `YYYY-MM-DD-name-of-post.ext` and includes the necessary front matter. Take a look at the source for this post to get an idea about how it works.
+I started this blog mainly to share information and help others. Along with that, this blog also works as a diary which I can glance through in the future.
 
-Jekyll also offers powerful support for code snippets:
+Computer science is a very vast field and its only going to get more complex. I am currently trying to explore as much of computer science as I can so that I can make a well-informed and responsible choice when the time comes to choose what I'd like to do for the rest of my life.
 
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, #{name}"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
+Thus, the content of the blog posts will vary from topics ranging from machine learning to discrete mathematics and from digital design to web development. 
+The posts will not be in any particular order and will just be about what I am currently learning or something which I found interesting.
 
-Check out the [Jekyll docs][jekyll-docs] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll Talk][jekyll-talk].
+Of course, this is my first time blogging and I'd love to gain a lot of experience, both in terms of the topics that I talk about as well writing content in general.
 
-[jekyll-docs]: https://jekyllrb.com/docs/home
-[jekyll-gh]:   https://github.com/jekyll/jekyll
-[jekyll-talk]: https://talk.jekyllrb.com/
+Hopefully, this blog will also serve as a motivation to continue learning and exploring computer science and so that I can end up meeting the highest expectations I have of myself!
