@@ -19,4 +19,4 @@ anti
 asymm
 equivalence
 
-Applications
+Application
