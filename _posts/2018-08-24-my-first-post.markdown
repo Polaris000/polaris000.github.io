@@ -4,6 +4,7 @@ title:  "My First Post"
 date:   2018-08-24 13:29:30 +0530
 categories: jekyll update
 comments: true
+permalink: "/first_post"
 ---
 
 I started this blog mainly to share information and help others. Along with that, this blog also works as a diary which I can glance through in the future.
