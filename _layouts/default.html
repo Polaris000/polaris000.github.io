@@ -4,13 +4,20 @@
 
 <head>
 
+    <script type="text/javascript">
+        window.onerror = function(message, url, lineNumber) {  
+            // code to execute on an error  
+            return true; // prevents browser error messages  
+        };
+    </script> 
+
     <link rel="shortcut icon" href="/images/favicon.png" type="image/x-icon">
     <link rel="icon" href="/images/favicon.png" type="image/x-icon">
     
 
     <script type="text/javascript" 
      
-    src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS-MML_CHTML">
+    src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_HTML" type="text/javascript">
             MathJax.Hub.Config({
                 config: ["MMLorHTML.js"],
                 extensions: ["tex2jax.js","TeX/AMSmath.js","TeX/AMSsymbols.js"],
