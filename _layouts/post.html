@@ -10,16 +10,43 @@ layout: default
     <p class="post-meta">
       <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
         {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        {{ page.date | date: date_format }}
+        {{ page.date | date: date_format }}   &nbsp|&nbsp
+
+        {% assign words = content | number_of_words %}
+        {{ words | append: " words" }}   &nbsp|&nbsp
+        {% if words < 360 %}
+          1 min read
+        {% else %}
+        {{ words | divided_by:180 }} mins read
+        {% endif %}
       </time>
       {%- if page.author -%}
         • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
       {%- endif -%}</p>
+<!-- 
+      {% capture words %}
+      {{ page.content | number_of_words | minus: 250 }}
+      {% endcapture %}
+      {% unless words contains "-" %}
+        {{ words | plus: 250 | append: " words" }}
+      {% endunless %}
+
+      {% capture words %}
+      {{ page.content | number_of_words | minus: 250 }}
+      {% endcapture %}
+      {% unless words contains "-" %}
+        {{ words | plus: 250 | divided_by: 180 | append: " minute read" }}
+      {% endunless %} -->
+
+        
   </header>
 
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
   </div>
+
+
+
 
   {%- if site.disqus.shortname -%}
     {%- include disqus_comments.html -%}
