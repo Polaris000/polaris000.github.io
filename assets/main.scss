@@ -80,7 +80,7 @@ h1, h2, h3, h4, h5, h6 {
  * Links
  */
 a {
-  color: black;
+  color: white;
   text-decoration: none; }
   a:visited {
     color: darkgray; }
@@ -273,7 +273,8 @@ table {
 .site-footer {
   border-top: 1px solid #e8e8e8;
   padding: 30px 0;
-  background-color: #0c0c0c; }
+  background-color: #0c0c0c; 
+  color: white;}
 
 .footer-heading {
   font-size: 20px;
