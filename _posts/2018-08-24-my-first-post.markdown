@@ -3,7 +3,7 @@ layout: post
 title:  "My First Post"
 date:   2018-08-24 13:29:30 +0530
 categories: jekyll update
-comments: true
+comments: false
 permalink: "/first_post"
 ---
 
