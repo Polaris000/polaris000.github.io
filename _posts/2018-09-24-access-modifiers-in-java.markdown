@@ -84,7 +84,7 @@ class Test
 ```
 The output:
 ```bash
-$java Test
+$ java Test
 0
 ```
 
@@ -140,8 +140,8 @@ class Example
 }
 ```
 ```bash
-:~$javac Example.java
-:~$java Example
+:~$ javac Example.java
+:~$ java Example
 	3
 
 ```
@@ -262,6 +262,7 @@ This keyword also supports **inheritance**.
 
 ![](/images/java-access-modifier-list.jpg)  
 
+$ \\ $
 ![](/images/java-access-modifier-applicable.png)
 
-With this, I end this post. I hope I was clear and accurate in my explanation. 
+I end this post here. I hope I was clear and accurate in my explanation. 

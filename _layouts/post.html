@@ -23,29 +23,12 @@ layout: default
       {%- if page.author -%}
         • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
       {%- endif -%}</p>
-<!-- 
-      {% capture words %}
-      {{ page.content | number_of_words | minus: 250 }}
-      {% endcapture %}
-      {% unless words contains "-" %}
-        {{ words | plus: 250 | append: " words" }}
-      {% endunless %}
-
-      {% capture words %}
-      {{ page.content | number_of_words | minus: 250 }}
-      {% endcapture %}
-      {% unless words contains "-" %}
-        {{ words | plus: 250 | divided_by: 180 | append: " minute read" }}
-      {% endunless %} -->
-
         
   </header>
 
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
   </div>
-
-
 
 
   {%- if site.disqus.shortname -%}
