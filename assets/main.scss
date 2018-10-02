@@ -345,7 +345,7 @@ table {
   }
 
 .post-list-heading {
-  font-size: 28px; 
+  font-size: 32px; 
 padding-top: 30px;}
 
 .post-list {
@@ -383,10 +383,11 @@ padding-top: 30px;}
  */
 .post-header {
   margin-bottom: 30px;
-  padding-top: 30px; }
+  padding-top: 30px;
+  font-size: 28px; }
 
 .post-title {
-  font-size: 42px;
+  font-size: 45px;
   letter-spacing: -1px;
   line-height: 1; }
   @media screen and (max-width: 800px) {
