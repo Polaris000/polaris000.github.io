@@ -205,8 +205,11 @@ table {
   box-shadow: 0px 7px 15px black;
   min-height: 55.95px;
   background-color: #0c0c0c;
+  z-index: 99;
 
-  position: relative; }
+  position: fixed; /* Set the navbar to fixed position */
+    top: -1; /* Position the navbar at the top of the page */
+    width: 100%; /* Full width */ }
 
 .site-title {
   font-size: 26px;
@@ -337,10 +340,13 @@ table {
 
 .page-heading {
   font-size: 32px;
-  background-color: #383838; }
+  background-color: #383838;
+  
+  }
 
 .post-list-heading {
-  font-size: 28px; }
+  font-size: 28px; 
+padding-top: 30px;}
 
 .post-list {
   
@@ -376,7 +382,8 @@ table {
  * Posts
  */
 .post-header {
-  margin-bottom: 30px; }
+  margin-bottom: 30px;
+  padding-top: 30px; }
 
 .post-title {
   font-size: 42px;
