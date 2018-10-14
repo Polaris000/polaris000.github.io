@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Git Basics"
-date:   2018-10-1 13:29:30 +0530
+date:   2018-10-10 13:29:30 +0530
 categories: jekyll update
 comments: true
 mathjax: true
