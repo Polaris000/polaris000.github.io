@@ -255,8 +255,8 @@ table {
       position: absolute;
       top: 9px;
       right: 15px;
-      background-color: dimgray;
-      border: 1px solid #e8e8e8;
+      background-color: #0c0c0c;
+      border: none;
       border-radius: 5px;
       text-align: right; }
       .site-nav label[for="nav-trigger"] {
@@ -272,9 +272,9 @@ table {
         width: 36px;
         height: 26px;
         line-height: 0;
-        padding-top: 10px;
+        padding-top: 3px;
         text-align: center; }
-        .site-nav .menu-icon > svg {
+        .site-nav .menu-icon > img {
           fill: #424242; }
       .site-nav input ~ .trigger {
         clear: both;
