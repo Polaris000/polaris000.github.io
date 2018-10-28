@@ -50,9 +50,18 @@
     {%- include header.html -%}
 
     <main class="page-content" aria-label="Content">
+
+    <div class="left">
+        <img src="/images/profile.jpg" height="300px" width="200px">
+        <br><br>
+        {%- include social.html -%}
+    </div>
+
+
       <div class="wrapper">
         {{ content }}
       </div>
+
     </main>
 
     {%- include google-analytics.html -%}

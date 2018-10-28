@@ -136,10 +136,31 @@ pre {
 /**
  * Wrapper
  */
+
+.left
+{
+  float: left;
+  width: 25%;
+  margin-right: 30px;
+  margin-left: 30px;
+  padding-right: 30px;
+  padding-left: 30px;
+  padding-top: 30px;
+  
+}
+  @media screen and (max-width: 800px) {
+    .left {
+      visibility: hidden;
+      } }
+
+
 .wrapper {
   max-width: -webkit-calc(800px - (30px * 2));
   max-width: calc(800px - (30px * 2));
-  margin-right: auto;
+  width: 75%;
+  right: 0;
+
+  margin-right: 75px;
   margin-left: auto;
   padding-right: 30px;
   padding-left: 30px; }
@@ -349,6 +370,8 @@ table {
 /**
  * Page content
  */
+
+
 .page-content {
   padding: 50px 0;
   flex: 1;
