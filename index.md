@@ -1,6 +1,5 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
-layout: home
+layout: page
 ---
+
+I am Aniruddha Karajgi, a junior at Birla Institute of Technology and Science, Pilani. I'm studying Computer Science and am currently in my second year. 

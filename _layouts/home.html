@@ -4,7 +4,9 @@ layout: default
 
 <div class="home">
   {%- if page.title -%}
+  {%- if page.title != "Blog" -%}
     <h1 class="page-heading">{{ page.title }}</h1>
+  {%- endif -%}
   {%- endif -%}
 
   {{ content }}
@@ -36,8 +38,6 @@ layout: default
 
     <a href="/archives">  Click here for Older Posts </a>
   {%- endif -%}
-
- 
 
 
 
