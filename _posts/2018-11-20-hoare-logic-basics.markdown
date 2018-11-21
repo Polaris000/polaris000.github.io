@@ -9,7 +9,6 @@ permalink: "/hoare_logic_basics"
 ---
 
 
-### Introduction
 **Hoare logic** is a way to check the **correctness** of computer programs.
 It is basically **a set of rules** which one can follow to efficiently and systematically decide the correctness of a program.
 
