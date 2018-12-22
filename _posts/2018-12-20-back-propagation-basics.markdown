@@ -31,7 +31,7 @@ The gradient for this one variable function is equal to its derivative, which is
 The initial value of x is randomly chosen and a learning rate $\alpha = 0.01$ is used.
 With each iteration, x is decreased by $\alpha * \Delta (x^2)$.
 
-![](../images/backprop1.jpg)
+![](../images/graddescent_x_squared.png)
 
 ---
 
@@ -56,7 +56,7 @@ The partial derivative of the cost function with respect to $w_{ij}^k$ where j =
  $$\frac{\partial E}{\partial w_{i1}^{last}}= \delta_1^{last} o_i^{last-1} = \left(\hat{y}-y\right)g_o^{\prime}(a_1^{last})\ o_i^{last-1}$$
  
  #### Calculating $\delta$  for hidden layers
- ![](/home/icameisaticoded/Downloads/IMG_20181222_152336523.jpg) Thus, we are able to express the error of the kth layer in terms of the (k+1)th layer. Moving on to the second term  $\frac{\partial a_l^{k+1}}{\partial a_{j}^{k}}$, we have the following:
+ ![](../images/backprop1.jpg) Thus, we are able to express the error of the kth layer in terms of the (k+1)th layer. Moving on to the second term  $\frac{\partial a_l^{k+1}}{\partial a_{j}^{k}}$, we have the following:
 
  ![](../images/backprop2.jpg)
  
