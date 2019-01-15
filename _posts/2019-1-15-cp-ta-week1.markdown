@@ -1,0 +1,54 @@
+---
+layout: post
+title:  "# Intro to Programming Teaching Assistant --- week1"
+date:   2019-1-15 13:29:30 +0530
+categories: jekyll update
+comments: true
+mathjax: true
+permalink: "/cp_ta_week1"
+---
+
+
+For context, I was selected for the post of Teaching Assistant for the introductory computer programming course at Bits Pilani. 
+
+Even though the course covers the basics of C programming and the Unix command line, I will spend about 15-30 min revising before each class, which would serve two purposes, the most important one being that the professor who selected me would not regret his decision and secondly, so that I can work on some fundamentals which I may of not completely grasped. 
+
+The posts will have notes which would help in better understanding the fundamentals of the course. 
+
+## Agenda
+Unix command line basics --- cd, cat, wc, ls, pwd, rm, mkdir, touch
+
+## Notes
+* ### Creating empty files
+	Another way to create **empty** files (apart from `touch`) is to use output redirection (>)
+	
+	```bash
+	$ > file1.txt
+	```
+	For multiple files, 
+	```bash
+	$ > file1 > file2 > file3
+	```
+	
+	### significance
+	Internally, ">" sets stdout to whatever is on the left of the operator. Another other command is evaluated with respect to the above change.
+	```bash
+	$ > file1.txt pwd
+	```
+	The above example would lead to file1.txt having my current location.
+	
+	```bash
+	$ cat f1 > f2 > f3 
+	```
+	The result of the above example would be that f2 is created empty while f1 is copied into f3. 
+	The reason being that the above is evaluated from left to right and `cat` is evaluated at the end. First step is to make f2 the recipient of output which is nothing(since cat is evaluated later). Check [this stackoverflow question.](https://stackoverflow.com/questions/30291089/why-is-file2-empty-after-cat-file1file2file3)
+	
+	### Check
+	[command line - How to create multiple files with the Terminal? - Ask Ubuntu](https://askubuntu.com/questions/605558/how-to-create-multiple-files-with-the-terminal)
+	[bash script commands seperated by space - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/458521/bash-script-commands-seperated-by-space)
+	[cat file1 file2 > file3](https://www.unix.com/unix-for-dummies-questions-and-answers/126220-cat-file1-file2-file3.html)
+	
+	
+* ### Deleting directories
+	`rmdir` works only for emtpy directories but `rm -r` works even for non empty directories.
+	Sometimes, `rm -rf` would be required if "force" is required
