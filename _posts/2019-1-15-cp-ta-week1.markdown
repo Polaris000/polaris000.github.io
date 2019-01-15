@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "# Intro to Programming Teaching Assistant --- week1"
+title:  "Intro to Programming Teaching Assistant --- week1"
 date:   2019-1-15 13:29:30 +0530
 categories: jekyll update
 comments: true
@@ -9,14 +9,14 @@ permalink: "/cp_ta_week1"
 ---
 
 
-For context, I was selected for the post of Teaching Assistant for the introductory computer programming course at Bits Pilani. 
+For context, I was selected for the post of **Teaching Assistant** for the introductory computer programming course at Bits Pilani. 
 
-Even though the course covers the basics of C programming and the Unix command line, I will spend about 15-30 min revising before each class, which would serve two purposes, the most important one being that the professor who selected me would not regret his decision and secondly, so that I can work on some fundamentals which I may of not completely grasped. 
+Even though the course covers the **basics of C programming and the Unix command line**, I will spend about 15-30 min revising my concepts before each class, which would serve two purposes, the most important one being that I would n't want the professor who selected me regretting his decision and secondly, so that I can work on some fundamentals which I may not have completely grasped. 
 
 The posts will have notes which would help in better understanding the fundamentals of the course. 
 
 ## Agenda
-Unix command line basics --- cd, cat, wc, ls, pwd, rm, mkdir, touch
+Unix command line basics --- **cd, cat, wc, ls, pwd, rm, mkdir, touch**
 
 ## Notes
 * ### Creating empty files
