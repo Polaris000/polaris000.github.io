@@ -30,7 +30,7 @@ Unix command line basics --- **cd, cat, wc, ls, pwd, rm, mkdir, touch**
 	$ > file1 > file2 > file3
 	```
 	
-	### significance
+	- ### significance
 	Internally, ">" sets stdout to whatever is on the left of the operator. Another other command is evaluated with respect to the above change.
 	```bash
 	$ > file1.txt pwd
@@ -43,12 +43,13 @@ Unix command line basics --- **cd, cat, wc, ls, pwd, rm, mkdir, touch**
 	The result of the above example would be that f2 is created empty while f1 is copied into f3. 
 	The reason being that the above is evaluated from left to right and `cat` is evaluated at the end. First step is to make f2 the recipient of output which is nothing(since cat is evaluated later). Check [this stackoverflow question.](https://stackoverflow.com/questions/30291089/why-is-file2-empty-after-cat-file1file2file3)
 	
-	### Check
+	- ### Check
 	[command line - How to create multiple files with the Terminal? - Ask Ubuntu](https://askubuntu.com/questions/605558/how-to-create-multiple-files-with-the-terminal)
 	[bash script commands seperated by space - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/458521/bash-script-commands-seperated-by-space)
 	[cat file1 file2 > file3](https://www.unix.com/unix-for-dummies-questions-and-answers/126220-cat-file1-file2-file3.html)
 	
-	
+$ \\ $	
+
 * ### Deleting directories
 	`rmdir` works only for emtpy directories but `rm -r` works even for non empty directories.
 	Sometimes, `rm -rf` would be required if "force" is required
