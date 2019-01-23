@@ -7,7 +7,7 @@ comments: false
 permalink: "/first_post"
 ---
 
-I started this blog mainly to share information and help others. Along with that, this blog also works as a diary which I can glance through and see how I have developed over the years.
+This blog serves as a diary. Its something I can go through at a later date and appreciate the time and effort it took to develop as a programmer.
 
 Computer science is a very vast field and its only going to get more complex. I am currently trying to explore as much of computer science as I can so that I can make a well-informed and responsible choice when the time comes to choose what I'd like to do for the rest of my life.
 
