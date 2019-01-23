@@ -16,4 +16,4 @@ The posts will not be in any particular order and will just be about what I am c
 
 Of course, this is my first time blogging and I'd love to gain a lot of experience, both in terms of the topics that I talk about as well writing content in general.
 
-Hopefully, this blog will also serve as a motivation to continue learning and exploring computer science and so that I can end up meeting the highest expectations I have of myself!
+Hopefully, this blog will also serve as a motivation to continue learning and exploring computer science so that I can meet even the highest expectations I have!
