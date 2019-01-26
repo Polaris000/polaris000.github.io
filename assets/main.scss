@@ -83,7 +83,8 @@ li > ol {
  * Headings
  */
 h1, h2, h3, h4, h5, h6 {
-  font-weight: 400; }
+  font-weight: 400;
+  color: yellow; }
 
 /**
  * Links
@@ -91,13 +92,17 @@ h1, h2, h3, h4, h5, h6 {
 a {
   color: white;
   text-decoration: none; }
+
   a:visited {
-    color: darkgray; }
+    color: white; }
+
   a:hover {
-    color: white;
+    color: #66ffff;
     text-decoration: none; }
+
   .social-media-list a:hover {
     text-decoration: none; }
+
     .social-media-list a:hover .username {
       text-decoration: none; }
 
@@ -291,7 +296,7 @@ table {
   letter-spacing: -1px;
   margin-bottom: 0;
   float: left; }
-  .site-title, .site-title:visited {
+  .site-title, .site-title:visited, .site-title:hover {
     color: white; }
 
 .site-nav {
@@ -435,7 +440,8 @@ padding-top: 30px;}
   .post-list > li {
     margin-bottom: 30px; }
 
-.post-home-page-data {
+/*This affects the tile of content on blog list, archives, experience..*/
+.tile-display {
   box-shadow: 0px 3px 8px black;
   padding: 20px;
   border-radius: 10px;
@@ -444,16 +450,20 @@ padding-top: 30px;}
   }
 
 
-
-.post-meta {
+/*This affects the date, words, reading time displayed for each post
+Both in the post list and the actual post*/
+.post-meta 
+{
   font-size: 14px;
   color: #828282;
-   }
+}
 
-.post-link {
+/*This affects the link to each blog post*/
+.post-link 
+{
   display: block;
   font-size: 28px;
-  }
+}
 
 /**
  * Posts
