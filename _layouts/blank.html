@@ -1,65 +1,63 @@
 <!DOCTYPE html>
-
 <html lang="{{ page.lang | default: site.lang | default: "en" }}">
 
-<head>
+	<head>
 
-    <script type="text/javascript">
-        window.onerror = function(message, url, lineNumber) {  
-            // code to execute on an error  
-            return true; // prevents browser error messages  
-        };
-    </script> 
+		<script type="text/javascript">
+		    window.onerror = function(message, url, lineNumber) {  
+		        // code to execute on an error  
+		        return true; // prevents browser error messages  
+		    };
+		</script> 
 
-    <link rel="shortcut icon" href="/images/favicon.png" type="image/x-icon">
-    <link rel="icon" href="/images/favicon.png" type="image/x-icon">
-    
+		<!-- displays favicon (Polaris000 logo) -->
+	<link rel="shortcut icon" href="/images/favicon.png" type="image/x-icon">
+	<link rel="icon" href="/images/favicon.png" type="image/x-icon">
 
-    <script type="text/javascript" 
-     
-    src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_HTML" type="text/javascript">
-            MathJax.Hub.Config({
-                config: ["MMLorHTML.js"],
-                extensions: ["tex2jax.js","TeX/AMSmath.js","TeX/AMSsymbols.js"],
-                jax: ["input/TeX"],
-                tex2jax: {
-                    inlineMath: [ ['$','$'], ["\\(","\\)"] ],
-                    displayMath: [ ['$$','$$'], ["\\[","\\]"] ],
-                    processEscapes: false
-                },
-                TeX: {
-                    TagSide: "right",
-                    TagIndent: ".8em",
-                    MultLineWidth: "85%",
-                    equationNumbers: {
-                       autoNumber: "AMS",
-                    },
-                    unicode: {
-                       fonts: "STIXGeneral,'Arial Unicode MS'"
-                    }
-                },
-                showProcessingMessages: false
-            });
-    </script>
-  {%- include head.html -%}
+	<!-- for Latex rendering support from MathJax -->
+	<script type="text/javascript" 
+	src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_HTML" type="text/javascript">
+	        MathJax.Hub.Config({
+	            config: ["MMLorHTML.js"],
+	            extensions: ["tex2jax.js","TeX/AMSmath.js","TeX/AMSsymbols.js"],
+	            jax: ["input/TeX"],
+	            tex2jax: {
+	                inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+	                displayMath: [ ['$$','$$'], ["\\[","\\]"] ],
+	                processEscapes: false
+	            },
+	            TeX: {
+	                TagSide: "right",
+	                TagIndent: ".8em",
+	                MultLineWidth: "85%",
+	                equationNumbers: {
+	                   autoNumber: "AMS",
+	                },
+	                unicode: {
+	                   fonts: "STIXGeneral,'Arial Unicode MS'"
+	                }
+	            },
+	            showProcessingMessages: false
+	        });
+	</script>
 
-</head>
+	{%- include head.html -%}
 
-  <body>
+	</head>
 
-    {%- include header.html -%}
 
-    <main class="page-content" aria-label="Content">
-    	
-    	<!-- no wrapper div -->
-        	{{ content }}
+	<body>
+		<!-- Contains most of the frontend -->
+		{%- include header.html -%}
 
-    </main>
+		<main class="page-content" aria-label="Content">
+			<!-- no wrapper div -->
+		    	{{ content }}
+		</main>
 
-    {%- include google-analytics.html -%}
+		{%- include google-analytics.html -%}
+		{%- include footer.html -%}
 
-    {%- include footer.html -%}
-
-  </body>
+	</body>
 
 </html>
