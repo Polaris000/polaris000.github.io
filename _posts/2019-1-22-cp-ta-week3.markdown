@@ -1,0 +1,55 @@
+---
+layout: post
+title:  "Intro to Programming Teaching Assistant --- week3"
+date:   2019-1-29 13:29:30 +0530
+categories: jekyll update
+comments: true
+mathjax: true
+permalink: "/cp_ta_week3"
+---
+
+
+### Agenda
+Converting between different number systems  
+Writing simple c codes  
+Using the less obvious features of printf(like width field and precision)  
+
+## Notes
+- ### Why is the exponent in ieee format stored as an unsigned int instead of in 2's complement.
+	- ### Reason
+		 Read  [this](https://stackoverflow.com/a/2835331/8729682) and [this](https://stackoverflow.com/a/2835476/8729682) and [this](https://stackoverflow.com/a/16127578/8729682)
+		 
+$ \\ $
+	
+- ### Valid variable names		
+	- Had n't known that just an _ was a valid variable name in C  
+	- Read this
+		[C variable naming rules - C Programming - c4learn.com](http://www.c4learn.com/c-programming/c-variable-nameing-rules/)
+
+$ \\ $
+
+- ### Evaluating expressions in printf	  
+	- Read this
+		[Evaluation of Expressions inside printf in C - Stack Overflow](https://stackoverflow.com/questions/39161508/evaluation-of-expressions-inside-printf-in-c)
+
+$ \\ $
+
+-  ### Using width field, precision in printf
+	
+	The value of the field width or precision can be specified as a separate parameter like so:
+	```c
+	printf("%*d*", 3, my_var)
+	```
+	Here 3 represents the value of the width field
+	- Read [this](https://en.wikipedia.org/wiki/Printf_format_string)
+
+$ \\ $
+
+-  ### Having to link math.h while compiling
+	
+	Even after specifying math.h as #include, the way to make the code work properly is to do this:
+	```bash
+	$ gcc my_file.c -lm
+	```
+	- ### Reason
+		Read [this](https://stackoverflow.com/questions/1033898/why-do-you-have-to-link-the-math-library-in-c)
