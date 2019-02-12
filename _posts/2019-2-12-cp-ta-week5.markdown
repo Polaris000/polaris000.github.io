@@ -1,0 +1,51 @@
+---
+layout: post
+title:  "Intro to Programming Teaching Assistant --- week3"
+date:   2019-1-29 13:29:30 +0530
+categories: jekyll update
+comments: true
+mathjax: true
+permalink: "/cp_ta_week3"
+---
+
+
+### Agenda
+format specifiers and sizes of different data types, finished operator precedence and associativity 
+
+## Notes
+- ### Internal working of (x++)++
+	- ### Solution
+	- Increment / decrement operators work only on l-values. 
+		 Read  [this](https://stackoverflow.com/questions/52867017/why-is-the-expression-c-ab-not-allowed-in-c)
+		 
+$ \\ $
+	
+- ### evaluating logical expressions (short-circuiting)
+	- ### Solution
+		
+
+
+$ \\ $
+
+- ### why not unsigned floats?
+	- Read [this](https://stackoverflow.com/questions/512022/why-doesnt-c-have-unsigned-floats)
+
+$ \\ $
+
+- ### How to use aliased names without triggering the alias?
+	- Use a backslash before the aliased name
+
+$ \\ $
+
+- ### unsigned long or long unsigned?
+	- Order doesn't matter
+	- Read [this](https://stackoverflow.com/questions/17287957/is-long-unsigned-as-valid-as-unsigned-long-in-c)
+
+$ \\ $
+
+- ### format specifier for float?
+	- Order doesn't matter
+	- Read [this post](https://stackoverflow.com/questions/4264127/correct-format-specifier-for-double-in-printf) and [this answer specifically](https://stackoverflow.com/a/4264154/8729682) 
+	- It talks about how the format specifier doesn't matter too much for printf but it does for scanf
+	 
+$ \\ $
