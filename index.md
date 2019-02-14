@@ -18,4 +18,4 @@ Out of all my hobbies, which include speedcubing, sudoku, drawing and playing ta
 This represents my technical side. I started learning advanced math and computer science, because I thought I might be interested in such things. With every course I take or concept I understand, my love for technology, abstract mathematics and more importantly, programming gets stronger. 
 ### Balance
 I am all about balance.  -->
-[WIP]
+

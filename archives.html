@@ -1,5 +1,38 @@
 ---
-layout: list
+layout: default
 title: Archives
 permalink: /archives/
 ---
+
+
+<div class="home">
+
+
+  {%- if site.posts.size > 0 -%}
+    <h2 class="post-list-heading">{{ page.list_title | default: "Archives" }}</h2>
+    <ul class="post-list">
+
+    <ul>
+    		
+			{% for post in site.posts %}
+			  	  {% assign currentdate = post.date | date: "%B %Y" %}
+
+				  {% if currentdate != date %}
+				  <br>
+				    <h2 class="post-list-heading">{{ currentdate }}<h1>
+				    {% assign date = currentdate %} 
+				  {% endif %}
+
+			    <h3 class="tile-display">
+	        		<a href="{{ post.url | relative_url }}">
+			            {{ post.title | escape }}
+			    	</a>
+				</h3>
+				
+				{% endfor %}
+			</ul>
+
+     </ul>
+   {%- endif -%}
+
+</div>
