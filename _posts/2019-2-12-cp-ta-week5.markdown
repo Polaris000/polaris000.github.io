@@ -17,13 +17,6 @@ format specifiers and sizes of different data types, finished operator precedenc
 	- ### Solution
 	- Increment / decrement operators work only on l-values. 
 		 Read  [this](https://stackoverflow.com/questions/52867017/why-is-the-expression-c-ab-not-allowed-in-c)
-		 
-$ \\ $
-	
-- ### evaluating logical expressions (short-circuiting)
-	- ### Solution
-		
-
 
 $ \\ $
 
