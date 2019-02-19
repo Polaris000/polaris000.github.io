@@ -6,6 +6,7 @@ categories: jekyll update
 comments: true
 mathjax: true
 permalink: "/cp_ta_week6"
+---
 
 ### Agenda
 switch cases, ternary operators.
