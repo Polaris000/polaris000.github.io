@@ -5,16 +5,22 @@
 
   <!-- Output:  -->
   <!-- page_date (Month short date, year) | numwords words | x mins read-->
-  {{ page.date | date: date_format }}   &nbsp|&nbsp
+  {{ page.date | date: date_format }}       &nbsp|&nbsp
 
   {% assign words = content | number_of_words %}
-  {{ words | append: " words" }}   &nbsp|&nbsp
+  {{ words | append: " words" }}            &nbsp|&nbsp
 
   <!-- Time len -->
   {% if words < 360 %}
     1 min read
   {% else %}
-    {{ words | divided_by:180 }} mins read
-  {% endif %}
+    {{ words | append: " mins read" | divided_by:180 }}  
+  {% endif %}                               &nbsp|&nbsp
+
+  <!-- Tags -->
+  {% for tag in page.tags %}
+    {{ tag }}
+  {% endfor %}
+
 
 </time>

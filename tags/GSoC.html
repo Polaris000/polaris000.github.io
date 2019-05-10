@@ -1,0 +1,27 @@
+---
+layout: default
+title: GSoC
+category: Tags
+permalink: /tags/GSoC
+---
+
+<div class="home">
+
+    <h2 class="post-list-heading">{{ page.title | default: "Tags" }}</h2>
+    <ul class="post-list">
+
+      <ul>
+ 
+        {% for post in site.tags.GSoC %}
+          
+            <h3 class="tile-display">
+                <a href="{{ post.url | relative_url }}">
+                    {{ post.title }}
+                </a>
+            </h3>
+
+        {% endfor %}
+      </ul>
+
+     </ul>
+</div>

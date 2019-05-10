@@ -2,10 +2,10 @@
 layout: post
 title:  "Intro to Programming Teaching Assistant --- week4"
 date:   2019-2-5 13:29:30 +0530
-categories: jekyll update
+tags: [CPTA]
 comments: true
 mathjax: true
-permalink: "/cp_ta_week4"
+permalink: blog/cp_ta_week4
 ---
 
 ### Agenda

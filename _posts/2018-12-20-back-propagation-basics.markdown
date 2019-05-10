@@ -5,7 +5,7 @@ date:   2018-12-20 13:29:30 +0530
 categories: jekyll update
 comments: true
 mathjax: true
-permalink: "/backprop_basics"
+permalink: "/blog/backprop_basics"
 ---
 
 

@@ -5,7 +5,7 @@ date:   2018-11-20 13:29:30 +0530
 categories: jekyll update
 comments: true
 mathjax: true
-permalink: "/hoare_logic_basics"
+permalink: "/blog/hoare_logic_basics"
 ---
 
 

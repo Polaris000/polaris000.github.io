@@ -33,3 +33,12 @@ exclude:
 
 # bool variables
 google-analytics: true
+
+# Tags
+
+  # Steps to add a tag: 
+  #   - add tag to tags__ array below
+  #   - create a tag page in tags folder
+  #   - on the page, update site.tags.<tag-name>
+
+tags__: [CPTA, Misc, GSoC]

@@ -5,7 +5,7 @@ date:   2018-10-1 13:29:30 +0530
 categories: jekyll update
 comments: true
 mathjax: true
-permalink: "/break_continue_pass"
+permalink: "/blog/break_continue_pass"
 ---
 
 When I started my programming journey just over a year ago, one of the concepts that baffled me was the difference between **break, pass and continue**. They are n't too difficult to understand, but I kept having to refer online when writing code.

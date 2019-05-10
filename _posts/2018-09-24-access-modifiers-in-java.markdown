@@ -5,7 +5,7 @@ date:   2018-09-24 13:29:30 +0530
 categories: jekyll update
 comments: true
 mathjax: true
-permalink: "/access_modifiers_java"
+permalink: "/blog/access_modifiers_java"
 ---
 
 **Java** is one of the most popular languages today. It was designed by **James Gosling**.
