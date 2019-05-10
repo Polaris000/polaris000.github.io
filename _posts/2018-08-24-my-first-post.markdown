@@ -2,9 +2,9 @@
 layout: post
 title:  "My First Post"
 date:   2018-08-24 13:29:30 +0530
-categories: jekyll update
+tags: [Misc]
 comments: false
-permalink: "/first_post"
+permalink: blog/first_post
 ---
 
 This blog serves as a diary. Its something I can go through at a later date and appreciate the time and effort it took to develop as a programmer.

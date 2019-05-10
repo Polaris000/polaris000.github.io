@@ -5,7 +5,7 @@ date:   2018-10-16 13:29:30 +0530
 categories: jekyll update
 comments: true
 mathjax: true
-permalink: "/git_branches_commit_history"
+permalink: "/blog/git_branches_commit_history"
 ---
 
 

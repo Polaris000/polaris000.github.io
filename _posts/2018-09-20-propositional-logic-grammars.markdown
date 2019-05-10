@@ -2,10 +2,10 @@
 layout: post
 title:  "Understanding grammars in Propositional Logic"
 date:   2018-09-20 13:29:30 +0530
-categories: jekyll update
+tags: [Misc]
 comments: true
 mathjax: true
-permalink: "/prop_logic_gram"
+permalink: "/blog/prop_logic_gram"
 ---
 
 <!--excerpt.start-->Currently, I'm enrolled in the **Logic in Computer Science course** at Bits Pilani. 

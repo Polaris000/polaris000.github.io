@@ -5,7 +5,7 @@ date:   2018-10-10 13:29:30 +0530
 categories: jekyll update
 comments: true
 mathjax: true
-permalink: "/git_basics"
+permalink: "/blog/git_basics"
 ---
 
 **One of the most important tools** of a good developer is **version control software** or VCS. While many exist, **one of the most popular ones is git**.

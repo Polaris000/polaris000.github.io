@@ -5,7 +5,7 @@ date:   2018-10-28 13:29:30 +0530
 categories: jekyll update
 comments: true
 mathjax: true
-permalink: "/comparable_comparator_interfaces"
+permalink: "/blog/comparable_comparator_interfaces"
 ---
 
 
