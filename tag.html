@@ -7,30 +7,29 @@ permalink: /tags/
 
 <div class="home">
 
-
-
     <h2 class="post-list-heading">{{ page.list_title | default: "Tags" }}</h2>
     <ul class="post-list">
 
-    <ul>
-        {% for TAG in site.tags__ %}
-        {{ TAG }}
+      <ul>
+          <!-- loops through global tag array defined in config.yaml -->
+          {% for TAG in site.tags__ %}
+            {{ TAG }}
 
-        {% for post in site.posts %}
-          
-          {% if post.tags contains TAG%}
-            <h3 class="tile-display">
-                <a href="{{ post.url | relative_url }}">
-                    {{ post.title }}
-                </a>
-            </h3>
-          {% endif %}
-          
-        {% endfor %}
-        {% endfor %}
+            <!-- displays all posts with a particular tag -->
+            {% for post in site.posts %}
+              {% if post.tags contains TAG %}
+                <h3 class="tile-display">
+                  <a href="{{ post.url | relative_url }}">
+                      {{ post.title }}
+                  </a>
+                </h3>
+              {% endif %}
+            {% endfor %}
+
+          {% endfor %}
       </ul>
 
-     </ul>
+    </ul>
 </div>
 
 
