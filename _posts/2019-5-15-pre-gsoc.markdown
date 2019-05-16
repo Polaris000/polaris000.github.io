@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Principium"
-date:   2019-5-16 13:29:30 +0530
+date:   2019-5-15 13:29:30 +0530
 tags: [GSoC]
 comments: true
 mathjax: true
@@ -9,11 +9,11 @@ permalink: "/blog/pre-gsoc"
 ---
 
 
-It is 11:26 pm on the 6th of May, 2019. Thousands of people who had worked very hard and submitted their proposals for GSoC 2019 are waiting with bated breath. In a few minutes (this is probably debatable, depending on where you live in the world, but anyways) 1206 people, out of the thousands who had applied, would be having one of the best moments of their lives. 
+It's 11:26 pm on the 6th of May, 2019 --- GSoC results day. Thousands of people who have worked very hard and submitted their proposals for GSoC 2019 are waiting with bated breath. In a few minutes (this is probably debatable, depending on where you live in the world, but anyways) 1206 people, out of the thousands who have applied, will be having one of the best moments of their lives. 
 
-I was one of them. 
+I am one of them. 
 
-
+	
 Hi. I am Aniruddha Karajgi, better known as Polaris000, my online nick. I am a GSoC student with CHAOSS, working on the project Implementing CHAOSS metrics with Perceval. My project involves creating reference implementations for the metrics defined by the Growth Maturity and Decline working group at CHAOSS using Perceval, a grimoirelab tool. 
 The project will involve using pandas, jupyter notebooks and visualization libraries like seaborn and matplotlib. Perceval will also be improved as and when required. 
 
@@ -48,5 +48,5 @@ My finals were going on during the results period. I ended up wasting the better
 
 When the page loaded (bad internet), I found my project among those selected for the Google Summer of Code, 2019. 
 
-I was one of them...
+I am one of them...
 

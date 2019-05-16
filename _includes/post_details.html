@@ -14,7 +14,7 @@
   {% if words < 360 %}
     1 min read
   {% else %}
-    {{ words | append: " mins read" | divided_by:180 }}  
+    {{ words | divided_by:180 | append: " mins read" }}  
   {% endif %}                               &nbsp|&nbsp
 
   <!-- Tags -->
