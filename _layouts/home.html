@@ -16,7 +16,7 @@ layout: default
     <ul class="post-list">
       {%- for post in site.posts limit:4 -%}
       <li>
-      <ul class="tile-display">
+      <ul class="card-display">
         {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
         <span class="post-meta">{{ post.date | date: date_format }}</span>
           {% if post.tags %}

@@ -46,37 +46,33 @@
 </head>
 
   <body>
-
+    <div class="big_wrapper">
     {%- include header.html -%}
 
-    <main class="page-content" aria-label="Content">
+
+    <div class="page-content" aria-label="Content">
 
     <div class="left">
-
-        
             <img id="profilepic" src="/images/profile.jpg" height="300px" width="200px">
-        
-
-        <br><br>
+       
         <div id="sociallist">
-            <h3>Social</h3>
             {%- include social.html -%}
         </div>
+        <br><br>
     </div>
-
 
       <div class="wrapper">
         {{ content }}
       </div>
 
-    </main>
+    </div>
 
         {% if jekyll.environment == 'production' %}
             {% include google-analytics.html %}
         {% endif %}
 
     {%- include footer.html -%}
-
+    </div>
   </body>
 
 </html>

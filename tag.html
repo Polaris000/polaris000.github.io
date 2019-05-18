@@ -18,7 +18,7 @@ permalink: /tags/
             <!-- displays all posts with a particular tag -->
             {% for post in site.posts %}
               {% if post.tags contains TAG %}
-                <h3 class="tile-display">
+                <h3 class="card-display">
                   <a href="{{ post.url | relative_url }}">
                       {{ post.title }}
                   </a>
