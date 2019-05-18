@@ -196,7 +196,7 @@ pre {
   background: #2a2727; 
 }
 
-.left
+.left_social_pane
 {
   width: 20%;
   padding-left: 50px;
@@ -212,7 +212,28 @@ pre {
   box-shadow: 0px 7px 15px black;
 }
   @media screen and (max-width: 1180px) {
-    .left {
+    .left_social_pane {
+      display: none;
+      } 
+    }
+
+.left_posts_pane
+{
+  width: 20%;
+  padding-left: 50px;
+  padding-top: 36px;
+  padding-bottom: 15px;
+  z-index: 90;
+  position: relative; /* Set the navbar to fixed position */
+  float: left;
+  height:100%;
+  display: inline-block;
+  background-color: #1a1a1a;
+  margin-right: 10px;
+  box-shadow: 0px 7px 15px black;
+}
+  @media screen and (max-width: 1180px) {
+    .left_posts_pane {
       display: none;
       } 
     }

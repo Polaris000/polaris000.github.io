@@ -41,4 +41,4 @@ google-analytics: true
   #   - create a tag page in tags folder
   #   - on the page, update site.tags.<tag-name>
 
-tags__: [CPTA, Misc, GSoC]
+tags__: [GSoC, CPTA, Misc]

@@ -13,7 +13,7 @@ One of the most important periods is the Community Bonding period. This year, it
 On the 16th of May, my mentors met on the `#grimoirelab` channel on freenode IRC to discuss a few simple but important things. 
 
 ### Agenda of the meeting
-The agenda was to answer any questions I had, finalize a schedule for posting blogs and IRC logs as well as to decide if anything is to be scheduled during the community bonding period.
+The agenda was to answer any queries I had, to finalize a schedule for posting blogs and IRC logs as well as to decide if anything is to be scheduled during the community bonding period.
 
 ### Summary of the meeting  
 - **Communicating with mentors**  
@@ -26,7 +26,7 @@ The agenda was to answer any questions I had, finalize a schedule for posting bl
     We found the idea of maintaining a "lab" repository, which would house everything to do with my GSoC project. This repository has been created [here](https://github.com/Polaris000/GSoC_19_Perceval_Implementations). It will have the logs of the bi-weekly IRC meetings, links to the weekly blogposts as well as any ideas I would like to get feedback on. 
 
 - **Issue in the governance repo**  
-    To have a single location where all of my updates are in one place, I have opened an [issue](https://github.com/chaoss/governance/issues/135) in the goverance repository. Any communication updates will be linked as issue comments to this issue. 
+    To have a single location where all of my updates are in one place, I have opened an [issue](https://github.com/chaoss/governance/issues/135) in the goverance repository. Any communication updates will be linked as issue comments here. 
 
 - **General Discussion regarding the project**   
     At this point in the meeting, I raised a query regarding the structure of a proper reference implementation --- that is, should the entire analysis be enclosed within a structure, or should the analysis be outside any classes, separate from the class which cleans and organizes the data fetched by Perceval. Though a definite conclusion was not reached, keeping the analysis and the cleaning class separate was favoured.   
