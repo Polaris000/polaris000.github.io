@@ -33,5 +33,4 @@ The agenda was to answer any questions I had, finalize a schedule for posting bl
 
 The log for this meeting can be found [here](https://github.com/Polaris000/GSoC_19_Perceval_Implementations/blob/master/IRC_chats/may_16_comm_bonding.txt).  
 
-The next meeting will be on the 23rd or the 24th of this month. It will be a very important meeting as it would be the last meeting before the official coding period starts, meaning that several things regarding the project will be finalized. 
-
+The next meeting will be on the 23rd or the 24th of this month. It will be the last meeting before the official coding period starts and several details of the project will be finalized in this meeting. 
