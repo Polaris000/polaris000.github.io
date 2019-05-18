@@ -13,7 +13,7 @@ dl, dd, ol, ul, figure {
 /*Basic styling*/
 
 body{
-  font: 400 19px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  font: 400 19px/1.5 "Lucida Console", Monaco, monospace;
   color: gainsboro;
   background-color: #2A2727;
   -webkit-text-size-adjust: 100%;
@@ -88,14 +88,14 @@ h1, h2, h3, h4, h5, h6 {
  * Links
  */
 a {
-  color: white;
+  color: yellow;
   text-decoration: none; }
 
   a:visited {
-    color: white; }
+    color: yellow; }
 
   a:hover {
-    color: #66ffff;
+    color: orange;
     text-decoration: none; }
 
   .social-media-list a:hover {
@@ -121,6 +121,7 @@ a {
 
 /**
  * Blockquotes
+ These can be triggered by using a > symbol
  */
 blockquote {
   color: #828282;
@@ -166,13 +167,10 @@ pre {
 
 .left
 {
-  
   width: 20%;
   padding-left: 50px;
   padding-top: 30px;
-  
   z-index: 90;
-
   position: fixed; /* Set the navbar to fixed position */
   left: 0; /* Position the navbar at the top of the page */
   height:100%;
@@ -454,13 +452,15 @@ padding-top: 30px;}
     margin-bottom: 30px; }
 
 /*This affects the tile of content on blog list, archives, experience..*/
-.tile-display {
+.tile-display 
+{
   box-shadow: 0px 3px 8px black;
   padding: 20px;
   border-radius: 10px;
   background-color: #383838;
   margin-left: 0;
-  }
+  font-size: 17px;
+}
 
 
 /*This affects the date, words, reading time displayed for each post
@@ -472,10 +472,11 @@ Both in the post list and the actual post*/
 }
 
 /*This affects the link to each blog post*/
+/*currently not used anywhere*/
 .post-link 
 {
   display: block;
-  font-size: 28px;
+  font-size: 18px;
 }
 
 /**
@@ -501,7 +502,7 @@ Both in the post list and the actual post*/
   border-radius: 10px;
   background-color: #383838 }
   .post-content h2 {
-    font-size: 32px; }
+    font-size: 28px; }
     @media screen and (max-width: 800px) {
       .post-content h2 {
         font-size: 28px; } }
@@ -520,8 +521,10 @@ Both in the post list and the actual post*/
 /*Syntax highlighting styles*/
 .highlight {
   background: none; }
-  .highlighter-rouge .highlight {
-    background-color: #2E2C2C; }
+  .highlighter-rouge .highlight 
+  {
+    background-color: #2E2C2C; 
+  }
   .highlight .c {
     color: #998;
     font-style: italic; }

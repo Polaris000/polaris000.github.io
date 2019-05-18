@@ -44,9 +44,9 @@ Unix command line basics --- **cd, cat, wc, ls, pwd, rm, mkdir, touch**
 	The reason being that the above is evaluated from left to right and `cat` is evaluated at the end. First step is to make f2 the recipient of output which is nothing(since cat is evaluated later). Check [this stackoverflow question.](https://stackoverflow.com/questions/30291089/why-is-file2-empty-after-cat-file1file2file3)
 	
 	- ### Check
-	[command line - How to create multiple files with the Terminal? - Ask Ubuntu](https://askubuntu.com/questions/605558/how-to-create-multiple-files-with-the-terminal)
-	[bash script commands seperated by space - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/458521/bash-script-commands-seperated-by-space)
-	[cat file1 file2 > file3](https://www.unix.com/unix-for-dummies-questions-and-answers/126220-cat-file1-file2-file3.html)
+		+ [command line - How to create multiple files with the Terminal? - Ask Ubuntu](https://askubuntu.com/questions/605558/how-to-create-multiple-files-with-the-terminal)  
+		+ [bash script commands seperated by space - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/458521/bash-script-commands-seperated-by-space)  
+		+ [cat file1 file2 > file3](https://www.unix.com/unix-for-dummies-questions-and-answers/126220-cat-file1-file2-file3.html)  
 	
 $ \\ $	
 

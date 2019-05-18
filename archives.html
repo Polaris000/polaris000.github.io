@@ -9,7 +9,7 @@ permalink: /archives/
 
 
   {%- if site.posts.size > 0 -%}
-    <h2 class="post-list-heading">{{ page.list_title | default: "Archives" }}</h2>
+    <h1 class="post-list-heading">{{ page.list_title | default: "Archives" }}</h1>
     <ul class="post-list">
 
     <ul>
@@ -24,7 +24,7 @@ permalink: /archives/
 				  {% endif %}
 
 			    <h3 class="tile-display">
-	        		<a href="{{ post.url | relative_url }}">
+	        		<a class="post-link" href="{{ post.url | relative_url }}">
 			            {{ post.title | escape }}
 			    	</a>
 				</h3>

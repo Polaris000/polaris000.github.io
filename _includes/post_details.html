@@ -19,7 +19,7 @@
 
   <!-- Tags -->
   {% for tag in page.tags %}
-    {{ tag }}
+    <button type="button" class="button" onclick="location.href='/tags/{{tag}}'"> {{tag}} </button>
   {% endfor %}
 
 
