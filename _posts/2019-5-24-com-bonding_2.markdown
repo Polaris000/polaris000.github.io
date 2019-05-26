@@ -49,4 +49,4 @@ This meeting was very important since it discussed several key points for the st
 
 The log for this meeting can be found [here](https://github.com/Polaris000/GSoC_19_Perceval_Implementations/blob/master/IRC_chats/may_24_comm_bonding.txt).  
 
-The next meeting will be on the 1st of June. It will be the first meeting of the official coding period. I will write a post following that next week. 
+The next meeting will be on May 31st. It will be the first meeting of the official coding period. I will write a post following that next week. 
