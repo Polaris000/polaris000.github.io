@@ -62,7 +62,7 @@ Today, I had the regular weekly meet with my mentors regarding my progress. The 
     
     + **Modify the Code_Changes-git implementation ([#155](https://github.com/chaoss/wg-evolution/issues/155))** present in my project tracker according to the latest changes, namely, a root class which the metric class will inherit from. Once, it is approved, it will be added to the Evolution working group repository.
     
-    + **Create a reference implementation of Code_changes-git without pandas ([#156](https://github.com/chaoss/wg-evolution/issues/156))** since metrics can be implemented without the use of pandas. Certain parts of pandas code may be slightly complex and hence this idea was introduced. Not much has been discussed as of now. This discussion will take place in the following issue.
+    + **Create a reference implementation of Code_changes-git without pandas ([#156](https://github.com/chaoss/wg-evolution/issues/156))** since metrics can be implemented without the use of pandas. Certain parts of pandas code may be slightly complex and hence this idea was introduced. Not much has been discussed as of now. The discussion will take place in issue #156 linked above.
      
     + **Create implementations for the next few metrics ([#157](https://github.com/chaoss/wg-evolution/issues/157))** based on my proposal timeline. The metrics to be worked on will most likely be:
         * [open-issue-age](https://github.com/chaoss/wg-evolution/blob/master/metrics/issues-open-age.md)
