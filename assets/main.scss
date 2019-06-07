@@ -125,6 +125,42 @@ a {
   border-radius: 6px; 
 }
 
+.status_button_done {
+  background-color: #66ff66; /*blue-green*/
+  border: none;
+  color: black;
+  padding: 3px 4px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 3px; 
+}
+
+.status_button_partial {
+  background-color: #ffdb4d; /*yellow-orange*/
+  border: none;
+  color: black;
+  padding: 3px 4px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 3px; 
+}
+
+.status_button_not_done {
+  background-color: #ff5c33; /*pale-red*/
+  border: none;
+  color: black;
+  padding: 3px 4px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 3px; 
+}
+
 /**
  * Blockquotes
  These can be triggered by using a > symbol

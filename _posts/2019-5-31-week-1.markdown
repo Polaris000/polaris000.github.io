@@ -21,11 +21,11 @@ Every week, I'll summarize my tasks for that week, any problems I encountered, m
 
 
 ### Summary
-- **Issue regarding new format ([#153](https://github.com/chaoss/wg-evolution/issues/153))** <br>
+- **Issue regarding new format ([#153](https://github.com/chaoss/wg-evolution/issues/153))  <button type="button" class="status_button_done"> Done </button>** <br>
     If you missed the new format (it was discussed in the last post), it basically involves a single class in a notebook, which will be imported as part of a module for use in various projects.
-    Anyways, I successfully managed to open it and said issue can be found here.
+    Anyways, I successfully managed to open it and said issue can be found [here](https://github.com/chaoss/wg-evolution/issues/153).
 
-- **Create the new implementation for Code_Changes-git metric**
+- **Create the new implementation (pandas) for Code_Changes-git metric**  <button type="button" class="status_button_done"> Done </button>  
     The existing implemenation has two parts to it: the class and the external analysis. For the new implementation, all I had to do was move the analysis into the class.
 
     The two most important methods were those that directly relate to the computation of the metric are: `compute` and `compute_timeseries`. While 
