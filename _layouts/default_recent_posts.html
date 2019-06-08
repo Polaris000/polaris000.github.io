@@ -51,26 +51,23 @@
 
 
     <div class="page-content" aria-label="Content">
+        <div class="left_posts_pane">
 
-    <div class="left_posts_pane">
 
+                <!-- displays all posts with a particular tag -->
+            {{ "Recent Posts" }}
+            <br><br>
+            {% for post in site.posts limit: 7 %}
+              <p>
+                <a href="{{ post.url | relative_url }}">
+                    {{ post.title }}
+                </a>
+              </p>
 
-            <!-- displays all posts with a particular tag -->
-        {{ "Related Posts" }}
-        {% for post in site.posts %}
+            {% endfor %}
 
-          {% if post.tags contains "GSoC" and forloop.index <= 10 %}
-            <p>
-              <a href="{{ post.url | relative_url }}">
-                  {{ post.title }}
-              </a>
-            </p>
-
-          {% endif %}
-        {% endfor %}
-
-    <br><br>
-    </div>
+        <br><br>
+        </div>
 
       <div class="wrapper">
         {{ content }}

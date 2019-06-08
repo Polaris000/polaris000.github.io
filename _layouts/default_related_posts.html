@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+
+<head>
+
+    <script type="text/javascript">
+        window.onerror = function(message, url, lineNumber) {  
+            // code to execute on an error  
+            return true; // prevents browser error messages  
+        };
+    </script> 
+
+    <link rel="shortcut icon" href="/images/favicon.png" type="image/x-icon">
+    <link rel="icon" href="/images/favicon.png" type="image/x-icon">
+    
+
+    <script type="text/javascript" 
+     
+    src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_HTML" type="text/javascript">
+            MathJax.Hub.Config({
+                config: ["MMLorHTML.js"],
+                extensions: ["tex2jax.js","TeX/AMSmath.js","TeX/AMSsymbols.js"],
+                jax: ["input/TeX"],
+                tex2jax: {
+                    inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+                    displayMath: [ ['$$','$$'], ["\\[","\\]"] ],
+                    processEscapes: false
+                },
+                TeX: {
+                    TagSide: "right",
+                    TagIndent: ".8em",
+                    MultLineWidth: "85%",
+                    equationNumbers: {
+                       autoNumber: "AMS",
+                    },
+                    unicode: {
+                       fonts: "STIXGeneral,'Arial Unicode MS'"
+                    }
+                },
+                showProcessingMessages: false
+            });
+    </script>
+  {%- include head.html -%}
+
+</head>
+
+  <body>
+    <div class="big_wrapper">
+    {%- include header.html -%}
+
+
+    <div class="page-content" aria-label="Content">
+
+        <!-- Other default_* layouts have everything except the contents
+        of the wrapper div, which has {{ contents }}, and which is included
+        from the page inheriting from that default.
+
+        default_related_posts.html is different, since even the left_posts_pane
+        div is taken from the page it inherits. -->
+        {{ content }}
+      </div>
+
+    </div>
+
+        {% if jekyll.environment == 'production' %}
+            {% include google-analytics.html %}
+        {% endif %}
+
+    {%- include footer.html -%}
+    </div>
+  </body>
+
+</html>
