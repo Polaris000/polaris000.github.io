@@ -8,8 +8,8 @@ mathjax: true
 permalink: "/blog/prop_logic_gram"
 ---
 
-<!--excerpt.start-->Currently, I'm enrolled in the **Logic in Computer Science course** at Bits Pilani. 
-One of the most important concepts in this course is<!--excerpt-end--> that of **grammars**. 
+Currently, I'm enrolled in the **Logic in Computer Science course** at Bits Pilani. 
+One of the most important concepts in this course is that of **grammars**. 
 The concept is not too difficult to understand but I found it really confusing at first. This was partly because it was a completely new concept, but mainly because I was refusing to open up to this way of thinking. Once you start accepting it, it is quite easy to understand and almost intuitive.
 
 The word "grammar" is regularly used to refer to the **rules** making up our natural languages. 

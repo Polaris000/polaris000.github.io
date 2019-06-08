@@ -51,25 +51,23 @@
 
 
     <div class="page-content" aria-label="Content">
+        <div class="left_posts_pane">
 
-    <div class="left_posts_pane">
-        {% for TAG in site.tags__ %}
-            {{ TAG }}
 
-            <!-- displays all posts with a particular tag -->
-            {% for post in site.posts %}
-              {% if post.tags contains TAG %}
-                <p>
-                  <a href="{{ post.url | relative_url }}">
-                      {{ post.title }}
-                  </a>
-                </p>
-              {% endif %}
+                <!-- displays all posts with a particular tag -->
+            {{ "Recent Posts" }}
+            <br><br>
+            {% for post in site.posts limit: 7 %}
+              <p>
+                <a href="{{ post.url | relative_url }}">
+                    {{ post.title }}
+                </a>
+              </p>
+
             {% endfor %}
 
-        {% endfor %}
-    <br><br>
-    </div>
+        <br><br>
+        </div>
 
       <div class="wrapper">
         {{ content }}

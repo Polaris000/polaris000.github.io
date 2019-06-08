@@ -1,7 +1,29 @@
 ---
-layout: default_post
+layout: default_related_posts
 ---
+    <div class="left_posts_pane">
 
+
+            <!-- displays all posts with a particular tag -->
+          {% assign TAG = page.tags.first %}
+          {% assign max_pages = 6 %}
+          {{ "Related Posts" }}
+          {% for post in site.posts %}
+            {% if post.tags contains TAG and max_pages > 0%}
+              <p>
+                <a href="{{ post.url | relative_url }}">
+                    {{ post.title }}
+                </a>
+              </p>
+              {% assign max_pages = max_pages | minus: 1 %}
+            {% endif %}
+
+        {% endfor %}
+
+    <br><br>
+    </div>
+
+      <div class="wrapper">
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
 
   <header class="post-header">
