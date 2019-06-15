@@ -59,7 +59,7 @@ The past week mainly revolved around finalizing what a complete reference implem
 $ \\ $
 
 ## Meeting details
-Yesterday's weekly IRC meeting with my mentors is summarized below
+Today's weekly IRC meeting with my mentors is summarized below
 
 ### Agenda
 - `flatten_data` implementation
