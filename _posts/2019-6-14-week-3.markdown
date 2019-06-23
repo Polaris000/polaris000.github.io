@@ -127,6 +127,6 @@ Today's weekly IRC meeting with my mentors is summarized below
 
 The log for this meeting can be found [here](https://github.com/Polaris000/GSoC_19_Perceval_Implementations/blob/master/IRC_chats/june_14_week3.txt).  
 
-The next meeting will be on June 21th.  
+The next meeting will be on June 24th.  
 For older GSoC posts, please click [here](https://polaris000.github.io/tags/GSoC).
 
