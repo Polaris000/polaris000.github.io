@@ -12,14 +12,14 @@ permalink: "/blog/week_3"
 ## Week 3 summary
 The past week mainly revolved around finalizing what a complete reference implementation would look like. Since, the GSoC project effectively involves creating an entire project, designing each of the components and the structure takes a lot of time. Nonetheless, I am having a great time!
 
-### Tasks for Week 2
+### Tasks for Week 3  
 + Finish analysis and notebook for CodeChange
 + Create pull request for CodeChanges
 + Create structure and layout for non-pandas implementation
 + Create pull request for OpenIssuesAge
 + Create pull request for Issue Response Time
 
-### Summary for week 2
+### Summary for week 3  
 + **Finish analysis and notebook for CodeChange([#162](https://github.com/chaoss/wg-evolution/pull/162))**  <button type="button" class="status_button_done"> Done </button>  
     
     This was probably the easiest task. The only things that caused delays were
