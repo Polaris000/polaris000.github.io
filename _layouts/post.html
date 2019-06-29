@@ -6,10 +6,16 @@ layout: default_related_posts
 
             <!-- displays all posts with a particular tag -->
           {% assign TAG = page.tags.first %}
-          {% assign max_pages = 6 %}
+          {% assign max_pages = 10 %}
           {{ "Related Posts" }}
           {% for post in site.posts %}
-            {% if post.tags contains TAG and max_pages > 0%}
+
+            <!-- conditions:
+                - post should have same tag
+                - post should not be current post  
+            -->
+
+            {% if post.tags contains TAG and max_pages > 0 and post.title != page.title %}
               <p>
                 <a href="{{ post.url | relative_url }}">
                     {{ post.title }}
