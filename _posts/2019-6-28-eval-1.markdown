@@ -54,6 +54,7 @@ Our last IRC meeting was held on the 24th, so this post talks about only three d
     to the metric being implemented.
 
     Finally we went with an implementation with that uses an overridden `_agg` method which returns an aggregated dataframe.
+    Issue [#192](https://github.com/chaoss/wg-evolution/issues/192) has been opened as a reminder.
 
 + **Modify other metrics with the latest changes([#172](https://github.com/chaoss/wg-evolution/pull/172) [#180](https://github.com/chaoss/wg-evolution/pull/180) [#190](https://github.com/chaoss/wg-evolution/pull/190))**  <button type="button" class="status_button_done"> Done </button>
 
