@@ -1,0 +1,43 @@
+---
+layout: post
+title:  "Septimana quinque"
+date:   2019-7-5 10:29:30 +0530
+tags: [GSoC]
+comments: true
+mathjax: true
+permalink: "/blog/week_5"
+---
+
+
+### Tasks for the "week"
+- Create a script and a metric implementation for issues
+- Do the above for pull request related metrics
+- Continue writing tests
+- Different implementation for commit related metrics.
+- Start writing a script to calculate all metrics on given data
+
+### Summary for the "week"
++ **Create a script for issue related metrics([#180](https://github.com/chaoss/wg-evolution/pull/180))**  <button type="button" class="status_button_done"> Done </button>  
+    
+    I updated the Open issue age metric with latest changes, also adding issue.py and Perceval issue data as a JSON file.
+
++ **Create a script for pull request related metrics ([#193](https://github.com/chaoss/wg-evolution/pull/193) [#194](https://github.com/chaoss/wg-evolution/pull/194))**  <button type="button" class="status_button_done"> Done </button>
+
+    I added the pullrequest.py script, pull request Perceval data as a JSON file and implemented the following metrics:
+    - Reviews
+    - Reviews Accepted
+
++ **Continue writing tests ([#200](https://github.com/chaoss/wg-evolution/pull/200))**   <button type="button" class="status_button_done"> Done </button>   
+    Created a draft pull request for the tests I am writing. This is a work in progress but can be reviewed. I had a few queries which I added as comments in the pull request discussion.
+        
++ **Different implementation for commit related metrics ([#190](https://github.com/chaoss/wg-evolution/pull/190) [#172](https://github.com/chaoss/wg-evolution/pull/172))**    <button type="button" class="status_button_done"> Done </button>   
+    Jesus suggested a few changes to the commit related metrics. Instead of using nested aggregations functions or adding rows to columns he suggested creating a different dataframe or redefining the `_flatten` method
+
++ **Start writing a script to calculate all metrics on given data**
+    Unfortunately, I was unable to make much progress on this front. I am trying out a few different solutions now and will submit a patch in the next couple of days.
+
+### Ongoing work:
+- Tests
+- Next few metrics
+- A script to run all metrics on data
+- A pure python implementation of the commit heirarchy
