@@ -1,0 +1,28 @@
+---
+layout: post
+title:  "Septimana Senio"
+date:   2019-7-16 10:29:30 +0530
+tags: [GSoC]
+comments: true
+mathjax: true
+permalink: "/blog/week_6"
+---
+
+## Week 6
+
+
+### Summary for the week
++ **Create a script for issue related metrics([#180](https://github.com/chaoss/wg-evolution/pull/180))**  <button type="button" class="status_button_done"> Done </button>  
+    I updated the patch with the required changes and it is ready to be merged.
+
++ **Implement pull request related metrics ([#204](https://github.com/chaoss/wg-evolution/pull/204) [#205](https://github.com/chaoss/wg-evolution/pull/205))**  <button type="button" class="status_button_done"> Done </button>
+    Added reference implementations for Reviews Duration and Reviews Declined.
+
++ **Added docstrings and a few more tests in the commits hierarchy([#200](https://github.com/chaoss/wg-evolution/pull/200))**   <button type="button" class="status_button_done"> Done </button>   
+    Worked on tests for the Commit Heirarchy and this pr got merged.
+        
++ **Added tests for the pull request heirarchy([#206](https://github.com/chaoss/wg-evolution/pull/206))**    <button type="button" class="status_button_done"> Done </button>   
+    Added tests and test data for the pull request hierarchy, with tests for `pullrequest_github.py` and `reviews_github.py`.
+
++ **Added modules for non-pandas implementations([#203](https://github.com/chaoss/wg-evolution/pull/203))**    <button type="button" class="status_button_done"> Done </button>   
+    Added modules for the non-pandas branch of reference implementations. I am facing a little problem making the `time_series` part, but Jesus has addressed it and we will work on it later.
