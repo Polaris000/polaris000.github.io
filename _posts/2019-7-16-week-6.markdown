@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Septimana Senio"
-date:   2019-7-12 10:29:30 +0530
+date:   2019-7-16 10:29:30 +0530
 tags: [GSoC]
 comments: true
 mathjax: true
