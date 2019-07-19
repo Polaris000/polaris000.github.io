@@ -55,7 +55,7 @@ The weekly IRC meeting with my mentors held on Friday (the 5th) is summarized be
     `<metric_name>_<system>.py` naming. The system for commit-related metrics
     would be `git`, while that for issues and pull requests would be `github`.
     - For higher level classes, a `<category>_<system>.py` scheme would be followed. 
-    - Class names would be the same, but of course, in camelcase and without the underscores.
+    - Class names would be the same, but of course, in camel-case and without the underscores.
     - For example, `commit.py` would become `commit_git.py`, while the class `Commit` would become `CommitGit`. Along the same lines, the module for the `Code_Changes` metric would be `code_changes_git.py`, while the class itself would be named `CodeChangesGit`.  
 
 
@@ -71,5 +71,5 @@ $ \\ $
 
 The log for this meeting can be found [here](https://github.com/Polaris000/GSoC_19_Perceval_Implementations/blob/master/IRC_chats/july_5_week5.txt).  
 
-The next meeting will tentatively be on the 11th of July.  
+The next meeting will be on the 16th of July.  
 For older GSoC posts, please click [here](https://polaris000.github.io/tags/GSoC).
