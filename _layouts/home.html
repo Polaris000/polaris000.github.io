@@ -3,9 +3,12 @@ layout: default_non_post
 ---
 
 <div class="home">
+  <br>
   {%- if page.title -%}
   {%- if page.title != "Blog" -%}
-    <h1 class="page-heading">{{ page.title }}</h1>
+  <header class="post-header">
+    <h1 class="post-list-heading">{{ page.title }}</h1>
+  </header>
   {%- endif -%}
   {%- endif -%}
 
