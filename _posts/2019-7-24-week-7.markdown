@@ -1,0 +1,38 @@
+---
+layout: post
+title:  "Septimana Septem et Octum"
+date:   2019-7-24 10:29:30 +0530
+tags: [GSoC]
+comments: true
+mathjax: true
+permalink: "/blog/week_7_8"
+---
+
+## Week 7 and Evaluation Week 2 (Week 8)  
+The past two weeks, we carried on with remaining implementations and tests. We also adding travis support for tests.
+I will be putting up a common post for Week 7 and 8 since all mentors were not available this week and the week before, we postponed Friday's meet to the Tuesday of the following week. Next week onwards, posts will be put up as usual.
+
+### Tasks for the week
+- Continue adding tests
+- Continue adding non-pandas implementations
+- Finish the renaming of metrics
+- Integrate tests with travis
+- Allow for adding charts to analysis script
+
+
+### Summary for the week
+
++ **Continue adding tests ([#211](https://github.com/chaoss/wg-evolution/pull/211) [#212](https://github.com/chaoss/wg-evolution/pull/212) [#228](https://github.com/chaoss/wg-evolution/pull/228))**  <button type="button" class="status_button_done"> Done </button>  
+    Not much to say here! I added tests for several metrics as well as the conditions and utils modules.
+
++ **Continue with non-pandas hierarchy of metrics([#223](https://github.com/chaoss/wg-evolution/pull/223) [#210](https://github.com/chaoss/wg-evolution/pull/210) [#227](https://github.com/chaoss/wg-evolution/pull/227))**   <button type="button" class="status_button_done"> Done </button>
+    Among others, I added non-pandas reference implementations odeChangesLines, Reviews, Reviews Accepted, Reviews Declined
+        
++ **Clean up metrics and rename them([#222](https://github.com/chaoss/wg-evolution/pull/222))**    <button type="button" class="status_button_done"> Done </button>     
+    Made several minor changes like renaming modules and classes and a few formatting errors that had slipped through.
+
++ **Integrate tests with travis ([#226](https://github.com/chaoss/wg-evolution/pull/226))**    <button type="button" class="status_button_done"> Done </button>    
+    Jesus had requested Valerio to setup travis integration for tests for the implementations. This is the PR he proposed.
+
++ **Allow for adding charts to analyze script([#207](https://github.com/chaoss/wg-evolution/pull/207))**  <button type="button" class="status_button_not_done"> Not Done </button>   
+    Over the past few days, I added a lot more functionality to the script. Date parameters, hierarchy of metrics and several other things are in working order. Unfortunately, I did not focus too much on adding chart functionality to the script since I wanted to finish implementing the rest of the metrics.
