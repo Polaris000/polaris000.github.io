@@ -6,7 +6,8 @@ title: About
 <!-- <img src='new.jgp' alt="background" class="bg" /> -->
 <div class="banner-display banner-maroon">
   <img id="aboutpagepic" src="/images/profile.jpg" >
-  <h2 float:right>Hi. I am Aniruddha, an aspiring data scientist.</h2>
+  <h2 float:right>Hi. I am Aniruddha, aspiring data scientist
+  and former backend web developer.</h2>
   
 </div>
 
@@ -32,8 +33,107 @@ I am all about balance.  -->
 
 <div class="banner-display banner-green">
   <h2>Projects</h2>
-    Over a the past couple of years, I've worked on several projects: some are full-fledged python packages while others focus on a core idea or a small  part of a framework. A few of my projects can be found on the
-    <a href="/projects/">Projects</a> page.
+    Over a the past couple of years, I've worked on several projects: some are full-fledged python packages and websites, like this one, while others focus on a core idea or a small  part of a framework. A few of my projects can be found on the
+    <a href="/projects/">Projects</a> page. 
 </div>
 
 
+<div class="banner-display banner-purple">
+  <h2>Experience</h2>
+    I am currently working with CHAOSS, for GSoC'19. I have worked at a startup
+    and for a government initiative. For more details, please have a look at the
+    <a href="/projects/">Experience</a> page.
+</div>
+
+<div class="banner-display banner-maroon">
+  <h2>Contact</h2>
+    <!-- gmail -->
+  {%- if site.email -%}
+
+            <li>
+              <a href="mailto:{{ site.email }}">
+                <svg class="svg-icon">
+                  <use xlink:href="{{ '/assets/minima-social-icons.svg#quora' | relative_url }}"></use>
+                </svg>
+                
+                <span class="">Email</span></a></li>
+  {%- endif -%}
+
+
+  <!-- Quora Account -->
+  {%- if site.quora_username -%}
+    <li>
+      <a href="https://www.quora.com/profile/{{ site.quora_username| cgi_escape | escape }}">
+        <svg class="svg-icon">
+          <use xlink:href="{{ '/assets/minima-social-icons.svg#quora' | relative_url }}"></use>
+        </svg>
+
+        <span class="username">Quora</span>
+      </a>
+    </li>
+  {%- endif -%}
+
+
+  <!-- Goodreads account -->
+  {%- if site.goodreads_username -%}
+    <li>
+      <a href="https://www.goodreads.com/{{ site.goodreads_username| cgi_escape | escape }}">
+        <svg class="svg-icon">
+          <use xlink:href="{{ '/assets/minima-social-icons.svg#goodreads' | relative_url }}"></use>
+        </svg> 
+
+        <span class="username">Goodreads</span>
+      </a>
+    </li>
+  {%- endif -%}
+
+
+  <!-- Github Account -->
+  {%- if site.github_username -%}
+    <li>
+      <a href="https://github.com/{{ site.github_username| cgi_escape | escape }}">
+        <svg class="svg-icon">
+          <use xlink:href="{{ '/assets/minima-social-icons.svg#github' | relative_url }}"></use>
+        </svg>
+
+        <span class="username">GitHub</span>
+      </a>
+    </li>
+  {%- endif -%}
+
+
+  <!-- Linkedin -->
+  {%- if site.linkedin_username -%}
+    <li>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin_username| cgi_escape | escape }}">
+        <svg class="svg-icon">
+          <use xlink:href="{{ '/assets/minima-social-icons.svg#linkedin' | relative_url }}"></use>
+        </svg>
+
+        <span class="username">LinkedIn</span>
+      </a>
+    </li>
+  {%- endif -%}
+
+
+<!-- Stackoverflow account -->
+  {%- if site.stackoverflow_usernum -%}
+    {% capture usernum%}{{site.stackoverflow_usernum}}{%endcapture%}
+    <li>
+      <a href="https://stackoverflow.com/users/{{ usernum | escape }}">
+        <svg class="svg-icon">
+          <use xlink:href="{{ '/assets/minima-social-icons.svg#googleplus' | relative_url }}"></use>
+        </svg>
+
+        <span class="username">Stackoverflow</span>
+      </a>
+    </li>
+  {%- endif -%}
+
+</div>
+
+<div class="banner-display banner-blue">
+  <h2>TimeLine</h2>
+    The most important events of my life, in chronological order.
+    Coming soon!
+</div>
