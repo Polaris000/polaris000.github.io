@@ -1,0 +1,43 @@
+---
+layout: post
+title:  "Septimana Octum"
+date:   2019-8-6 8:29:30 +0530
+tags: [GSoC]
+comments: true
+mathjax: true
+permalink: "/blog/week_8"
+---
+
+## Week 8
+The past week, I moved back to university to start my third year. It was a little hectic, but I carried on adding the reference implementations and tests.
+
+### Tasks for the week
+- Continue adding tests
+- Continue adding non-pandas implementations
+- Allow for adding charts to analysis script
+- Continue with issue metric reference implementations
+
+
+### Summary for the week
+
++ **Continue adding tests ([#211](https://github.com/chaoss/wg-evolution/pull/211) [#212](https://github.com/chaoss/wg-evolution/pull/212) [#228](https://github.com/chaoss/wg-evolution/pull/228))**  <button type="button" class="status_button_done"> Done </button>   
+    Not much to say here! I added tests for several metric modules.
+
++ **Continue with issue metric reference implementations ([#232](https://github.com/chaoss/wg-evolution/pull/232) [#235](https://github.com/chaoss/wg-evolution/pull/235) [#236](https://github.com/chaoss/wg-evolution/pull/236))**  <button type="button" class="status_button_done"> Done </button>  
+    Pull requests for Issue metrics hierarchy.
+
++ **Continue with non-pandas hierarchy of metrics([#223](https://github.com/chaoss/wg-evolution/pull/223) [#210](https://github.com/chaoss/wg-evolution/pull/210) [#227](https://github.com/chaoss/wg-evolution/pull/227))**   <button type="button" class="status_button_done"> Done </button>  
+    Among others, I added non-pandas reference implementations odeChangesLines, Reviews, Reviews Accepted, Reviews Declined
+        
++ **Clean up metrics and rename them**  <button type="button" class="status_button_not_done"> Not Done </button>     
+    With the changes to the import system made by Valerio, the newer reference implementations have to be updated accordingly. These changes will be done once his pull request is finalized.
+
++ **Allow for adding charts to analyze script([#207](https://github.com/chaoss/wg-evolution/pull/207))**  <button type="button" class="status_button_done"> Done </button>    
+    Added the chart functionality using the FPDF library. 
+
+
+### To be discussed:
+- Testing framework
+- Analysis script
+- Structure of tests
+- "Reopen as new" parameter of issue metrics.
