@@ -9,6 +9,7 @@ permalink: "/blog/week_8"
 ---
 
 ## Week 8
+
 The past week, I moved back to university to start my third year. It was a little hectic, but I carried on adding the reference implementations and tests. The Coding Period is coming to a close, with only two weeks remaining.
 
 ### Tasks for the week
