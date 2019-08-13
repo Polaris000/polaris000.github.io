@@ -1,0 +1,52 @@
+---
+layout: post
+title:  "Septimana Novem"
+date:   2019-8-13 8:29:30 +0530
+tags: [GSoC]
+comments: true
+mathjax: true
+permalink: "/blog/week_9"
+---
+
+## Week 9
+
+The last week of the coding period has arrived! Its been an amazing journey so far. The last week, I focused on fixing the structure of the project and making the project travis compatible. Travis has finally been set up and is working as expected.  
+
+
+### Tasks for the week
++ **Continue with tests**  
++ **Continue with implementations**  
++ **Update pull requests to recently merged changes**  
++ **Add JSON and markdown support to the analysis script**  
++ **Add an `__str__` and a `plot_time_series` method to each class**
+
+### Summary for the week
+
++ **Continue adding tests ([#239](https://github.com/chaoss/wg-evolution/pull/239) [#240](https://github.com/chaoss/wg-evolution/pull/240))**  <button type="button" class="status_button_done"> Done </button>   
+    I added tests for several modules. I also updated several of the pull requests from last week to make them compatible with upstream changes and travis support.
+
++ **Continue with implementations ([#205](https://github.com/chaoss/wg-evolution/pull/205) [#235](https://github.com/chaoss/wg-evolution/pull/235) [#232](https://github.com/chaoss/wg-evolution/pull/232))**  <button type="button" class="status_button_done"> Done </button>  
+    Added a few of the remaining implementations. 
+
+
++ **Update pull requests to recently merged changes**   <button type="button" class="status_button_done"> Done </button>  
+    To make the project and its tests compatible with travis.
+        
+
++ **Add JSON and markdown support to the analysis script**  <button type="button" class="status_button_partial"> Almost Done </button>       
+    I made the analysis script (analyze) work as an executable which can now be easily accessed via the command line without explicitly using the `python3 analyze.py .. ` format.
+
+    It has been moved to `bin` and now supports output in three formats:
+    - images (matplotlib charts)
+    - pdf report (both metric values and charts)
+    - json (no charts/timeseries data)
+
+    I'm still working on the markdown output format since I was unable to find
+    a suitable way to do it.
+
++ **Add an `__str__` and a `plot_time_series` method to each class** <button type="button" class="status_button_partial"> Almost Done </button>  
+    I have added the `__str__` method in [#222](https://github.com/chaoss/wg-evolution/pull/222). The plot method will be added shortly.
+
+
+
+
