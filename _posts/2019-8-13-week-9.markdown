@@ -47,6 +47,7 @@ The last week of the coding period has arrived! Its been an amazing journey so f
 + **Add an `__str__` and a `plot_time_series` method to each class** <button type="button" class="status_button_partial"> Almost Done </button>  
     I have added the `__str__` method in [#222](https://github.com/chaoss/wg-evolution/pull/222). The plot method will be added shortly.
 
+
 ## Meeting details
 
 The weekly IRC meeting with my mentors held on Tuesday (the 13th) is summarized below.
@@ -74,6 +75,7 @@ $ \\ $
 The log for this meeting can be found [here](https://github.com/Polaris000/GSoC_19_Perceval_Implementations/blob/master/IRC_chats/aug_13_week9.txt).  
 
 For older GSoC posts, please click [here](https://polaris000.github.io/tags/GSoC).
+
 
 
 
