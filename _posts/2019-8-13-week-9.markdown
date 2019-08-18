@@ -48,5 +48,34 @@ The last week of the coding period has arrived! Its been an amazing journey so f
     I have added the `__str__` method in [#222](https://github.com/chaoss/wg-evolution/pull/222). The plot method will be added shortly.
 
 
+## Meeting details
+
+The weekly IRC meeting with my mentors held on Tuesday (the 13th) is summarized below.
+
+### Agenda
+- **Perceval support for events**
+- **Markdown output support for analyze script**
+
+### Summary    
+- **Perceval support for events**  
+    As mentioned in last week's post, Perceval does not support issue events, owing to the fact that this makes the fetching of items inefficient due to multiple API calls.
+
+    Valerio suggested having a separate branch off the grimoirelab-perceval's master which would have those changes, since they are required for calculating Issue metrics.
+
+- **Markdown output support for analyze script**
+    The analysis script already supports pdf, charts as images and json output. We discussed various ways of adding markdown support as well. Pranjal suggested having a markdown template and using Python variables to add computed values to the document.
+
+$ \\ $
+- **Tasks for the next week**       
+    + **Finish any remaining tests or notebooks**  
+
+    + **Add documentation**
+
+
+The log for this meeting can be found [here](https://github.com/Polaris000/GSoC_19_Perceval_Implementations/blob/master/IRC_chats/aug_13_week9.txt).  
+
+For older GSoC posts, please click [here](https://polaris000.github.io/tags/GSoC).
+
+
 
 
