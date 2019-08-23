@@ -8,20 +8,42 @@ mathjax: true
 permalink: "/blog/final_report"
 ---
 
-The end is here! This journey officially started on the 27th of May, but for me, it started way back in January, with my first contribution to the CHAOSS project --- fixing a mere typo. Several thousand lines of code and about a hundred commits later, here we are!
+The end is here! This journey officially started on the 27th of May, but for me personally, it started way back in January, with my first contribution to the CHAOSS project --- fixing a mere typo. Several thousand lines of code and about a hundred commits later, here we are!
 
 The title of my project is **Implementing CHAOSS Metrics with Perceval** and can be found [here](https://summerofcode.withgoogle.com/projects/#6557010399592448).
 
 It involved creating reference implementations for several metrics using jupyter notebooks, pandas and matplotlib with the data fetched by [Perceval](https://github.com/chaoss/grimoirelab-perceval).
 
-Almost the entirety of my work was done in the implementations folder of the wg-evolution repository.
+Almost the entirety of my work was done in the [implementations](https://github.com/chaoss/wg-evolution/tree/master/implementations) folder of the [wg-evolution](https://github.com/chaoss/wg-evolution) repository.
 
-As you may be aware, the GSoC coding period is divided into three phases. The first phase is from the end of May to the end of June. The second one lasts for a month after that, while the third phase ends in August.
+The GSoC coding period is divided into three phases. The first phase is from the end of May to the end of June. The second one lasts for a month after that, while the third phase ends in August.
+
+## What's been accomplished
+- Reference implementations have been created for a number of implementations.
+- A reference implementation consists of two jupyter notebook and two python scripts, one for a pandas implementation and the other for a plain-python one.
+- Tests for the implementations
+- A command line script to compute metrics on a repository
+
+Below, I have summarized my work over the Coding Period, listing my pull requests as well as my weekly blog posts, which summarize my weekly work.
+
+$ \\ $
 
 ## Coding Phase 1 (May 27th to June 28th)
+
+### Summary
 - This period involved a lot of experimentation. The initial structure for reference implementations consisted of a single class, which read json data fetched by Perceval and returned different analyses based on the data.
-- We decided on a three-level hierarchy, with the individual metric implementations on the lowest level.
+
+<img align="left" src="/images/filestructure.png" height="300" width="210" hspace="25" />
+
+- We decided on a three-level hierarchy. There would be three category classes, each corresponding to one type of data the metrics work on --- commits, issues and pull requests. Individual metric modules would be at the lowest level.
 - Every implementation would have two notebooks, one using pandas, and one with just plain python. Scripts exported from the notebooks would also be added.
+
+### Relevant posts
+- [Week 1](https://polaris000.github.io/blog/week_1)
+- [Week 2](https://polaris000.github.io/blog/week_2)
+- [Week 3](https://polaris000.github.io/blog/week_3)
+- [Week 4](https://polaris000.github.io/blog/week_4)
+- [Evaluation 1](https://polaris000.github.io/blog/eval_1)
 
 ### List of pull requests
 **Polaris000/GSoC_19_Perceval_Implementations**  
@@ -36,15 +58,23 @@ Add pure python implementation for CodeChanges
 **chaoss/wg-evolution**  
 - [#162](https://github.com/chaoss/wg-evolution/pull/162) Add reference implementation and python script for CodeChanges metric
 - [#172](https://github.com/chaoss/wg-evolution/pull/172) Add reference implementation for new_contributors_of_commits
-- [#176](https://github.com/chaoss/wg-evolution/pull/176) Reimplement compute_timeseries
+- [#176](https://github.com/chaoss/wg-evolution/pull/176) Re-implement compute_timeseries
 - [#190](https://github.com/chaoss/wg-evolution/pull/190) Reference implementation for Code_Changes_Lines
 
+$ \\ $
 
 ## Coding Phase 2 (June 28th to July 26th)
-- During this period, I started adding a plain python implementation as well for each metric.
+
+### Summary
+- During this period, I started adding a plain python implementation for each metric along with the pandas implementations.
 - A separate directory named `scripts` houses these plain-python implementations, while `notebooks` contains the corresponding plain python notebooks.
 - The adding of tests was also started in this phase.
 - The idea of having a command line script which would run the metrics on user data was discussed.
+
+### Relevant posts
+- [Week 5](https://polaris000.github.io/blog/week_5)
+- [Week 6](https://polaris000.github.io/blog/week_6)
+- [Week 7 and evaluation 2](https://polaris000.github.io/blog/week_7_8)
 
 ### List of pull requests
 **Polaris000/GSoC_19_Perceval_Implementations**  
@@ -66,10 +96,22 @@ Add pure python implementation for CodeChanges
 - [#223](https://github.com/chaoss/wg-evolution/pull/223) Add non-pandas reference implementation for Reviews
 
 
+$ \\ $
+
 ## Coding Phase 3 (July 26th to August 26th)
-- In this phase, I mainly focussed on adding the remaining reference implementations and tests.
+
+### Summary
+- In this phase, I mainly focused on adding the remaining reference implementations and tests.
 - I also implemented a command line script, currently supporting json, markdown and png images (for charts) as output formats. My mentor Valerio helped me a tonne on the finer points.
+
+
+
 - Finally, I added some documentation, describing the structure of the implementations as well as instructions on adding more metric implementations in the future as they are defined.
+
+### Relevant posts
+- [Week 8](https://polaris000.github.io/blog/week_8)
+- [Week 9](https://polaris000.github.io/blog/week_9)
+- [Week 10](https://polaris000.github.io/blog/week_10)
 
 ### List of pull requests
 **chaoss/wg-evolution**  
@@ -89,8 +131,12 @@ Add pure python implementation for CodeChanges
 - The defining of metrics is still a work in progress and as they are defined, their implementations would have to be added.
 - The command line execution script can also generate a markdown file as output.
 
-I'd like to thank my mentors, Jesus Gonzalez-Barahona, Valerio Cosentino & Pranjal Aswani. This wouldn't have been possible without their guidance.
-I'd also like to thank Georg Link and Matt Germonprez for their regular responses to my weekly blog posts.
+$ \\ $
+
+I'd like to thank my mentors, [Jesus Gonzalez-Barahona](https://github.com/jgbarah), [Valerio Cosentino](https://github.com/valeriocos) & [Pranjal Aswani](https://github.com/aswanipranjal). This wouldn't have been possible without their guidance.
+
+I'd also like to thank [Georg Link](https://github.com/GeorgLink) and [Matt Germonprez](https://github.com/germonprez) for their regular responses to my weekly blog posts.
+
 Finally, thanks to the entire CHAOSS community. This was my first time contributing to an open source project and I absolutely enjoyed it!
 
 
