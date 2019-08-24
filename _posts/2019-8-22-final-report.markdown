@@ -68,6 +68,11 @@ $ \\ $
 ### Summary
 - During this period, I started adding a plain python implementation for each metric along with the pandas implementations.
 - A separate directory named `scripts` houses these plain-python implementations, while `notebooks` contains the corresponding plain python notebooks.
+
+
+    ![chart](/images/chart.png)
+
+
 - The adding of tests was also started in this phase.
 - The idea of having a command line script which would run the metrics on user data was discussed.
 
@@ -104,6 +109,7 @@ $ \\ $
 - In this phase, I mainly focused on adding the remaining reference implementations and tests.
 - I also implemented a command line script, currently supporting json, markdown and png images (for charts) as output formats. My mentor Valerio helped me a tonne on the finer points.
 
+    ![analyze.gif](/images/analyze.gif)
 
 
 - Finally, I added some documentation, describing the structure of the implementations as well as instructions on adding more metric implementations in the future as they are defined.
