@@ -19,12 +19,13 @@ Almost the entirety of my work was done in the [implementations](https://github.
 The GSoC coding period is divided into three phases. The first phase is from the end of May to the end of June. The second one lasts for a month after that, while the third phase ends in August.
 
 ## What's been accomplished
-- Reference implementations have been created for a number of implementations.
-- A reference implementation consists of two jupyter notebook and two python scripts, one for a pandas implementation and the other for a plain-python one.
-- Tests for the implementations
-- A command line script to compute metrics on a repository
+- Reference implementations have been created for a number of metrics.  
+Each reference implementation consists of two jupyter notebook and two python scripts, one for a pandas implementation and the other for a plain-python one.
+- Tests for the implementations have been added.
+- A command line script to compute metrics on a repository has been created.  
+ It can output the computation results as a pdf, a json file and even generate charts as .png images.
 
-Below, I have summarized my work over the Coding Period, listing my pull requests as well as my weekly blog posts, which summarize my weekly work.
+Below, I have summarized my work done during the Coding Period, listing my pull requests as well as my weekly blog posts, which talk about my weekly work.
 
 $ \\ $
 
@@ -37,6 +38,8 @@ $ \\ $
 
 - We decided on a three-level hierarchy. There would be three category classes, each corresponding to one type of data the metrics work on --- commits, issues and pull requests. Individual metric modules would be at the lowest level.
 - Every implementation would have two notebooks, one using pandas, and one with just plain python. Scripts exported from the notebooks would also be added.
+- The directory structure would be as shown in the image above. The "pandas" version of scripts would be in `code_df`, while notebooks corresponding to the pandas implementations would be located in `notebooks_df`. Similarly, the plain-python version of notebooks and scripts would be present in the `notebooks` and the `scripts` directories respectively.
+- For example, the "pandas" version of the [Code Changes](https://github.com/chaoss/wg-evolution/blob/master/metrics/Code_Changes.md) metric's script and notebook can be found [here](https://github.com/chaoss/wg-evolution/blob/master/implementations/code_df/code_changes_git.py) and [here](https://github.com/chaoss/wg-evolution/blob/master/implementations/notebooks_df/code_changes_git.ipynb) respectively.
 
 ### Relevant posts
 - [Week 1](https://polaris000.github.io/blog/week_1)
@@ -117,7 +120,6 @@ $ \\ $
 ### Relevant posts
 - [Week 8](https://polaris000.github.io/blog/week_8)
 - [Week 9](https://polaris000.github.io/blog/week_9)
-- [Week 10](https://polaris000.github.io/blog/week_10)
 
 ### List of pull requests
 **chaoss/wg-evolution**  
