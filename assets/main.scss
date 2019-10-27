@@ -58,7 +58,7 @@ img {
 }
 
 .bg { 
-  /* The image used */
+  /* The image used: wide Polaris000 logo */
   background-image: url("new.jpg");
 
   /* Full height */
@@ -124,18 +124,18 @@ li > ol {
  */
 h1, h2, h3, h4, h5, h6 {
   font-weight: 400;
-  color: yellow; }
+  color: #f15609; } /* bright orange-red*/
 
 /**
  * Links
  */
 a {
-  color: yellow;
+  color: #f15609;  /* bright orange-red*/
   text-decoration: none; }
 
   a:visited {
-    color: yellow; }
-
+    color: #f15609; } /* bright orange-red*/
+ 
   a:hover {
     color: orange;
     text-decoration: none; }
@@ -161,6 +161,7 @@ a {
   border-radius: 6px; 
 }
 
+/*Task status buttons: eg. GSoC weekly task completion*/
 .status_button_done {
   background-color: #66ff66; /*blue-green*/
   border: none;
@@ -628,6 +629,8 @@ padding-top: 30px;}
       padding:30px;
       text-align: center;} }
 
+
+/*Home page banners (each section of the page)*/
 .banner-maroon
 {
    background-color:#4e222200;

@@ -14,38 +14,37 @@ title: About
 
 
 <div class="banner-display banner-blue">	
-<b>My name is Aniruddha Karajgi and I'm currently in my third year at the Pilani campus of BITS Pilani, Rajasthan, pursuing a Bachelor of Engineering in Computer Science along with a minor in Data Science. I was born in Mumbai, and moved to New Jersey soon after. After spending my early years there, I returned to India.
-<br><br>
-I was in high school when I first tried programming. It was a python course on codecademy. I had watched the first lecture of MITOCW 6.0001 and thought it might be cool to understand how computers understand commands and instructions, without going into the specifics. Soon after, I picked up C. Currently, I program in python, C, Java and bash, with a good understanding of html and css. I am comfortable with git. I have used several python frameworks from pandas and numpy to urllib, and bs4.
-<br><br>
-My personality is exactly between an INFJ -A and an ENTJ -A type. I am fascinated by the world we live in, and love fun facts. Apart from computer science, I enjoy learning and understanding abstract concepts in mathematics, logic and both behavioral and developmental psychology. Basically, I like to get to the bottom of things and don't give up too easily, at the same time making sure that I'm not overdoing it, wasting mine and others' time in the process.
-<br><br>
-I am a keen observer of my own self. I keep track of my habits, strengths, interests, and more importantly, my mistakes and shortcomings. I like to think that these habits and thought processing get me closer to "ideal" individual I picture in my mind.</b>
-</div>
+<b>I'm Aniruddha Karajgi and I'm currently in my third year at the Pilani campus of BITS Pilani, Rajasthan, pursuing a Bachelor of Engineering in Computer Science along with a minor in Data Science. I was born in Mumbai, and moved to the United States soon after. After spending my early childhood there, I returned to India in 2006.
 
-<!-- The title of this page summarizes me on a very broad level.
-### Books
-Out of all my hobbies, which include speedcubing, sudoku, drawing and playing table-tennis, the one that stands out is reading. I started reading after finishing third grade. It was a few months after my family returned to India. It was also the first time I had topped my class. My dad gifted me a novel from the popular Famous Five series, authored by Enid Blyton. I never stopped reading after that, and now, many years and several hundred book later, I realize it was one of the best decisions of my life.
-### Bytes
-This represents my technical side. I started learning advanced math and computer science, because I thought I might be interested in such things. With every course I take or concept I understand, my love for technology, abstract mathematics and more importantly, programming gets stronger. 
-### Balance
-I am all about balance.  -->
+<br><br>
+I was in high school when I first discovered programming. It was a python course on Codecademy. I had watched the first couple of lectures of MITOCW 6.0001 --- the introductory programming course at MIT --- and thought it would be a fun thing to try. And though programming was harder than I had initially anticipated, and I got discouraged several times, something always brought me back. My love for programming developed into a love for all things technical.
+
+<br><br>
+My personality is somewhere between an INFJ -A and an ENTJ -A type.  Apart from technology, I enjoy playing with abstract concepts in mathematics, logic, ethics and psychology. I like to get to the bottom of things and don't give up too easily. 
+<br><br>
+
+I think the secret to a good life is balance, and that's something I try to keep working on. The obvious difficulty in this is that it's often hard to tell when you have achieved it. This almost always means getting out of my comfort zone --- you generally do more of what you're comfortable with. And though staying in you comfort zone isn't always a problem, it often prevents one from experiencing life to the fullest.
+<br><br>
+
+I am a keen observer of my own self. I keep working on my strengths, interests, and more importantly, my mistakes and shortcomings. I like to think that this gets me closer to "ideal" individual I picture in my mind and I hope I get there one day.</b>
+
+
+</div>
 
 <div class="banner-display banner-green">
   <h2>Projects</h2>
-    Over a the past couple of years, I've worked on several projects: some are full-fledged python packages and websites, like this one, while others focus on a core idea or a small  part of a framework. A few of my projects can be found on the
+    Over a the past couple of years, I've worked on several projects: some are full-fledged python packages and websites, like this one, while others focus on a core idea or a small  part of a framework. Some of my projects can be found on the
     <a href="/projects/">Projects</a> page. 
 </div>
 
 
 <div class="banner-display banner-purple">
   <h2>Experience</h2>
-    I am currently working with CHAOSS, for GSoC'19. I have worked at a startup
-    and for a government initiative. For more details, please have a look at the
+    I am currently working under a professor on an Image Classification problem. I also worked with CHAOSS, for GSoC'19. In the past, I have worked at a startup  and for a government initiative. For more details, please have a look at the
     <a href="/projects/">Experience</a> page.
 </div>
 
-<div class="banner-display banner-maroon">
+<div class="banner-display banner-blue">
   <h2>Contact</h2>
     <!-- gmail -->
   {%- if site.email -%}
@@ -132,8 +131,8 @@ I am all about balance.  -->
 
 </div>
 
-<div class="banner-display banner-blue">
+<!-- <div class="banner-display banner-blue">
   <h2>TimeLine</h2>
     The most important events of my life, in chronological order.
     Coming soon!
-</div>
+</div> -->
