@@ -1,13 +1,21 @@
 <ul class="social-media-list">
 
-  <!-- gmail -->
+
+  <!-- Github Account -->
   {%- if site.email -%}
-            <li><a href="mailto:{{ site.email }}"> &nbsp &nbspEmail</a></li>
+
+              <a href="mailto:{{ site.email }}">   
+                <img src="/images/email.png" style="
+                      width: 60px;
+                      height: 60px;
+                      filter: invert(1);
+                  ">
+              </a>
   {%- endif -%}
 
 
   <!-- Quora Account -->
-  {%- if site.quora_username -%}
+<!--   {%- if site.quora_username -%}
     <li>
       <a href="https://www.quora.com/profile/{{ site.quora_username| cgi_escape | escape }}">
         <svg class="svg-icon">
@@ -17,11 +25,11 @@
         <span class="username">Quora</span>
       </a>
     </li>
-  {%- endif -%}
+  {%- endif -%} -->
 
 
   <!-- Goodreads account -->
-  {%- if site.goodreads_username -%}
+<!--   {%- if site.goodreads_username -%}
     <li>
       <a href="https://www.goodreads.com/{{ site.goodreads_username| cgi_escape | escape }}">
         <svg class="svg-icon">
@@ -31,47 +39,48 @@
         <span class="username">Goodreads</span>
       </a>
     </li>
-  {%- endif -%}
+  {%- endif -%} -->
 
 
   <!-- Github Account -->
   {%- if site.github_username -%}
-    <li>
-      <a href="https://github.com/{{ site.github_username| cgi_escape | escape }}">
-        <svg class="svg-icon">
-          <use xlink:href="{{ '/assets/minima-social-icons.svg#github' | relative_url }}"></use>
-        </svg>
 
-        <span class="username">GitHub</span>
+      <a href="https://github.com/{{ site.github_username| cgi_escape | escape }}">
+                <img src="/images/github-logo.png" style="
+                      width: 70px;
+                      height: 70px;
+                      filter: invert(1);
+                  ">
       </a>
-    </li>
+
   {%- endif -%}
 
 
   <!-- Linkedin -->
   {%- if site.linkedin_username -%}
-    <li>
-      <a href="https://www.linkedin.com/in/{{ site.linkedin_username| cgi_escape | escape }}">
-        <svg class="svg-icon">
-          <use xlink:href="{{ '/assets/minima-social-icons.svg#linkedin' | relative_url }}"></use>
-        </svg>
 
-        <span class="username">LinkedIn</span>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin_username| cgi_escape | escape }}">
+                <img src="/images/linkedin.png" style="
+                      width: 70px;
+                      height: 70px;
+                      filter: invert(1);
+                  ">
       </a>
-    </li>
+
   {%- endif -%}
 
 
 <!-- Stackoverflow account -->
   {%- if site.stackoverflow_usernum -%}
     {% capture usernum%}{{site.stackoverflow_usernum}}{%endcapture%}
-    <li>
-      <a href="https://stackoverflow.com/users/{{ usernum | escape }}">
-        <svg class="svg-icon">
-          <use xlink:href="{{ '/assets/minima-social-icons.svg#googleplus' | relative_url }}"></use>
-        </svg>
 
-        <span class="username">Stackoverflow</span>
+      <a href="https://stackoverflow.com/users/{{ usernum | escape }}">
+                  <img src="/images/stack-overflow.png" style="
+                      width: 70px;
+                      height: 70px;
+                      filter: invert(1);
+                  ">
       </a>
-    </li>
+
   {%- endif -%}
+</ul>
