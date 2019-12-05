@@ -26,7 +26,7 @@ My personality is somewhere between an INFJ -A and an ENTJ -A type.  Apart from 
 I think the secret to a good life is balance, and that's something I try to keep working on. The obvious difficulty in this is that it's often hard to tell when you have achieved it. This almost always means getting out of my comfort zone --- you generally do more of what you're comfortable with. And though staying in you comfort zone isn't always a problem, it often prevents one from experiencing life to the fullest.
 <br><br>
 
-I am a keen observer of my own self. I keep working on my strengths, interests, and more importantly, my mistakes and shortcomings. I like to think that this gets me closer to "ideal" individual I picture in my mind and I hope I get there one day.</b>
+I am a keen observer of my own self. I keep working on my strengths, interests, and more importantly, my mistakes and shortcomings. I like to think that this gets me closer to the "ideal" individual I picture in my mind and I hope I get there one day.</b>
 
 
 </div>
