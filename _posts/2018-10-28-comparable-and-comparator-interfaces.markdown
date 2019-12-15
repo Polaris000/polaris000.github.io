@@ -2,7 +2,7 @@
 layout: post
 title:  "The Comparable and Comparable Interfaces"
 date:   2018-10-28 13:29:30 +0530
-categories: jekyll update
+tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/comparable_comparator_interfaces"

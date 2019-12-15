@@ -2,7 +2,7 @@
 layout: post
 title:  "Git Branches and Commit History"
 date:   2018-10-16 13:29:30 +0530
-categories: jekyll update
+tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/git_branches_commit_history"
