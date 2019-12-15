@@ -1,0 +1,27 @@
+---
+layout: default_recent_posts
+title: Misc
+category: Tags
+permalink: /tags/Misc
+---
+
+<div class="home">
+
+    <h2 class="post-list-heading">{{ page.title | default: "Tags" }}</h2>
+    <ul class="post-list">
+
+      <ul>
+ 
+        {% for post in site.tags.Misc %}
+          
+            <h3 class="card-display">
+                <a href="{{ post.url | relative_url }}">
+                    {{ post.title }}
+                </a>
+            </h3>
+
+        {% endfor %}
+      </ul>
+
+     </ul>
+</div>

@@ -2,7 +2,7 @@
 layout: post
 title:  "The Basics of Back Propagation"
 date:   2018-12-20 13:29:30 +0530
-categories: jekyll update
+tags: [Mics]
 comments: true
 mathjax: true
 permalink: "/blog/backprop_basics"

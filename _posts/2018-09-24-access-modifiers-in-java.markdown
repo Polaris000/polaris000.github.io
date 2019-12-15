@@ -2,7 +2,7 @@
 layout: post
 title:  "The Basics of Access Modifiers in Java"
 date:   2018-09-24 13:29:30 +0530
-categories: jekyll update
+tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/access_modifiers_java"

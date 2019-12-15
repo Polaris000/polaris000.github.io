@@ -2,7 +2,7 @@
 layout: post
 title:  "Understanding Hoare Logic"
 date:   2018-11-20 13:29:30 +0530
-categories: jekyll update
+tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/hoare_logic_basics"

@@ -2,7 +2,7 @@
 layout: post
 title:  "Git Basics"
 date:   2018-10-10 13:29:30 +0530
-categories: jekyll update
+tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/git_basics"
