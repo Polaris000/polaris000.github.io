@@ -53,6 +53,12 @@ layout: default_related_posts
         
   </header>
 
+  <!-- include image thumbnail if present -->
+  {%- if page.thumbnail -%}
+    <img id="post-head-image" src={{page.thumbnail}} alt="can't display"/>
+    <br><br>
+  {%- endif -%}
+
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
   </div>

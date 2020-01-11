@@ -52,14 +52,23 @@ main {
 /*Images*/
  
 img {
-  filter: grayscale(1);
+  /*filter: grayscale(1);*/
   max-width: 100%;
   vertical-align: middle; 
+}
+
+#post-head-image {
+  /*filter: grayscale(1);*/
+  max-width: 100%;
+  vertical-align: middle;
+  border-radius: 6px;
+  border: #595454 solid;
 }
 
 .bg { 
   /* The image used: wide Polaris000 logo */
   background-image: url("new.jpg");
+  filter: blur(5px);
 
   /* Full height */
   height: 100%; 
@@ -610,7 +619,12 @@ padding-top: 30px;}
   border-radius: 10px;
   background-color: #383838;
   margin-left: 0;
-  font-size: 17px;
+  font-size: 20px;
+}
+
+.main-intro
+{
+  font-size: 40px;
 }
 
 /*This appears on the landing page*/
@@ -619,7 +633,7 @@ padding-top: 30px;}
   box-shadow: 0px 3px 8px black;
   padding: 80px;
   margin-left: 0;
-  font-size: 17px;
+  font-size: 20px;
 
 }
   @media screen and (max-width: 1000px) {
@@ -647,9 +661,9 @@ padding-top: 30px;}
 }
 
 
-.banner-orange
+.banner-verydarkgray
 {
-   background-color:#963917;
+   background-color:#11100f;
 }
 
 .banner-darkgray
@@ -657,24 +671,9 @@ padding-top: 30px;}
    background-color:#1b1c1c;
 }
 
-.banner-maroon
+.banner-transparent
 {
    background-color:#4e222200;
-}
-
-.banner-blue
-{
-   background-color:#020f15;
-}
-
-.banner-green
-{
-   background-color:#081910;
-}
-
-.banner-purple
-{
-   background-color:#110612;
 }
 
 
@@ -682,16 +681,16 @@ padding-top: 30px;}
 Both in the post list and the actual post*/
 .post-meta 
 {
-  font-size: 14px;
+  font-size: 16px;
   color: #828282;
 }
 
 /*This affects the link to each blog post*/
-/*currently not used anywhere*/
+/*Used in the post list in home.html*/
 .post-link 
 {
   display: block;
-  font-size: 18px;
+  font-size: 25px;
 }
 
 /**

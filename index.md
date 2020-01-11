@@ -4,17 +4,18 @@ title: About
 ---
 
 <!-- <img src='new.jgp' alt="background" class="bg" /> -->
-<div class="banner-display banner-maroon">
+<div class="banner-display banner-transparent">
   <img id="aboutpagepic" src="/images/profile.jpg" >
-  <h2 float:right>Hi. I am Aniruddha, aspiring data scientist
-  and former backend web developer.</h2>
+  <h2 float:right class="main-intro">Hi. I am Aniruddha.<br>
+    Data scientist in the making.<br>
+    Former backend web-developer.</h2>
   
 </div>
 
 
 
-<div class="banner-display banner-orange">	
-<b>I'm Aniruddha Karajgi and I'm currently in my third year at the Pilani campus of BITS Pilani, Rajasthan, pursuing a Bachelor of Engineering in Computer Science along with a minor in Data Science. I was born in Mumbai, and moved to the United States soon after. After spending my early childhood there, I returned to India in 2006.
+<div class="banner-display banner-verydarkgray">	
+<b>I'm Aniruddha Karajgi</b>, a.k.a Polaris000, and I'm currently in my third year at the Pilani campus of BITS Pilani, Rajasthan, pursuing a Bachelor of Engineering in Computer Science along with a minor in Data Science. I was born in Mumbai, and moved to the United States soon after. After spending my early childhood there, I returned to India in 2006.
 
 <br><br>
 I was in high school when I first discovered programming. It was a python course on Codecademy. I had watched the first couple of lectures of MITOCW 6.0001 --- the introductory programming course at MIT --- and thought it would be a fun thing to try. And though programming was harder than I had initially anticipated, and I got discouraged several times, something always brought me back. My love for programming developed into a love for all things technical.
@@ -26,7 +27,7 @@ My personality is somewhere between an INFJ -A and an ENTJ -A type.  Apart from 
 I think the secret to a good life is balance, and that's something I try to keep working on. The obvious difficulty in this is that it's often hard to tell when you have achieved it. This almost always means getting out of my comfort zone --- you generally do more of what you're comfortable with. And though staying in you comfort zone isn't always a problem, it often prevents one from experiencing life to the fullest.
 <br><br>
 
-I am a keen observer of my own self. I keep working on my strengths, interests, and more importantly, my mistakes and shortcomings. I like to think that this gets me closer to the "ideal" individual I picture in my mind and I hope I get there one day.</b>
+I am a keen observer of my own self. I keep working on my strengths, interests, and more importantly, my mistakes and shortcomings. I like to think that this gets me closer to the "ideal" individual I picture in my mind and I hope I get there one day.
 
 
 </div>
