@@ -6,6 +6,7 @@ tags: [GSoC]
 comments: true
 mathjax: true
 permalink: "/blog/gsoc_guide"
+thumbnail: "/images/gsoc_landingpage.png"
 ---
 
 
