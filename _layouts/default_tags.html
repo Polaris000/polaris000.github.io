@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+
+<head>
+
+    <script type="text/javascript">
+        window.onerror = function(message, url, lineNumber) {  
+            // code to execute on an error  
+            return true; // prevents browser error messages  
+        };
+    </script> 
+
+
+    <!-- Setting font to Computer Modern -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.rawgit.com/dreampulse/computer-modern-web-font/master/fonts.css">
+
+  <style>
+    html body {
+      font-family: "Computer Modern Serif", serif;
+    }
+  </style>
+
+    <link rel="shortcut icon" href="/images/favicon.png" type="image/x-icon">
+    <link rel="icon" href="/images/favicon.png" type="image/x-icon">
+    
+
+    <script type="text/javascript" 
+     
+    src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_HTML" type="text/javascript">
+            MathJax.Hub.Config({
+                config: ["MMLorHTML.js"],
+                extensions: ["tex2jax.js","TeX/AMSmath.js","TeX/AMSsymbols.js"],
+                jax: ["input/TeX"],
+                tex2jax: {
+                    inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+                    displayMath: [ ['$$','$$'], ["\\[","\\]"] ],
+                    processEscapes: false
+                },
+                TeX: {
+                    TagSide: "right",
+                    TagIndent: ".8em",
+                    MultLineWidth: "85%",
+                    equationNumbers: {
+                       autoNumber: "AMS",
+                    },
+                    unicode: {
+                       fonts: "STIXGeneral,'Arial Unicode MS'"
+                    }
+                },
+                showProcessingMessages: false
+            });
+    </script>
+  {%- include head.html -%}
+
+</head>
+
+  <body>
+    <div class="big_wrapper">
+    {%- include header.html -%}
+
+
+    <div class="page-content" aria-label="Content">
+        <div class="left_posts_pane">
+
+
+                <!-- displays all posts with a particular tag -->
+            {{ "All Collections" }}
+            <br><br>
+
+         {% for TAG in site.tags__ %}
+            <a href='/tags/{{TAG}}'>{{ TAG }}</a> <br>
+
+        {% endfor %}
+        </div>
+
+      <div class="wrapper">
+        {{ content }}
+      </div>
+
+    </div>
+
+        {% if jekyll.environment == 'production' %}
+            {% include google-analytics.html %}
+        {% endif %}
+
+    {%- include footer.html -%}
+    </div>
+  </body>
+
+</html>

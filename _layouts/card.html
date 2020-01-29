@@ -1,6 +1,46 @@
 ---
-layout: default_non_post
+layout: specific_info_sidebar
 ---
+
+    <div class="left_posts_pane">
+
+
+            <!-- displays all posts with a particular tag -->
+
+
+
+          {% if page.title contains "Experience" %}
+
+          	{{ "Experience" }} <br>
+
+            {% for item in site.data.experience %}
+			    <a href="{{ item.link }}"> <br><br>
+			      {{ item.name }}
+			    </a>
+  			{% endfor %}
+          	
+          {% endif %}
+
+
+           {% if page.title contains "Education" %}
+
+          	{{ "Education" }} <br>
+
+            {% for item in site.data.education %}
+			    <a href="{{ item.link }}"> <br><br>
+			      {{ item.name }}
+			    </a>
+  			{% endfor %}
+          	
+          {% endif %}
+
+
+          
+
+    <br><br>
+    </div>
+
+<div class="wrapper">
 
 <article class="post">
 
@@ -14,3 +54,4 @@ layout: default_non_post
   
 
 </article>
+</div>
