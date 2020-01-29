@@ -2,7 +2,7 @@
 layout: post
 title:  "Visualizing the Defective Chessboard problem"
 date:   2020-01-11 8:29:30 +0530
-tags: [GSoC]
+tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/defective_chessboard"
