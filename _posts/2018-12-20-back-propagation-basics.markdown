@@ -2,7 +2,7 @@
 layout: post
 title:  "The Basics of Back Propagation"
 date:   2018-12-20 13:29:30 +0530
-tags: [Mics]
+tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/backprop_basics"
@@ -50,18 +50,18 @@ $$ \frac{\partial E}{\partial w_{ij}^k} = \delta^k_j.o_i^{k-1}$$
 When it comes to the last layer, we have only 1 node. Hence, we replace j with 1 in the equation given below. We use mean-squared error for E, which is one of the most common forms of error used.	
 $$E = \frac{1}{2}\left( \hat{y} - y\right)^{2} = \frac{1}{2}\big(g_o(a_1^m) - y\big)^{2}$$
 
-Hence, $\delta^k_j$ becomes $\delta^{last}_1$, which is
+Hence, $\delta^k_j$ becomes $\delta_1^{last}$, which is
 $$\delta_1^{last} = \left(g_0(a_1^m) - y\right)g_o^{\prime}(a_1^m) = \left(\hat{y}-y\right)g_o^{\prime}(a_1^m)$$
 The partial derivative of the cost function with respect to $w_{ij}^k$ where j = 1 and k=last is 
  $$\frac{\partial E}{\partial w_{i1}^{last}}= \delta_1^{last} o_i^{last-1} = \left(\hat{y}-y\right)g_o^{\prime}(a_1^{last})\ o_i^{last-1}$$
  
- #### Calculating $\delta$  for hidden layers
- ![](../images/backprop1.jpg) Thus, we are able to express the error of the kth layer in terms of the (k+1)th layer. Moving on to the second term  $\frac{\partial a_l^{k+1}}{\partial a_{j}^{k}}$, we have the following:
+#### Calculating $\delta$  for hidden layers
+![](../images/backprop1.jpg) Thus, we are able to express the error of the kth layer in terms of the (k+1)th layer. Moving on to the second term  $\frac{\partial a_l^{k+1}}{\partial a_{j}^{k}}$, we have the following:
 
- ![](../images/backprop2.jpg)
- 
- 
- Thus, we have calculated the gradient of the cost function with respect to every weight. The weights can now be updated by decreasing them by the learning rate times the gradient.
- 
- Hence, 
+![](../images/backprop2.jpg)
+
+
+Thus, we have calculated the gradient of the cost function with respect to every weight. The weights can now be updated by decreasing them by the learning rate times the gradient.
+
+Hence, 
 $$ \Delta w_{ij}^k = - \alpha \frac{\partial E(X, \theta)}{\partial w_{ij}^k}$$
