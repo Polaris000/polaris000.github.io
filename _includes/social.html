@@ -1,56 +1,31 @@
-<ul class="social-media-list">
-
-
-  <!-- Github Account -->
+  <!-- gmail -->
   {%- if site.email -%}
-
               <a href="mailto:{{ site.email }}">   
-                <img src="/images/email.png" style="
-                      width: 60px;
-                      height: 60px;
-                      filter: invert(1);
-                  ">
+                <img id="socialicon" src="/images/email.png" />
+              </a>
+  {%- endif -%}
+
+  <!-- medium -->
+  {%- if site.email -%}
+              <a href="https://medium.com/@Polaris000">   
+                <img id="socialicon" src="/images/medium.png" />
               </a>
   {%- endif -%}
 
 
   <!-- Quora Account -->
-<!--   {%- if site.quora_username -%}
-    <li>
+  {%- if site.quora_username -%}
       <a href="https://www.quora.com/profile/{{ site.quora_username| cgi_escape | escape }}">
-        <svg class="svg-icon">
-          <use xlink:href="{{ '/assets/minima-social-icons.svg#quora' | relative_url }}"></use>
-        </svg>
-
-        <span class="username">Quora</span>
+          <img id="socialicon" src="/images/quora.png" />
       </a>
-    </li>
-  {%- endif -%} -->
-
-
-  <!-- Goodreads account -->
-<!--   {%- if site.goodreads_username -%}
-    <li>
-      <a href="https://www.goodreads.com/{{ site.goodreads_username| cgi_escape | escape }}">
-        <svg class="svg-icon">
-          <use xlink:href="{{ '/assets/minima-social-icons.svg#goodreads' | relative_url }}"></use>
-        </svg> 
-
-        <span class="username">Goodreads</span>
-      </a>
-    </li>
-  {%- endif -%} -->
+  {%- endif -%}
 
 
   <!-- Github Account -->
   {%- if site.github_username -%}
 
       <a href="https://github.com/{{ site.github_username| cgi_escape | escape }}">
-                <img src="/images/github-logo.png" style="
-                      width: 70px;
-                      height: 70px;
-                      filter: invert(1);
-                  ">
+          <img id="socialicon" src="/images/github-logo.png" />
       </a>
 
   {%- endif -%}
@@ -60,27 +35,18 @@
   {%- if site.linkedin_username -%}
 
       <a href="https://www.linkedin.com/in/{{ site.linkedin_username| cgi_escape | escape }}">
-                <img src="/images/linkedin.png" style="
-                      width: 70px;
-                      height: 70px;
-                      filter: invert(1);
-                  ">
+            <img id="socialicon" src="/images/linkedin.png" />
       </a>
 
   {%- endif -%}
 
 
-<!-- Stackoverflow account -->
+  <!-- Stackoverflow account -->
   {%- if site.stackoverflow_usernum -%}
     {% capture usernum%}{{site.stackoverflow_usernum}}{%endcapture%}
 
       <a href="https://stackoverflow.com/users/{{ usernum | escape }}">
-                  <img src="/images/stack-overflow.png" style="
-                      width: 70px;
-                      height: 70px;
-                      filter: invert(1);
-                  ">
+          <img id="socialicon" src="/images/stack-overflow.png" />
       </a>
 
   {%- endif -%}
-</ul>

@@ -45,94 +45,9 @@ I am a keen observer of my own self. I keep working on my strengths, interests, 
     <a href="/projects/">Experience</a> page.
 </div>
 
-<div class="banner-display banner-darkgray banner-contact">
-
-    <!-- gmail -->
-  {%- if site.email -%}
-
-              <a href="mailto:{{ site.email }}">   
-                <img src="/images/email.png" style="
-                      width: 80px;
-                      height: 80px;
-                      padding-right: 100px;
-                      padding-left: 100px;
-                  ">
-              </a>
-  {%- endif -%}
-
-
-  <!-- Quora Account -->
-<!--   {%- if site.quora_username -%}
-    <li>
-      <a href="https://www.quora.com/profile/{{ site.quora_username| cgi_escape | escape }}">
-        <svg class="svg-icon">
-          <use xlink:href="{{ '/assets/minima-social-icons.svg#quora' | relative_url }}"></use>
-        </svg>
-
-        <span class="username">Quora</span>
-      </a>
-    </li>
-  {%- endif -%} -->
-
-
-  <!-- Goodreads account -->
-<!--   {%- if site.goodreads_username -%}
-    <li>
-      <a href="https://www.goodreads.com/{{ site.goodreads_username| cgi_escape | escape }}">
-        <svg class="svg-icon">
-          <use xlink:href="{{ '/assets/minima-social-icons.svg#goodreads' | relative_url }}"></use>
-        </svg> 
-
-        <span class="username">Goodreads</span>
-      </a>
-    </li>
-  {%- endif -%} -->
-
-
-  <!-- Github Account -->
-  {%- if site.github_username -%}
-
-      <a href="https://github.com/{{ site.github_username| cgi_escape | escape }}">
-                <img src="/images/github-logo.png" style="
-                      width: 80px;
-                      height: 80px;
-                      padding-right: 100px;
-                      padding-left: 100px;
-                  ">
-      </a>
-
-  {%- endif -%}
-
-
-  <!-- Linkedin -->
-  {%- if site.linkedin_username -%}
-
-      <a href="https://www.linkedin.com/in/{{ site.linkedin_username| cgi_escape | escape }}">
-                <img src="/images/linkedin.png" style="
-                      width: 80px;
-                      height: 80px;
-                      padding-right: 100px;
-                      padding-left: 100px;
-                  ">
-      </a>
-
-  {%- endif -%}
-
-
-<!-- Stackoverflow account -->
-  {%- if site.stackoverflow_usernum -%}
-    {% capture usernum%}{{site.stackoverflow_usernum}}{%endcapture%}
-
-      <a href="https://stackoverflow.com/users/{{ usernum | escape }}">
-                  <img src="/images/stack-overflow.png" style="
-                      width: 80px;
-                      height: 80px;
-                      padding-right: 100px;
-                      padding-left: 100px;
-                  ">
-      </a>
-
-  {%- endif -%}
-
+<div class="banner-display banner-darkgray">
+  <div id="shrinkicons">
+    {% include social.html %}
+  </div>
 </div>
 
