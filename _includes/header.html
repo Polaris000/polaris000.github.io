@@ -5,11 +5,17 @@
     {%- assign page_paths = site.header_pages | default: default_paths -%}
     {%- assign exclude = "Tags" -%}
 
+    <div class="site-col1">
+        <a class="site-title" rel="author" href="{{ '/' | relative_url }}"> <img height="38px" src="/images/site_title_pic.png" hspace="20"></a> 
 
-    <a class="site-title" rel="author" href="{{ '/' | relative_url }}"> <img height="38px" src="/images/site_title_pic.png" hspace="20"></a> 
+        <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    </div>
 
-    <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    <div class="site-col2">
+        {% include search.html %}
+    </div>
 
+    <div class="site-col3">
     {%- if page_paths -%}
 
         <nav class="site-nav">
@@ -36,6 +42,8 @@
             {%- endfor -%}
 
         </div>
+    </div>
+
         </nav>
 
     {%- endif -%}
