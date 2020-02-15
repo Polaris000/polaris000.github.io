@@ -673,10 +673,10 @@ table {
     float: none;
     width: -webkit-calc(100% - (30px / 2));
     width: calc(100% - (30px / 2)); } }
-/**
+
+/*
  * Page content
  */
-
 
 .page-content {
   padding-top: 50px;
@@ -716,6 +716,7 @@ padding-top: 30px;}
   font-size: 20px;
 }
 
+/*the heading on the about page*/
 .main-intro
 {
   font-size: 40px;
@@ -728,6 +729,9 @@ padding-top: 30px;}
       font-size: 35px;
     }
   }
+
+/*----------------------------------------------------------*/
+/*Home page banners (each section of the page)*/
 
 /*This appears on the landing page*/
 .banner-display
@@ -743,30 +747,58 @@ padding-top: 30px;}
       padding:30px;
       text-align: center;} }
 
- 
-
-/*Home page banners (each section of the page)*/
-.banner-lightgray
+.banner-projectsexperience
 {
-   background-color:#414141;
+  display: inline-flex;
 }
 
+  @media screen and (max-width: 800px) 
+  {
+    .banner-projectsexperience { display: grid;}; 
+  }
 
-.banner-verydarkgray
+/*banner for the experience section*/
+.banner-experience
+{
+  background-color:#414141;
+  float: right;
+  width: 50%;
+}
+
+  @media screen and (max-width: 800px) 
+  {
+    .banner-experience { width: inherit;}; 
+  }
+
+/*banner for the about section*/
+.banner-about
 {
    background-color:#11100f;
 }
 
-.banner-darkgray
+/*banner for projects section*/
+.banner-projects
 {
-   background-color:#1b1c1c;
+  background-color:#1b1c1c;
+  float: left;
+  width: 50%;
 }
 
-.banner-transparent
+  @media screen and (max-width: 800px) 
+  {
+    .banner-projects {width: inherit;} 
+  }
+
+/*The banner corresponding to the heading on about page*/
+.banner-head
 {
    background-color:#4e222200;
 }
 
+.banner-social
+{
+  background-color: #f753217d;
+}
 
 /*This affects the date, words, reading time displayed for each post
 Both in the post list and the actual post*/
