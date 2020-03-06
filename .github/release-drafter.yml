@@ -11,7 +11,7 @@ categories:
       - 'bugfix'
       - 'bug'
   - title: 'Maintenance'
-    label: 'regular'
+    label: 'maintenance'
 change-template: '- $TITLE (#$NUMBER)'
 template: |
   # Changelog
