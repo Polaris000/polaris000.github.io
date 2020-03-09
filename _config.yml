@@ -39,6 +39,6 @@ google-analytics: true
   # Steps to add a tag: 
   #   - add tag to tags__ array below
   #   - create a tag page in tags folder
-  #   - on the page, update site.tags.<tag-name>
+  #   - on the page, update site.tags.<tag-name> to the new tag name
 
 tags__: [GSoC, CPTA, Misc]
