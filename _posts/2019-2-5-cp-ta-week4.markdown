@@ -2,7 +2,7 @@
 layout: post
 title:  "Intro to Programming Teaching Assistant --- week4"
 date:   2019-2-5 13:29:30 +0530
-tags: [CPTA]
+tags: [ComputerProgrammingTA]
 comments: true
 mathjax: true
 permalink: blog/cp_ta_week4
