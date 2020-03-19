@@ -67,12 +67,65 @@
                 <!-- displays all posts with a particular tag -->
             {{ "All Collections" }}
             <br><br>
+         
+            <div class="img__wrap">
+              <img id="tag-image" src="/tags/images/GSoC.png"><br>
+              <div class="img__description_layer">
+                <p class="img__description">
+                    <a href="/tags/GSoC">GSoC</a><br><br>
 
-         {% for TAG in site.tags__ %}
-            <a href='/tags/{{TAG}}'>{{ TAG }}</a> <br>
+                    <a style="background-color:black;color:white;text-decoration:none;padding:3px 5px;font-family:-apple-system, BlinkMacSystemFont, &quot;San Francisco&quot;, &quot;Helvetica Neue&quot;, Helvetica, Ubuntu, Roboto, Noto, &quot;Segoe UI&quot;, Arial, sans-serif;font-size:8px;font-weight:bold;line-height:1.2;display:inline-block;border-radius:3px" href="https://unsplash.com/@oskaryil?utm_medium=referral&amp;utm_campaign=photographer-credit&amp;utm_content=creditBadge" target="_blank" rel="noopener noreferrer" title="Download free do whatever you want high-resolution photos from Oskar Yildiz"><span style="display:inline-block;padding:2px 3px"><svg xmlns="http://www.w3.org/2000/svg" style="height:12px;width:auto;position:relative;vertical-align:middle;top:-2px;fill:white" viewBox="0 0 32 32"><title>unsplash-logo</title><path d="M10 9V0h12v9H10zm12 5h10v18H0V14h10v9h12v-9z"></path></svg></span><span style="display:inline-block;padding:2px 3px">Oskar Yildiz</span></a>
+                </p>
+              </div>
+            </div>
+            <br>
 
-        {% endfor %}
+        
+            <div class="img__wrap">
+              <img id="tag-image" src="/tags/images/ComputerProgrammingTA.png"><br>
+              <div class="img__description_layer">
+                <p class="img__description">
+                    <a href="/tags/ComputerProgrammingTA">ComputerProgrammingTA</a><br><br>
+
+                    <a style="background-color:black;color:white;text-decoration:none;padding:3px 5px;font-family:-apple-system, BlinkMacSystemFont, &quot;San Francisco&quot;, &quot;Helvetica Neue&quot;, Helvetica, Ubuntu, Roboto, Noto, &quot;Segoe UI&quot;, Arial, sans-serif;font-size:8px;font-weight:bold;line-height:1.2;display:inline-block;border-radius:3px" href="https://unsplash.com/@museumsvictoria?utm_medium=referral&amp;utm_campaign=photographer-credit&amp;utm_content=creditBadge" target="_blank" rel="noopener noreferrer" title="Download free do whatever you want high-resolution photos from Museums Victoria"><span style="display:inline-block;padding:2px 3px"><svg xmlns="http://www.w3.org/2000/svg" style="height:12px;width:auto;position:relative;vertical-align:middle;top:-2px;fill:white" viewBox="0 0 32 32"><title>unsplash-logo</title><path d="M10 9V0h12v9H10zm12 5h10v18H0V14h10v9h12v-9z"></path></svg></span><span style="display:inline-block;padding:2px 3px">Museums Victoria</span></a>
+                </p>
+              </div>
+            </div>
+            <br>
+
+        
+            <div class="img__wrap">
+              <img id="tag-image" src="/tags/images/Misc.png"><br>
+              <div class="img__description_layer">
+                <p class="img__description">
+                    <a href="/tags/Misc">Misc</a><br><br>
+
+                    <a style="background-color:black;color:white;text-decoration:none;padding:3px 5px;font-family:-apple-system, BlinkMacSystemFont, &quot;San Francisco&quot;, &quot;Helvetica Neue&quot;, Helvetica, Ubuntu, Roboto, Noto, &quot;Segoe UI&quot;, Arial, sans-serif;font-size:8px;font-weight:bold;line-height:1.2;display:inline-block;border-radius:3px" href="https://unsplash.com/@oskaryil?utm_medium=referral&amp;utm_campaign=photographer-credit&amp;utm_content=creditBadge" target="_blank" rel="noopener noreferrer" title="Download free do whatever you want high-resolution photos from Oskar Yildiz"><span style="display:inline-block;padding:2px 3px"><svg xmlns="http://www.w3.org/2000/svg" style="height:12px;width:auto;position:relative;vertical-align:middle;top:-2px;fill:white" viewBox="0 0 32 32"><title>unsplash-logo</title><path d="M10 9V0h12v9H10zm12 5h10v18H0V14h10v9h12v-9z"></path></svg></span><span style="display:inline-block;padding:2px 3px">Oskar Yildiz</span></a>
+
+                </p>
+              </div>
+            </div>
+            <br>
+
+        
         </div>
+
+    <!-- Same as above. Commented since there's no generic way to display tag image acknowledgements -->
+    <!--        
+        {% for TAG in site.tags__ %}
+            <div class="img__wrap">
+              <img id="tag-image" src="/tags/images/{{TAG}}.png" /><br>
+              <div class="img__description_layer">
+                <p class="img__description">
+                    <a href='/tags/{{TAG}}'>{{ TAG }}</a><br>
+                </p>
+              </div>
+            </div>
+            <br>
+
+        {% endfor %} 
+    -->
+        <!-- </div> -->
 
       <div class="wrapper">
         {{ content }}
