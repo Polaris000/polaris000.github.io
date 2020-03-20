@@ -101,11 +101,42 @@ permalink: /projects/
 
     <br><br>
 
-    Social authentication is very popular, since one can use an existing social account, like a Facebook or GitHub account to log in to a site. This saves the time and effort required in creating a separate account, just for that site, and also gives the benefit of a tailored user experience.
+    Social authentication is very popular, since one can use an existing social account, like a Facebook or GitHub account to log in to multiple site. This saves the time and effort required in creating a separate account, just for that site, while providing the benefit of a tailored user experience.
 
     <br><br>
 
     The repository for this project can be found <a href="https://github.com/Polaris000/Login_and_Form_Repo">here</a>.
+
+  </div>
+
+  <br>
+
+    <!-- LinkRot -->
+  <div class="card-display">
+    <a href="https://github.com/Polaris000/LinkRot">
+      <h3>LinkRot</h3>
+    </a>
+    LinkRot recursively checks all urls on a page and reports any broken links. The script outputs a brief summary of the scan. For a more detailed view -- including all verified links and broken links -- the script outputs <code>checked_urls.csv</code> and <code>broken_urls.csv</code>.
+
+    To check for valid extensions, the script consults <code>tld.txt</code>, which has a list of several commonly used tld's.
+
+    <br><br>
+
+    The script is built using requests and bs4 and only considers those urls which share the same domain as the provided url. This prevents the obvious infinite recursion that would occur due to the presence of outgoing links, each linking to more such links.  
+    <code><br><br>
+      Summary  <br>
+      --------------------------------------------------   <br>
+      URL:       https://polaris000.github.io  <br>
+      URL Domain:    polaris000.github  <br>
+      URL Extension:   .io    <br>
+      Links Checked:   31  <br>
+      Broken Links:    1  <br>
+      Link Rot:      3.22%  <br>
+      --------------------------------------------------
+    </code>
+    <br><br>
+
+    For more details, have a look at the <a href="https://github.com/Polaris000/Login_and_Form_Repo">repository</a> on GitHub.
 
   </div>
 
