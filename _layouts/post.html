@@ -6,7 +6,7 @@ layout: table_of_contents_sidebar
 			{% if page.toc %}
 				{{ "Table of Contents"}}
 				<div class=table-of-contents>
-					{% toc %}
+					{% include toc.html html=content %}
 				</div>
 
 
