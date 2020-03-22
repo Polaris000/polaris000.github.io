@@ -6,6 +6,7 @@ tags: [GSoC]
 comments: true
 mathjax: true
 permalink: "/blog/com_bonding_2"
+toc: true
 ---
 
 

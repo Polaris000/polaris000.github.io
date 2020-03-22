@@ -5,6 +5,7 @@ date:   2018-08-24 13:29:30 +0530
 tags: [Misc]
 comments: false
 permalink: blog/first_post
+toc: false
 ---
 
 This blog serves as a diary. Its something I can go through at a later date and appreciate the time and effort it took to develop as a programmer.

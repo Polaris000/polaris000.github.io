@@ -6,6 +6,7 @@ tags: [GSoC]
 comments: true
 mathjax: true
 permalink: "/blog/com_bonding_1"
+toc: true
 ---
 
 One of the most important periods is the Community Bonding period. This year, its from the 6th to the 27th of May. This period involves making a more concrete plan of the project with mentors, deciding modes and frequency of communication and becoming familiar with the community as well as the source code of the project. 

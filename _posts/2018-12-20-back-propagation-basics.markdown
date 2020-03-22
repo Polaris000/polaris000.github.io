@@ -6,6 +6,7 @@ tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/backprop_basics"
+toc: true
 ---
 
 

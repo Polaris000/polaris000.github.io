@@ -6,6 +6,7 @@ tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/git_branches_commit_history"
+toc: true
 ---
 
 

@@ -6,6 +6,7 @@ tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/break_continue_pass"
+toc: true
 ---
 
 When I started my programming journey just over a year ago, one of the concepts that baffled me was the difference between **break, pass and continue**. They aren't too difficult to understand, but I kept having to refer online when writing code.
