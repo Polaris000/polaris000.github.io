@@ -1,74 +1,84 @@
 ---
-layout: default_related_posts
+layout: table_of_contents_sidebar
 ---
-    <div class="left_posts_pane">
+		<div class="left_posts_pane">
+
+			{% if page.toc %}
+				{{ "Table of Contents"}}
+				<div class=table-of-contents>
+					{% toc %}
+				</div>
 
 
-            <!-- displays all posts with a particular tag -->
-          {% assign TAG = page.tags.first %}
-          {% assign max_pages = 10 %}
-          {{ "Related Posts" }}
-          {% for post in site.posts %}
+			{% else %}
+						<!-- displays all posts with a particular tag -->
+					{% assign TAG = page.tags.first %}
+					{% assign max_pages = 10 %}
+					{{ "Related Posts" }} 
+						<br><br>
+					{% for post in site.posts %}
 
-            <!-- conditions:
-                - post should have same tag
-                - post should not be current post  
-            -->
+						<!-- conditions:
+								- post should have same tag
+								- post should not be current post  
+						-->
 
-            {% if post.tags contains TAG and max_pages > 0 and post.title != page.title %}
-              <p>
-                <a href="{{ post.url | relative_url }}">
-                    {{ post.title }}
-                </a>
-              </p>
-              {% assign max_pages = max_pages | minus: 1 %}
-            {% endif %}
+						{% if post.tags contains TAG and max_pages > 0 and post.title != page.title %}
+							<p>
+								<a href="{{ post.url | relative_url }}">
+										{{ post.title }}
+								</a>
+							</p>
+							{% assign max_pages = max_pages | minus: 1 %}
+						{% endif %}
 
-        {% endfor %}
+					{% endfor %}
+			{% endif %}
+			<br><br>
 
-    <br><br>
-    </div>
+		<br><br>
+		</div>
 
-      <div class="wrapper">
+			<div class="wrapper">
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
 
-  <header class="post-header">
-   
-    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
-    <p class="post-meta">
+	<header class="post-header">
+	 
+		<h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+		<p class="post-meta">
 
-      <!-- Under post title is written: -->
-      <!-- Post date | words | time to read -->
-      {%- include post_details.html -%}
+			<!-- Under post title is written: -->
+			<!-- Post date | words | time to read -->
+			{%- include post_details.html -%}
 
-      {%- if page.author -%}
+			{%- if page.author -%}
 
-         <span itemprop="author" itemscope itemtype="http://schema.org/Person">
-          <span class="p-author h-card" itemprop="name"> 
-           {{ page.author }}
-          </span>
-        </span>
+				 <span itemprop="author" itemscope itemtype="http://schema.org/Person">
+					<span class="p-author h-card" itemprop="name"> 
+					 {{ page.author }}
+					</span>
+				</span>
 
-      {%- endif -%}</p>
-        
-  </header>
+			{%- endif -%}</p>
+				
+	</header>
 
-  <!-- include image thumbnail if present -->
-  {%- if page.thumbnail -%}
-    <img id="post-head-image" src={{page.thumbnail}} alt="can't display"/>
-    <br><br>
-  {%- endif -%}
+	<!-- include image thumbnail if present -->
+	{%- if page.thumbnail -%}
+		<img id="post-head-image" src={{page.thumbnail}} alt="can't display"/>
+		<br><br>
+	{%- endif -%}
 
-  <div class="post-content e-content" itemprop="articleBody">
-    {{ content }}
-  </div>
+	<div class="post-content e-content" itemprop="articleBody">
+		{{ content }}
+	</div>
 
-  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+	<a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>
 
-  <!-- Enable disqus comments if
-      page.comments == true
-      jekyll env is set to production -->
-  {%- if page.comments and jekyll.environment == "production"-%}
-    {%- include disqus.html -%}          
-  {%- endif -%}
+	<!-- Enable disqus comments if
+			page.comments == true
+			jekyll env is set to production -->
+	{%- if page.comments and jekyll.environment == "production"-%}
+		{%- include disqus.html -%}          
+	{%- endif -%}

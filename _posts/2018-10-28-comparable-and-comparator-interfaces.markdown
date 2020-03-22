@@ -6,6 +6,7 @@ tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/comparable_comparator_interfaces"
+toc: true
 ---
 
 

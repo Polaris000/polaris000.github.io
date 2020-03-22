@@ -6,6 +6,7 @@ tags: [GSoC]
 comments: true
 mathjax: true
 permalink: "/blog/week_6"
+toc: true
 ---
 
 ## Week 6

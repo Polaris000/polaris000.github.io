@@ -6,6 +6,7 @@ tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/hadoop_setup_kmeans"
+toc: true
 ---
 
 Hadoop is an opensource framework designed by Yahoo, for running distributed programs. The key feature of Hadoop is something call MapReduce. Basically, any program that you run on Hadoop would be written by implementing a Map and a Reduce method. 

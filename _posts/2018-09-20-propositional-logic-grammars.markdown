@@ -6,6 +6,7 @@ tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/prop_logic_gram"
+toc: true
 ---
 
 Currently, I'm enrolled in the **Logic in Computer Science course** at Bits Pilani. 

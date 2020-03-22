@@ -6,6 +6,7 @@ tags: [GSoC]
 comments: true
 mathjax: true
 permalink: "/blog/final_report"
+toc: true
 ---
 
 The end is here! This journey officially started on the 27th of May, but for me personally, it started way back in January, with my first contribution to the CHAOSS project --- fixing a mere typo. Several thousand lines of code and about a hundred commits later, here we are!

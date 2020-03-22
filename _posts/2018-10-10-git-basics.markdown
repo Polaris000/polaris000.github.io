@@ -6,6 +6,7 @@ tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/git_basics"
+toc: true
 ---
 
 **One of the most important tools** of a good developer is **version control software** or VCS. While many exist, **one of the most popular ones is git**.

@@ -6,6 +6,7 @@ tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/common_sorting_algos"
+toc: true
 ---
 
 

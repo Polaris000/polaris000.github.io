@@ -6,6 +6,7 @@ tags: [GSoC]
 comments: true
 mathjax: true
 permalink: "/blog/week_7_8"
+toc: true
 ---
 
 ## Week 7 and Evaluation Week 2 

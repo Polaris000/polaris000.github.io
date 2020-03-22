@@ -6,6 +6,7 @@ tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/access_modifiers_java"
+toc: true
 ---
 
 **Java** is one of the most popular languages today. It was designed by **James Gosling**.

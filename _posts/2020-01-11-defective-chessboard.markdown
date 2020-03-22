@@ -7,6 +7,7 @@ comments: true
 mathjax: true
 permalink: "/blog/defective_chessboard"
 thumbnail: "/images/board_main_image.png"
+toc: true
 ---
 
 The defective chessboard problem is an interesting problem that is can be solved with a "divide and conquer" approach. The naive algorithm has a time complexity of $O(n^2)$.

@@ -6,6 +6,7 @@ tags: [ComputerProgrammingTA]
 comments: true
 mathjax: true
 permalink: "/blog/cp_ta_week3"
+toc: true
 ---
 
 

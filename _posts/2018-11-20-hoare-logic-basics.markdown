@@ -6,6 +6,7 @@ tags: [Misc]
 comments: true
 mathjax: true
 permalink: "/blog/hoare_logic_basics"
+toc: true
 ---
 
 
