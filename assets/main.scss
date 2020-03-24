@@ -277,6 +277,8 @@ a {
 /**
  * Buttons
  */
+
+//  used to denote tags
 .button {
   background-color: #1b1b1b; /*dark gray - black*/
   border: none;
@@ -289,7 +291,28 @@ a {
   border-radius: 6px; 
 }
 
-/*Task status buttons: eg. GSoC weekly task completion*/
+// used as the "Head back to the blog" button (currently on the tags side panel)
+.button-return-to-blog
+{
+  background-color: #1b1b1b;
+  /*dark gray - black*/
+  border: none;
+  box-shadow: 4px 3px 9px 0px black;
+  padding: 6px 8px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 20px;
+  border-radius: 3px; 
+}
+
+.button-return-to-blog a:link
+{ 
+  color: black;
+}
+
+
+/*Task status buttons: (for GSoC weekly task completion) */
 .status_button_done {
   background-color: #66ff66; /*blue-green*/
   border: none;
