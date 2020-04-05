@@ -38,7 +38,7 @@ title: About
   <div class="banner-display banner-experience">
     <h2>Experience</h2>
       I am currently working under a professor on an Image Classification problem. I also worked with CHAOSS, for GSoC'19. In the past, I have worked at a startup  and for a government initiative. For more details, please have a look at the
-      <a href="/projects/">Experience</a> page.
+      <a href="/experience/">Experience</a> page.
   </div>
 </div>
 
