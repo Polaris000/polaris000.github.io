@@ -69,6 +69,20 @@ The title bar used up about half a centimeter of the screen, so I used the Hide 
 
 ![](/images/hidetopbar.png)
 
+<br>
+## *update 1*
+### WiFi refresh button
+Any long time Ubuntu user would know that the WiFi section doesn't have a refresh button. This becomes especially frustrating when trying to connect to a new or different network and having to wait for the system to auto-refresh the detected networks list.
 
+The WiFi refresh button does exactly what it you'd expect.
+![](/images/wifirefresh.png)
+
+<br>
+### Places
+The places extension adds a drop down menu for quick access to different directories.
+
+![](/images/places.png)
+
+<br>
 *I'll try to regularly update this post as I continue to customize my system.*
 
