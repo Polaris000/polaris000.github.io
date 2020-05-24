@@ -83,6 +83,35 @@ The places extension adds a drop down menu for quick access to different directo
 
 ![](/images/places.png)
 
+<br><br>
+## *update 2*
+### GTile
+This extension lets you organize your windows in more specific locations that the default two-pane setup.
+
+![](/images/gtile1.png)<br><br>
+
+On pressing `Super + Enter` (the default command), the gtile menu appears. Just select which tiles to assign to the window in focus.
+![](/images/gtile3.png)<br><br>
+
+For example, selecting the four lower-right tiles for Files allows us to create the following layout.
+![](/images/gtile2.png)
+
+There are several formats available along with further customization. Please have a look at the [repository](https://github.com/gTile/gTile/blob/master/README.md) README for more information.
+
+### WiFi adapter not found when switching between Windows and Ubuntu
+Remember the adapter issue I mentioned above? Well, I noticed this happened when I used Windows for an extended period time before switching to ubuntu. I found a solution on the Ubuntu sub-reddit [here](https://www.reddit.com/r/Ubuntu/comments/amedxz/no_wifi_adapter_found_in_ubuntu_1804_after_using/). It isn't the cleanest solution in the world, but it works.
+
+Just uncheck the  "Allow the computer to turn off this device to save power" option under
+
+```
+Device Manager
+-> Network Adapters
+        -> <Your network adapter>
+                -> Properties
+                        -> Power Management
+```
+
+
 <br>
 *I'll try to regularly update this post as I continue to customize my system.*
 
