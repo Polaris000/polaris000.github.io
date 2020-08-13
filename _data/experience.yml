@@ -1,16 +1,31 @@
+- name: Samsung Research, Bangalore
+  position: Summer Intern
+  link: "#9"
+  url:
+  body:
+    My team and I analysed RAN KPIs and identified correlation among them to ease the monitoring process for network operators. 
+    I also built a dynamic model which detects anomalies in real time, over existing statistical models which
+    require storing multiple scaling parameters for each unit of data.
+    Achieved an accuracy of over 90-97% for a few critical KPIs.
+
+    <br><br>
+    We also built a model to identify root cause(accountable raw KPI) for any anomalies in critical KPI.
+
 - name: GSoC'20
   position: Mentor at CHAOSS, GSoC'20
   link: "#8"
-  url: 
+  url:
   body:
-    After participating as a GSoC student developer with CHAOSS in 2019,
-    I'll be continuing my opensource journey with CHAOSS as a mentor this year.
-    Details will be updated soon.
+    I mentored Venu Vardhan Reddy Tekula on his project for Google Summer of Code'20 with CHAOSS.
+    <br><br>
+    The project involved building Quality Models for various metrics, making it easier to assess the health
+    of opensource projects and communities. As a mentor, my responsibilities included providing suggestions
+    and feedback and guiding Venu over the course of the project.
 
 - name: Medical Image Classification Research
   position: Medical Image Classification Student Researcher
   link: "#7"
-  url: .
+  url:
   body:
     I worked under Dr. Amit Dua and Murari Mandal to obtain significantly improved results on medical radiology image classification. The focus of the study was on the Stanford MURA dataset.
     <br><br>
