@@ -89,7 +89,24 @@ main {
 img {
   /*filter: grayscale(1);*/
   max-width: 100%;
-  vertical-align: middle; 
+  vertical-align: middle;
+
+}
+
+#card-left-image
+{
+  border-radius: 10px;
+  float: left;
+  height: 150px;
+}
+
+@media screen and (max-width: 600px) {
+  #card-left-image {
+    border-radius: 10px;
+    float: left;
+    height: 100px;
+    // width: 100%;
+ }
 }
 
 /*Appears at the top of every blog post*/
