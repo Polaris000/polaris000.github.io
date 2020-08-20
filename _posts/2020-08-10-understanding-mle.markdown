@@ -26,7 +26,6 @@ The likelihood function helps us find the best parameters for our distribution. 
 
 where $\theta$ is the parameter to maximize, $x_1, x_2, ... x_n$ are observations for n random variables from a distribution and $f$ is the joint density function of our distribution with the parameter $\theta$.
 
-The phrase "independent and identically distributed" is often used in statistics to talk about 
 
 The pipe (" \| ") is often replaced by a semi-colon, since $\theta$ isn't a random variable, but an unknown parameter.
 
