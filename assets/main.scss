@@ -1,5 +1,5 @@
 ---
----
+--- 
 
 /*Reset some basic elements*/
 
@@ -25,6 +25,7 @@ body{
   display: flex;
   min-height: 100vh;
   flex-direction: column;
+  overflow-x: hidden;
   }
 
 .big_wrapper
@@ -392,11 +393,13 @@ code {
 
    }
 
+// code  
 code {
   padding: 1px 5px;
   /*background-color: none; }*/
   }
 
+// Pre-formatted text
 pre {
   padding: 8px 12px;
   
@@ -417,7 +420,7 @@ pre {
  * Scrollbar
  */
 ::-webkit-scrollbar {
-  width: 3px;
+  width: 4px;
 }
 
 /* Track */
@@ -434,11 +437,16 @@ pre {
 }
 
 /* Handle on hover */
-::-webkit-scrollbar-thumb:hover {
+*:hover::-webkit-scrollbar{
+// ::-webkit-scrollbar-thumb:hover {
   background: #f15609;
-  width: 5px; 
+  width: 4px; 
 }
 
+::-webkit-scrollbar-thumb:hover {
+  background: #f15609;
+  width: 4px;
+}
 
 .left_posts_pane
 {
@@ -760,6 +768,7 @@ table {
   height: 100%;
   width: 100%;
   overflow-y: auto;
+  overflow-x: hidden;
    }
 
 .page-heading {
@@ -842,10 +851,10 @@ padding-top: 30px;}
   width: 50%;
 }
 
-  @media screen and (max-width: 800px) 
-  {
-    .banner-experience { width: inherit;}; 
-  }
+@media screen and (max-width: 800px) 
+{
+  .banner-experience { width: inherit;}; 
+}
 
 /*banner for the about section*/
 .banner-about
