@@ -13,7 +13,7 @@ title: About
 </div>
 
 <div class="banner-display banner-about">	
-  <b>I'm Aniruddha Karajgi</b>, a.k.a Polaris000, and I'm currently in my third year at the Pilani campus of BITS Pilani, Rajasthan, pursuing a Bachelor of Engineering in Computer Science along with a minor in Data Science. I was born in Mumbai, and moved to the United States soon after. After spending my early childhood there, I returned to India in 2006.
+  <b>I'm Aniruddha Karajgi</b>, a.k.a Polaris000, and I'm currently in my fourth year at the Pilani campus of BITS Pilani, Rajasthan, pursuing a Bachelor of Engineering in Computer Science along with a minor in Data Science. I was born in Mumbai, and moved to the United States soon after. After spending my early childhood there, I returned to India in 2006.
 
   <br><br>
   I was in high school when I first discovered programming. It was a python course on Codecademy. I had watched the first couple of lectures of MITOCW 6.0001 --- the introductory programming course at MIT --- and thought it would be a fun thing to try. And though programming was harder than I had initially anticipated, and I got discouraged several times, something always brought me back. My love for programming developed into a love for all things technical.
