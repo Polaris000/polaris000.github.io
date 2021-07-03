@@ -10,7 +10,7 @@ thumbnail: "/images/to_medium/thumbnail.jpg"
 toc: false
 ---
 
-The reason I decided to have a blog on my website in the first place was so that it was with everything else--my contact details and my portfolio.
+The reason I decided to have a blog on my website in the first place was so that it was in one place with everything else--my contact details and my portfolio.
 
 I started this blog in 2018 and though I'd been a reader on Medium for a few months at that point, it was only in January of this year that I decided to try writing there. So, I posted my Guide to GSoC post and was impressed by how easy it was to write on Medium.
 
