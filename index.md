@@ -7,7 +7,7 @@ title: About
 <div class="banner-display banner-head">
   <img id="aboutpagepic" src="/images/profile.jpg" >
   <h2 float:right class="main-intro">Hi. I am Aniruddha.<br>
-    Data scientist in the making.<br>
+    A Data scientist <del>in the making</del>.<br>
     Former backend web-developer.</h2>
   
 </div>
@@ -40,7 +40,7 @@ title: About
 <!-- experience -->
   <div class="banner-display banner-experience">
     <h2>Experience</h2>
-      I'm currently mentoring with CHAOSS as part of Google Summer of Code '20. I just finished interning at Samsung RnD, Bangalore. I have also worked with CHAOSS as a developer, for GSoC'19. In the past, I have worked at a startup  and for a government initiative. For more details, please have a look at the
+      I'm currently interning as a data scientist at Tekion. Last year, I mentored with CHAOSS as part of Google Summer of Code '20 and interned at Samsung RnD, Bangalore. I have also worked with CHAOSS as a developer, for GSoC'19. In the past, I have worked at a startup and for a government initiative. For more details, please have a look at the
       <a href="/experience/">Experience</a> page.
   </div>
 </div>
