@@ -98,7 +98,7 @@ img {
 {
   border-radius: 10px;
   float: left;
-  height: 150px;
+  height: 100px;
 }
 
 @media screen and (max-width: 600px) {
@@ -873,7 +873,7 @@ padding-top: 30px;}
   }
 
 /*banner for the experience section*/
-.banner-experience
+.banner-light-gray
 {
   background-color:#414141;
   float: right;
@@ -882,7 +882,7 @@ padding-top: 30px;}
 
 @media screen and (max-width: 800px) 
 {
-  .banner-experience { width: inherit;}; 
+  .banner-light-gray { width: inherit;}; 
 }
 
 /*banner for the about section*/
@@ -901,7 +901,7 @@ padding-top: 30px;}
   }
 
 /*banner for projects section*/
-.banner-projects
+.banner-dark-gray
 {
   background-color:#1b1c1c;
   float: left;
@@ -910,7 +910,7 @@ padding-top: 30px;}
 
   @media screen and (max-width: 800px) 
   {
-    .banner-projects {width: inherit;} 
+    .banner-dark-gray {width: inherit;} 
   }
 
 /*The banner corresponding to the heading on about page*/
@@ -929,7 +929,7 @@ padding-top: 30px;}
 
 
 /* The banner corresponding to the socials on about page*/
-.banner-social
+.banner-icons
 {
   background-color: #f753217d;
 }
@@ -938,9 +938,9 @@ padding-top: 30px;}
   display: flex;
   flex-wrap: wrap;
   list-style-type: none;
-  padding-left: 30px;
   font-size: 25px;
-  padding-right: 30px
+  padding-right: 20%;
+  padding-left: 20%;
 }
 @media screen and (max-width: 800px) {
   .skill-list {

@@ -23,13 +23,13 @@ title: About
 
 <div class="banner-two-col">
   <!-- projects -->
-  <div class="banner-display banner-projects">
+  <div class="banner-display banner-dark-gray">
     <h2>Projects</h2>
-      Over a the past couple of years, I've worked on several projects: some are full-fledged python packages and websites, like this one, while others focus on a core idea or a small  part of a framework. Some of my projects can be found on the
+      Over the past few of years, I've worked on several projects: some are full-fledged python packages and websites, like this one, while others focus on a core idea. Some of my projects can be found on the
       <a href="/projects/">Projects</a> page. 
   </div>
   <!-- experience -->
-  <div class="banner-display banner-experience">
+  <div class="banner-display banner-light-gray">
     <h2>Experience</h2>
       I'm currently interning as a data scientist at Tekion. Last year, I mentored with CHAOSS as part of Google Summer of Code '20 and interned at Samsung RnD, Bangalore. I have also worked with CHAOSS as a developer, for GSoC'19. In the past, I have worked at a startup and for a government initiative. For more details, please have a look at the
       <a href="/experience/">Experience</a> page.
@@ -37,7 +37,7 @@ title: About
 </div>
 
 <!-- contact social icons -->
-<div class="banner-display banner-social">
+<div class="banner-display banner-icons">
   <div id="shrinkicons">
     {% include social.html %}
   </div>
@@ -46,25 +46,24 @@ title: About
 
 <div class="banner-two-col">
   <!-- blog -->
-  <div class="banner-display banner-experience">
+  <div class="banner-display banner-light-gray">
     <h2>Blog</h2>
-    I write infrequently on several topics, ranging from a technical concept to the latest customizations on my laptop.
+    I write sporadically on several topics, ranging from various concepts in machine learning to the latest customizations on my laptop.
     <br><br>
-    You can find the other posts on my blog <a href="/blog/">here</a>.
+    I started writing in early 2019,
+    <br><br>
+    You can find my posts <a href="/blog/">here</a>.
   </div>
   <!-- latest post -->
-  <div class="banner-display banner-projects">
+  <div class="banner-display banner-dark-gray">
     <h2>Latest Post</h2>
       {%- for post in site.posts limit:1 -%}
       <a style="display: block;color: white" href="{{ post.url | relative_url }}">
-        <!-- <ul class="card-display">             -->
           <img id="latest-post-thumbnail" src="{{ post.thumbnail }}" />
             <br><br>
           <!-- post title -->
           <h3>
-            <!-- <a class="post-link" href="{{ post.url | relative_url }}"> -->
               {{ post.title | escape }} 
-            <!-- </a> -->
           </h3>
             {{ post.content | strip_html | truncatewords: 20 }}
         <!-- </ul> -->
@@ -74,7 +73,7 @@ title: About
 </div>
 
 <!-- Technical skills -->
-<div class="banner-display banner-social">
+<div class="banner-display banner-icons">
   <div id="shrinkicons">
     {% include skills.html %}
   </div>
