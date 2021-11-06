@@ -1,14 +1,14 @@
   <!-- gmail -->
   {%- if site.email -%}
               <a href="mailto:{{ site.email }}" title="Gmail">   
-                <img id="socialicon" src="/images/email.png" />
+                <img id="socialicon" src="/images/socialicons/email.png" />
               </a>
   {%- endif -%}
 
   <!-- medium -->
   {%- if site.email -%}
               <a href="https://medium.com/@Polaris000" title="Medium">   
-                <img id="socialicon" src="/images/medium.png" />
+                <img id="socialicon" src="/images/socialicons/medium.png" />
               </a>
   {%- endif -%}
 
@@ -16,7 +16,7 @@
   <!-- Quora Account -->
   {%- if site.quora_username -%}
       <a href="https://www.quora.com/profile/{{ site.quora_username| cgi_escape | escape }}" title="Quora">
-          <img id="socialicon" src="/images/quora.png" />
+          <img id="socialicon" src="/images/socialicons/quora.png" />
       </a>
   {%- endif -%}
 
@@ -25,7 +25,7 @@
   {%- if site.github_username -%}
 
       <a href="https://github.com/{{ site.github_username| cgi_escape | escape }}" title="GitHub">
-          <img id="socialicon" src="/images/github-logo.png" />
+          <img id="socialicon" src="/images/socialicons/github-logo.png" />
       </a>
 
   {%- endif -%}
@@ -35,7 +35,7 @@
   {%- if site.linkedin_username -%}
 
       <a href="https://www.linkedin.com/in/{{ site.linkedin_username| cgi_escape | escape }}" title="LinkedIn">
-            <img id="socialicon" src="/images/linkedin.png" />
+            <img id="socialicon" src="/images/socialicons/linkedin.png" />
       </a>
 
   {%- endif -%}
@@ -46,7 +46,7 @@
     {% capture usernum%}{{site.stackoverflow_usernum}}{%endcapture%}
 
       <a href="https://stackoverflow.com/users/{{ usernum | escape }}" title="Stackoverflow">
-          <img id="socialicon" src="/images/stack-overflow.png" />
+          <img id="socialicon" src="/images/socialicons/stack-overflow.png" />
       </a>
 
   {%- endif -%}
