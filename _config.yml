@@ -11,12 +11,14 @@ linkedin_username: polaris000
 quora_username: Aniruddha-Karajgi
 goodreads_username: Polaris000
 stackoverflow_usernum: 8729682
+twitter_username: polaris000_soc
+instagram_username: polaris000_soc
 
 # Build settings
 markdown: kramdown
 theme: minima
-plugins:
-  - jekyll-feed
+# plugins:
+#   - jekyll-feed
 
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
