@@ -171,8 +171,8 @@ iframe
 
   @media screen and (max-width: 1000px) {
      #socialicon {
-        width: 80px;
-        height: 80px;
+        width: 40px;
+        height: 40px;
         padding-right: 55px;
         padding-left: 55px;
         padding-bottom: 15px;
@@ -326,7 +326,7 @@ a {
 }
 
 // used as the "Head back to the blog" button (currently on the tags side panel)
-.button-return-to-blog
+.button-return-to-blog, .button-return-to-home
 {
   background-color: #1b1b1b;
   /*dark gray - black*/
@@ -340,9 +340,9 @@ a {
   border-radius: 3px; 
 }
 
-.button-return-to-blog a:link
+.button-return-to-blog, .button-return-to-home a:link
 { 
-  color: black;
+  color: rgb(255, 255, 255);
 }
 
 
@@ -820,14 +820,14 @@ padding-top: 30px;}
 /*the heading on the about page*/
 .main-intro
 {
-  font-size: 40px;
+  font-size: 80px;
 }
 
   @media screen and (max-width: 1000px)
   {
     .main-intro
     {
-      font-size: 35px;
+      font-size: 40px;
     }
   }
 
@@ -835,6 +835,8 @@ padding-top: 30px;}
 /*Home page banners (each section of the page)*/
 
 /*This appears on the landing page*/
+
+// General banner class
 .banner-display
 {
   box-shadow: 0px 3px 8px black;
@@ -876,6 +878,15 @@ padding-top: 30px;}
 {
    background-color:#11100f;
 }
+  @media screen and (min-width: 800px) 
+  {
+    .banner-about {
+      width: inherit;
+      padding-left: 100px;
+      padding-right: 100px;
+      font-size: 23px;
+    }
+  }
 
 /*banner for projects section*/
 .banner-projects
@@ -894,8 +905,18 @@ padding-top: 30px;}
 .banner-head
 {
    background-color:#4e222200;
+   text-align: center;
+   padding-top: 120px;
 }
+  @media screen and (max-width: 800px) {
+    .banner-head {
+      padding-top: 80px; 
+    }
+  }
 
+
+
+/* The banner corresponding to the socials on about page*/
 .banner-social
 {
   background-color: #f753217d;
