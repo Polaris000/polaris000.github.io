@@ -44,4 +44,4 @@ google-analytics: true
   #   - create a tag page in tags folder
   #   - on the page, update site.tags.<tag-name> to the new tag name
 
-tags__: [GSoC, ComputerProgrammingTA, Misc]
+tags__: [GSoC, ComputerProgrammingTA, Misc, Rasa]
