@@ -5,34 +5,43 @@ layout: specific_info_sidebar
     <div class="left_posts_pane">
 
 
-            <!-- displays all posts with a particular tag -->
-
-
-
-          {% if page.title contains "Experience" %}
+        {% if page.title contains "Experience" %}
 
           	{{ "Experience" }} <br>
 
             {% for item in site.data.experience %}
-			    <a href="{{ item.link }}"> <br><br>
-			      {{ item.name }}
+			    <a href="{{ site.data.experience.size | minus: forloop.index | plus: 1 | prepend: '#'}}"> <br><br>
+			      {{ item.position }}<br>
+                  <span style="color: white;font-size: 17px;">{{ item.name  }}</span>        
 			    </a>
   			{% endfor %}
           	
-          {% endif %}
+        {% endif %}
 
 
-           {% if page.title contains "Education" %}
+        {% if page.title contains "Education" %}
 
           	{{ "Education" }} <br>
 
             {% for item in site.data.education %}
-			    <a href="{{ item.link }}"> <br><br>
+			    <a href="{{ site.data.education.size | minus: forloop.index | plus: 1 }}"> <br><br>
 			      {{ item.name }}
 			    </a>
   			{% endfor %}
           	
-          {% endif %}
+        {% endif %}
+
+        <!-- {% if page.title contains "Projects" %}
+
+          	{{ "Projects" }} <br>
+
+            {% for item in site.data.projects %}
+			    <a href="{{ site.data.projects.size | minus: forloop.index | plus: 1 }}"> <br><br>
+			      {{ item.name }}
+			    </a>
+  			{% endfor %}
+          	
+        {% endif %} -->
 
 
           

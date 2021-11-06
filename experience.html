@@ -4,128 +4,33 @@ title: Experience
 permalink: /experience/
 ---
 
-<!-- Summer Intern at Samsung Research, Bangalore-->
-<div class="card-display">
-  <img id="card-left-image" src="/images/experience/samsunglogo.png" height="200" hspace="10">
-  <a href="" id="9">
-    <h3>Summer Intern at Samsung Research, Bangalore</h3>
-  </a>
-  
-  My team and I analysed RAN KPIs and identified correlation among them to ease the monitoring process for network operators.
-  I also built a dynamic model which detects anomalies in real time, over existing statistical models which
-  require storing multiple scaling parameters for each unit of data.
-  Achieved an accuracy of over 90-97% for a few critical KPIs.
+{% for item in site.data.experience %}
+  <div class="card-display">
+    <img id="card-left-image" src="/images/experience/{{ item.thumbnail }}" height="200" hspace="10">
+    {% if item.url %}
+      <a href="{{ item.url }}" id="{{ site.data.experience.size | minus: forloop.index | plus: 1 }}">
+    {% else %}
+      <a id="{{ site.data.experience.size | minus: forloop.index | plus: 1 }}">
+    {% endif %}
 
-  <br><br>
+      <a href="{{ item.url }}" id="{{ site.data.experience.size | minus: forloop.index | plus: 1 }}">
+        <h3>{{ item.position }}</h3></a>
+        <h4>{{ item.name }}</h4>
+        {% assign start_date = item.start_date | date: "%b %Y" %}
+        {% if item.end_date %}
+          {% assign end_date = item.end_date | date: "%b %Y" %}
+        {% else %}
+          {% assign end_date = "now" %}
+        {% endif %}
+        {% assign duration = item.end_date | date: "%b %Y" %}
 
-  We also built a model to identify root cause(accountable raw KPI) for any anomalies in critical KPI.
+        <!-- {% assign myVar="now" | date: "%s" %}{{ '2020-04-09' | date: "%s" | minus: myVar | divided_by: 3600 | divided_by: 24 | round }} -->
 
-</div>
+        <span class="post-meta">{{ start_date | append: ' - ' | append: end_date }}</span><br>
+        {{ item.body }}
+  </div>
+  <br>
+{% endfor %}
+
 
 <br>
-
-<!-- GSoC'20 Mentor-->
-<div class="card-display">
-  <img id="card-left-image" src="/images/experience/gsoclogo.png" height="150" hspace="10">
-  <a href="" id="8">
-    <h3>Google Summer of Code 2020: Mentor with CHAOSS</h3>
-  </a>
-  
-  I mentored Venu Vardhan Reddy Tekula on his project for Google Summer of Code'20 with CHAOSS.
-
-  <br><br>
-  The project involved building Quality Models for various metrics, making it easier to assess the health
-  of opensource projects and communities. As a mentor, my responsibilities included providing suggestions
-  and feedback and guiding Venu over the course of the project.
-
-</div>
-
-<br>
-
-<!-- MURA Dataset under Dr. Amit Dua-->
-  <div class="card-display">
-    <img id="card-left-image" src="/images/experience/bits_logo.png" height="150" hspace="10">
-    <a href="" id="7">
-      <h3>Medical Image Classification Research</h3>
-    </a>
-    I worked under Dr. Amit Dua and Murari Mandal to obtain significantly improved results on medical radiology image classification. The focus of the study was on the Stanford MURA dataset.
-    <br><br>
-    The dataset was part of an online competition held by
-    Stanford University. The study tests conventional techniques like vanilla CNNs and compares
-    them to the performance of the state-of-the-art model by Stanford. It also discusses a few other
-    approaches which I tried but were not significant and did not perform as well as I had initially
-    hoped.
-    <br><br>
-    The study examines another technique which uses the concept of Attention. Finally, the
-    project attempts another approach by combining a DenseNet with a Hierarchical Attention
-    Network and then concludes by suggesting potential strategies which may give promising
-    results.
-  </div>
-
-  <br>
-
-
-<!-- Telangana E-governance-->
-  <div class="card-display">
-    <img id="card-left-image" src="/images/experience/telanganaegovlogo.png" height="150" hspace="10">
-    <a href="https://it.telangana.gov.in/sectors/e-governance/" id="6">
-      <h3>E-governance, Telangana</h3>
-    </a>
-    I worked under the Emerging Technologies wing of Telangana, e-governance. I was a part of the Blockchain District Initiative team, whose aim was to facilitate in the growth of blockchain development in Hyderabad, and to reach the government's goal of making Hyderabad the blockchain hub of India.
-    <br><br>
-    I worked on several areas of the project, like designing the structure and content for the official website, organizing the first Blockchain District meet-up, curating a list of all major organizations involved in blockchain technology and analyzing trends in the data. I also performed a comparative analysis of established blockchain hubs around the world with Hyderabad's upcoming hub.
-  </div>
-
-  <br>
-
-<!-- GSoC'19 -->
-  <div class="card-display">
-    <img id="card-left-image" src="/images/experience/gsoclogo.png" height="150" hspace="10">
-    <a href="https://summerofcode.withgoogle.com/projects/#6557010399592448" id="5">
-      <h3>Google Summer of Code 2019: Developer</h3>
-    </a>
-    I was accepted as a Google Summer of Code student for CHAOSS. My project dealt with analyzing data fetched via Perceval and creating reference implementations for CHAOSS metrics. I extensively used Pandas, Matplotlib and Jupyter notebooks. More information about my project can be found <a href="https://summerofcode.withgoogle.com/archive/2019/projects/4788572886925312/">here</a>.
-  </div>
-
-
-  <br>
-  
-<!-- Teaching Assistant Computer Programming -->
-  <div class="card-display">
-    <img id="card-left-image" src="/images/experience/bits_logo.png" height="150" hspace="10">
-    <h3 id="4">Teaching Assistant for Computer Programming</h3>
-    I was selected for the post of teaching assistant for the introductory programming course at Bits Pilani, which covers the basics of C and the Unix command line. As a teaching assistant, my duties included conducting lab sessions as well as a once-a-week doubt-clearing session with my students. Along with furthering the depth of my understanding, this opportunity helped me improve my leadership and communication skills.
-  </div>
-
-
-  <br>
-
-<!-- Machine Learning Intern at CereLabs -->
-  <div class="card-display">
-    <img id="card-left-image" src="/images/experience/cerelabslogo.png" height="150" hspace="10">
-    <a href="http://cerelabs.com/" id="3"><h3>Machine Learning Intern at CereLabs</h3></a>
-    My first internship. I tested several models for denoising and deblurring images experience/of printed text. I tested several NLP models and finally went with conditional random fields to improve parsing of addresses into sub fields. I used Openstreetmap data for this.
-  </div>
-
-
-  <br>
-
-<!-- ACM -->
-  <div class="card-display">
-    <img id="card-left-image" src="/images/experience/acmbitsplogo.png" height="150" hspace="10">
-    <a href="http://bitsacm.herokuapp.com/" id="2"><h3>Member of the Backend and Machine Learning Department at ACM, Bits Pilani</h3></a>
-    I was part of the backend web development team as well as the Machine Learning team. I worked to design fest websites with Django and conducted a backend web development workshop with my team. As part of the ML team, we created basic projects, that dealt with a core idea of ML to improve our understanding of the field.
-  </div>
-
-
-  <br>
-  
-<!-- Coding Club -->
-  <div class="card-display">
-    <img id="card-left-image" src="/images/experience/codingclublogo.png" height="150" hspace="10">
-     <a href="https://www.facebook.com/codingclubpilani/" id="1"><h3>Backend Developer and ML Enthusiast at Coding Club</h3></a>
-      I became a member of this club in my first year at BITS Pilani. I was a backend web developer for a while, but then also joined the ML team. I worked on the backend part of several websites, especially those of fests and other major events. In my second year, I helped the new first year recruits get a good grasp of Django, the Unix command line and git.<br><br>
-      The ML team organized a hackathon and encouraged its members to pursue team and individual projects.
-  </div>
-
-  <br>
