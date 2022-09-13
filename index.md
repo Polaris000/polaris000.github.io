@@ -9,6 +9,8 @@ title: About
   <h1 float:right class="main-intro">Hi. I'm Aniruddha,</h1>
       &bull;
     <h2>a Data scientist.</h2>
+
+    Quick Note: This website will not be updated going forwared. Head over to my new website at [polaris000.com](polaris000.com)
   
 </div>
 
