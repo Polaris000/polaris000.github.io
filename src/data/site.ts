@@ -1,14 +1,15 @@
 export const SITE = {
   name: 'Aniruddha Karajgi',
+  shortName: 'Ani',
   handle: 'Polaris000',
   role: 'Senior Data Scientist',
   company: 'Tesla',
   location: 'Fremont, California',
   email: 'akarajgi0@gmail.com',
   url: 'https://polaris000.github.io',
-  tagline: 'Statistical modeling, applied machine learning, and writing on the mathematics behind both.',
+  version: 'v15.0.0',
   description:
-    'Aniruddha Karajgi — Senior Data Scientist at Tesla. M.S. in Computer Science from NYU. Applied machine learning, decision sciences, statistical modeling, and technical writing.',
+    'Aniruddha (Ani) Karajgi — Senior Data Scientist at Tesla. Pretraining, SFT, statistical modeling, applied ML, and 500k+ views across ~50 technical articles.',
   socials: [
     { label: 'GitHub', href: 'https://github.com/Polaris000' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/polaris000' },
@@ -35,7 +36,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Senior Data Scientist',
     period: 'May 2024 — Present',
     location: 'Fremont, CA',
-    // Intentionally left blank per Aniruddha — ready to iterate on when ready.
+    // Intentionally left blank — ready to iterate.
   },
   {
     org: 'Tekion Corp',
@@ -43,12 +44,12 @@ export const EXPERIENCE: ExperienceItem[] = [
     period: 'Jan 2021 — Jul 2023',
     location: 'Bengaluru, India',
     summary:
-      'Progressed from intern to Data Scientist II across 2.5+ years building production NLP, computer vision, and recommendation systems for automotive retail.',
+      'Grew from intern to Data Scientist II over 2.5+ years shipping production NLP, computer vision, and recommendation systems across automotive retail.',
     highlights: [
-      'Built sequence models recommending optimal dealership customer outreach channel, timing, and frequency (0.76 accuracy) and improved lead conversion predictors from 0.79 to 0.87 AUC-Recall@k with feature explainability.',
-      'Deployed LLM-based conversation summarization for customer support workflows and prototyped a YOLO vehicle damage detector (AP0.5 = 0.72) designed for live dealership CCTV.',
-      'Architected context-aware conversational agents using transformers and Conditional Random Fields for intent classification and entity extraction, driving measurable revenue growth.',
-      'Built a multi-label service description classifier (Random Forests with threshold tuning) that tripled recall, F1, and coverage (~0.25 → ~0.75) at 0.88 precision; filed a patent on textual training data generation for service recommendations.',
+      'Owned customer-outreach optimization with sequence models predicting channel, timing, and frequency (0.76 accuracy), and lifted dealership lead-conversion ranking from 0.79 to 0.87 AUC-Recall@k with feature explainability.',
+      'Cut customer-support review overhead using LLM conversation summarization, and built a real-time YOLO vehicle-damage detector (AP0.5 = 0.72) targeted for live dealership service-lane CCTV.',
+      'Architected production conversational agents (transformers + CRFs for intent and entity extraction with out-of-scope handling) that automated dealership and customer workflows and drove direct ML revenue growth.',
+      'Tripled recall, F1, and coverage (~0.25 → ~0.75 at 0.88 precision) for multi-label vehicle service classification via threshold-tuned Random Forests — work granted as US Patent 11,397,973.',
     ],
     areas: ['Recommender Systems', 'NLP', 'Computer Vision', 'LLMs'],
   },
@@ -58,10 +59,10 @@ export const EXPERIENCE: ExperienceItem[] = [
     period: 'May 2020 — Jul 2020',
     location: 'Bengaluru, India',
     summary:
-      'Real-time anomaly detection and root-cause attribution across Radio Access Network (RAN) telemetry.',
+      'Real-time anomaly detection and root-cause attribution across Radio Access Network (RAN) telemetry for network operators.',
     highlights: [
-      'Replaced static per-unit statistical baselines with a dynamic clustering-based anomaly detector (DBSCAN), achieving >0.90 scores on critical network KPIs.',
-      'Modeled inter-KPI correlations to attribute critical metric anomalies back to underlying raw network signals.',
+      'Replaced static per-unit statistical baselines with a dynamic clustering-based detector (DBSCAN) requiring far less operational overhead, scoring >0.90 on critical network KPIs.',
+      'Modeled inter-KPI correlations to trace high-level network anomalies back to accountable raw signals.',
     ],
     areas: ['Anomaly Detection', 'Time Series'],
   },
@@ -71,10 +72,10 @@ export const EXPERIENCE: ExperienceItem[] = [
     period: '2019 — 2020',
     location: 'Open Source (Remote)',
     summary:
-      'Contributed open-source analytics reference implementations and later mentored a GSoC developer under the Linux Foundation CHAOSS project.',
+      'Built open-source analytics reference implementations and later mentored a GSoC developer under the Linux Foundation CHAOSS project.',
     highlights: [
-      'GSoC \'20 Mentor: Guided project scope and technical design for open-source community health Quality Models built on GitHub, Git, and mailing-list telemetry.',
-      'GSoC \'19 Developer (4% acceptance rate): Built reference metric implementations and analysis pipelines over Perceval data.',
+      "GSoC '20 Mentor: Scoped and guided open-source community health Quality Models built over GitHub, Git, and mailing-list telemetry.",
+      "GSoC '19 Developer (4% acceptance rate): Authored reference metric implementations and analysis pipelines over Perceval data.",
     ],
     areas: ['Open Source', 'Data Analysis', 'Python'],
   },
@@ -86,7 +87,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     summary:
       'Medical radiology classification on the Stanford MURA dataset with Dr. Amit Dua and Dr. Murari Mandal.',
     highlights: [
-      'Benchmarked CNN and attention architectures against Stanford baselines; introduced self-attention for a +5.6% lift in macro-precision and explored DenseNet + Hierarchical Attention Networks in PyTorch.',
+      'Benchmarked CNN and attention architectures against Stanford baselines; introduced self-attention for a +5.6% gain in macro-precision and explored DenseNet + Hierarchical Attention Networks in PyTorch.',
     ],
     areas: ['Computer Vision', 'Medical Imaging', 'PyTorch'],
   },
@@ -108,8 +109,12 @@ export const EDUCATION = [
 ];
 
 export const PATENT = {
+  number: 'US 11,397,973 B1',
+  status: 'Granted Jul 2022',
   title: 'Generating training data for machine learning model for providing recommendations for services',
-  context: 'Filed during applied NLP & recommender systems work at Tekion Corp.',
+  summary:
+    'Automatically classifies unstructured historical service records into canonical service categories to generate labeled training data at scale — powering likelihood-based service recommendations.',
+  url: 'https://patents.google.com/patent/US11397973B1/en',
 };
 
 export interface ProjectItem {
@@ -171,7 +176,7 @@ export const PROJECTS: ProjectItem[] = [
     tagline: 'Data-driven healthcare facility placement across New York City.',
     description:
       'Integrates TIGER/Line shapefiles, American Community Survey demographics, and NYS health facility records to formulate a spatial optimization objective identifying underserved neighborhoods for new clinical capacity.',
-    metric: 'NYU Graduate Big Data · Multi-source geospatial pipeline over NYC',
+    metric: 'Multi-source geospatial pipeline over NYC',
     repoUrl: 'https://github.com/Polaris000/UrbanHealthOpt',
   },
   {
@@ -186,63 +191,44 @@ export const PROJECTS: ProjectItem[] = [
   },
 ];
 
-export const READING_SHELVES = [
+export interface GalleryItem {
+  src: string;
+  alt: string;
+  medium: 'Digital Painting' | 'Photography';
+  caption: string;
+  wide?: boolean;
+}
+
+export const GALLERY: GalleryItem[] = [
   {
-    shelf: 'Fantasy & Fiction',
-    description: 'Long-form worldbuilding and mystery — a habit going back to age eight and nearly a thousand books.',
-    books: [
-      {
-        title: 'The Way of Kings',
-        author: 'Brandon Sanderson',
-        note: 'Epic fantasy at its most architecturally ambitious.',
-      },
-      {
-        title: 'The Name of the Wind',
-        author: 'Patrick Rothfuss',
-        note: 'Prose rhythm and unreliable storytelling.',
-      },
-      {
-        title: 'The Murder of Roger Ackroyd',
-        author: 'Agatha Christie',
-        note: 'Classic puzzle-box plotting.',
-      },
-    ],
+    src: '/images/gallery/gnarled-tree-sketch.png',
+    alt: 'Monochrome digital painting of a gnarled tree painted on iPad Pro with Sketchbook',
+    medium: 'Digital Painting',
+    caption: 'iPad Pro · Sketchbook',
+    wide: true,
   },
   {
-    shelf: 'Probability & Science',
-    description: 'Books that sharpen statistical intuition and how models meet messy reality.',
-    books: [
-      {
-        title: 'Statistical Rethinking',
-        author: 'Richard McElreath',
-        note: 'Bayesian modeling and causal graphs taught the way they should be.',
-      },
-      {
-        title: 'The Book of Why',
-        author: 'Judea Pearl & Dana Mackenzie',
-        note: 'Causal inference from counterfactuals up.',
-      },
-      {
-        title: 'All of Statistics',
-        author: 'Larry Wasserman',
-        note: 'Concise reference bridging probability and inference.',
-      },
-    ],
+    src: '/images/gallery/water-droplets.jpg',
+    alt: 'Monochrome macro photograph of water droplets on a wet surface',
+    medium: 'Photography',
+    caption: 'Macro · Monochrome',
   },
   {
-    shelf: 'Craft & Systems',
-    description: 'Thinking clearly about engineering, design, and writing.',
-    books: [
-      {
-        title: 'The Visual Display of Quantitative Information',
-        author: 'Edward Tufte',
-        note: 'Clarity, density, and eliminating chartjunk.',
-      },
-      {
-        title: 'Designing Data-Intensive Applications',
-        author: 'Martin Kleppmann',
-        note: 'Foundational systems thinking for real-world data pipelines.',
-      },
-    ],
+    src: '/images/gallery/leaf-paving.jpg',
+    alt: 'Monochrome photograph of a fallen leaf on dark paving tiles',
+    medium: 'Photography',
+    caption: 'Street · Monochrome',
+  },
+  {
+    src: '/images/gallery/fabric-weave.jpg',
+    alt: 'Monochrome close-up photograph of woven textile geometry',
+    medium: 'Photography',
+    caption: 'Texture Study',
+  },
+  {
+    src: '/images/gallery/patterned-textile.jpg',
+    alt: 'Monochrome macro photograph of patterned dark fabric',
+    medium: 'Photography',
+    caption: 'Pattern Study',
   },
 ];

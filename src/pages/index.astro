@@ -1,31 +1,33 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE, EXPERIENCE, EDUCATION, PATENT, PROJECTS } from '../data/site';
+import { EXPERIENCE, PATENT, PROJECTS, GALLERY } from '../data/site';
 import { getAllWriting } from '../lib/writing';
 
 const allPosts = await getAllWriting();
-const featuredWriting = allPosts.filter((p) => p.category !== "GSoC '19").slice(0, 6);
+const mainWriting = allPosts.filter((p) => p.category !== "GSoC '19");
+const latestPost = mainWriting[0];
+const featuredWriting = mainWriting.slice(0, 6);
 const featuredProject = PROJECTS.find((p) => p.featured);
 const otherProjects = PROJECTS.filter((p) => !p.featured);
 ---
 
 <BaseLayout currentPath="/">
   <!-- Hero -->
-  <section class="hero">
+  <section class="hero" style="padding-bottom: clamp(3rem, 6vw, 4.5rem);">
     <div class="container">
       <p class="eyebrow">Senior Data Scientist · Fremont, CA</p>
       <div class="hero-grid">
         <div>
           <h1 class="display-title">
-            Statistical modeling, applied ML, and <em>clear mathematical writing.</em>
+            I make models <em>slightly less wrong.</em>
           </h1>
           <p class="lead hero-bio">
-            I'm <strong>Aniruddha Karajgi</strong> — Senior Data Scientist at Tesla, with an M.S. in
-            Computer Science from NYU and four+ years building production systems across decision
-            sciences, NLP, computer vision, and recommender systems.
+            I'm <strong>Ani</strong> — Senior Data Scientist at Tesla. Graduate degree in CS from
+            NYU on top of a computer science undergrad, with four+ years shipping ML across
+            pretraining, SFT, statistical modeling, and decision sciences.
           </p>
           <div class="hero-actions">
-            <a href="/writing" class="pill-btn">Read Writing →</a>
+            <a href="/writing" class="pill-btn">Explore Writing →</a>
             <a href="/work" class="text-link">Work &amp; Experience <span class="arrow">→</span></a>
           </div>
         </div>
@@ -37,29 +39,113 @@ const otherProjects = PROJECTS.filter((p) => !p.featured);
           </div>
           <div class="meta-item">
             <span class="meta-label">Focus</span>
-            <span class="meta-value">Decision Sciences, Causal Inference, Statistical Modeling &amp; Applied ML</span>
+            <span class="meta-value">Pretraining &amp; SFT, Statistical Modeling, Causal Inference &amp; Applied ML</span>
           </div>
           <div class="meta-item">
             <span class="meta-label">Education</span>
-            <span class="meta-value">M.S. Computer Science, NYU<br />B.E. Computer Science, BITS Pilani</span>
+            <span class="meta-value">M.S. in Computer Science, NYU<br /><span class="muted">following an undergrad in Computer Science</span></span>
           </div>
           <div class="meta-item">
             <span class="meta-label">Writing</span>
-            <span class="meta-value">13+ articles in Towards Data Science · 150k+ reads</span>
+            <span class="meta-value">500k+ views across ~50 articles</span>
           </div>
         </aside>
       </div>
     </div>
   </section>
 
-  <!-- Selected Writing -->
+  <!-- Muted Latest Post Strip -->
+  {latestPost && (
+    <div class="latest-strip" role="region" aria-label="Latest post">
+      <div class="container">
+        <a
+          href={latestPost.href}
+          class="latest-strip-link"
+          target={latestPost.external ? '_blank' : undefined}
+          rel={latestPost.external ? 'noopener noreferrer' : undefined}
+        >
+          <span class="latest-strip-left">
+            <span class="latest-badge">Latest</span>
+            <span class="latest-title">{latestPost.title}</span>
+            {latestPost.subtitle && <span class="latest-sub">— {latestPost.subtitle}</span>}
+          </span>
+          <span class="latest-meta">
+            {latestPost.publication} · {latestPost.dateLabel}{latestPost.external ? ' ↗' : ' →'}
+          </span>
+        </a>
+      </div>
+    </div>
+  )}
+
+  <!-- 1. Experience & Patent (First section per review) -->
+  <section class="section section--cream" aria-labelledby="career-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Experience</p>
+          <h2 class="section-heading" id="career-heading">
+            Where I've worked
+          </h2>
+        </div>
+        <a href="/work" class="text-link">
+          Full timeline <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <div class="career-grid">
+        <div>
+          <ul class="timeline">
+            {EXPERIENCE.slice(0, 4).map((item) => (
+              <li class="timeline-item">
+                <span class="timeline-period">{item.period}</span>
+                <div>
+                  <h3 class="timeline-org">{item.org}</h3>
+                  <p class="timeline-role">{item.role}</p>
+                  {item.summary && <p class="timeline-summary">{item.summary}</p>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <div class="credential-block" style="margin-bottom: 0;">
+            <p class="eyebrow">Granted Patent</p>
+            <div class="patent-card">
+              <p class="credential-meta" style="margin-top: 0; margin-bottom: 0.4rem;">
+                {PATENT.number} · {PATENT.status}
+              </p>
+              <p class="credential-title" style="font-size: 1.18rem; line-height: 1.32;">
+                {PATENT.title}
+              </p>
+              <p class="credential-sub" style="margin-top: 0.6rem; line-height: 1.58;">
+                {PATENT.summary}
+              </p>
+              <div style="margin-top: 1rem;">
+                <a
+                  href={PATENT.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  Google Patents <span class="arrow">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Selected Writing -->
   <section class="section" aria-labelledby="writing-heading">
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="eyebrow">Selected Writing</p>
+          <p class="eyebrow">Writing</p>
           <h2 class="section-heading" id="writing-heading">
-            Essays on probability, <em>statistics,</em> and systems.
+            Recent articles &amp; notes
           </h2>
         </div>
         <a href="/writing" class="text-link">
@@ -92,18 +178,18 @@ const otherProjects = PROJECTS.filter((p) => !p.featured);
     </div>
   </section>
 
-  <!-- Selected Work / Technical Projects -->
+  <!-- 3. Selected Projects (Calm Karpathy-style header) -->
   <section class="section" aria-labelledby="work-heading">
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="eyebrow">Selected Projects</p>
+          <p class="eyebrow">Projects</p>
           <h2 class="section-heading" id="work-heading">
-            Models built from <em>first principles.</em>
+            Things I've built
           </h2>
         </div>
-        <a href="/work" class="text-link">
-          Full work &amp; experience <span class="arrow">→</span>
+        <a href="/work#projects" class="text-link">
+          All selected projects <span class="arrow">→</span>
         </a>
       </div>
 
@@ -180,75 +266,18 @@ const otherProjects = PROJECTS.filter((p) => !p.featured);
     </div>
   </section>
 
-  <!-- Career & Credentials (Warm Cream Band) -->
-  <section class="section section--cream" aria-labelledby="career-heading">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">Experience &amp; Background</p>
-          <h2 class="section-heading" id="career-heading">
-            Industry, research, and <em>open source.</em>
-          </h2>
-        </div>
-        <a href="/work#experience" class="text-link">
-          Detailed timeline <span class="arrow">→</span>
-        </a>
-      </div>
-
-      <div class="career-grid">
-        <div>
-          <ul class="timeline">
-            {EXPERIENCE.slice(0, 4).map((item) => (
-              <li class="timeline-item">
-                <span class="timeline-period">{item.period}</span>
-                <div>
-                  <h3 class="timeline-org">{item.org}</h3>
-                  <p class="timeline-role">{item.role}</p>
-                  {item.summary && <p class="timeline-summary">{item.summary}</p>}
-                </div>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        <div>
-          <div class="credential-block">
-            <p class="eyebrow">Education</p>
-            <ul class="credential-list">
-              {EDUCATION.map((ed) => (
-                <li>
-                  <p class="credential-title">{ed.school}</p>
-                  <p class="credential-sub">{ed.degree} · {ed.focus}</p>
-                  <p class="credential-meta">{ed.period}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div class="credential-block">
-            <p class="eyebrow">Patent</p>
-            <div class="patent-card">
-              <p class="credential-title">{PATENT.title}</p>
-              <p class="credential-sub">{PATENT.context}</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Personal / Off the Clock -->
+  <!-- 4. Off the Clock -->
   <section class="section" aria-labelledby="personal-heading">
     <div class="container">
       <div class="section-head">
         <div>
           <p class="eyebrow">Off the Clock</p>
           <h2 class="section-heading" id="personal-heading">
-            Illustration, photography, and <em>long books.</em>
+            Art, photography, and <em>reading.</em>
           </h2>
         </div>
         <a href="/personal" class="text-link">
-          Art &amp; Reading <span class="arrow">→</span>
+          See gallery &amp; notes <span class="arrow">→</span>
         </a>
       </div>
 
@@ -256,27 +285,28 @@ const otherProjects = PROJECTS.filter((p) => !p.featured);
         <div class="personal-panel">
           <h3>Art &amp; Photography</h3>
           <p>
-            Outside of models and code, I paint digitally on iPad Pro and shoot candid street and
-            landscape photography. Selected studies and snapshots live on Instagram.
+            I paint on an iPad Pro using Sketchbook, and for photography I use my top-of-the-line
+            professional… mid-range smartphone camera.
           </p>
-          <a
-            href="https://instagram.com/polaris000_soc"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="text-link"
-          >
-            @polaris000_soc <span class="arrow">↗</span>
+          <a href="/personal#art" class="text-link">
+            View gallery <span class="arrow">→</span>
           </a>
+          <div class="mini-gallery">
+            {GALLERY.slice(0, 3).map((item) => (
+              <img src={item.src} alt={item.alt} loading="lazy" />
+            ))}
+          </div>
         </div>
 
         <div class="personal-panel">
           <h3>Reading</h3>
           <p>
-            Nearly a thousand books since age eight — mostly sprawling epic fantasy and classic
-            mysteries, balanced by statistical inference, causal reasoning, and systems design.
+            The first novel I ever read was a book from the Famous Five series at the age of eight.
+            Fifteen years and almost a thousand books later, I still read across high fantasy,
+            mystery, non-fiction, and machine learning.
           </p>
           <a href="/personal#reading" class="text-link">
-            Browse the shelf <span class="arrow">→</span>
+            Reading notes <span class="arrow">→</span>
           </a>
         </div>
       </div>

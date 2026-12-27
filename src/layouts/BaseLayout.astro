@@ -134,6 +134,7 @@ const isActive = (href: string) => {
                 <li><a href="/work">Work &amp; Experience</a></li>
                 <li><a href="/writing">Writing</a></li>
                 <li><a href="/personal">Art &amp; Reading</a></li>
+                <li><a href="/changelog">Changelog</a></li>
               </ul>
             </div>
 
@@ -154,7 +155,12 @@ const isActive = (href: string) => {
 
         <div class="footer-bottom">
           <span>© {new Date().getFullYear()} {SITE.name}</span>
-          <span>polaris000.github.io</span>
+          <span>
+            polaris000.github.io ·{' '}
+            <a href="/changelog" style="text-decoration: underline; text-underline-offset: 3px;">
+              {SITE.version}
+            </a>
+          </span>
         </div>
       </div>
     </footer>
