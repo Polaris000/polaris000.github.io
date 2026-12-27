@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { GALLERY } from '../data/site';
+---
+
+<BaseLayout
+  title="Personal — Art & Reading"
+  description="Digital painting on iPad Pro, monochrome photography, and reading notes by Ani."
+  currentPath="/personal"
+>
+  <section class="hero" style="padding-bottom: clamp(2.5rem, 5vw, 4rem);">
+    <div class="container">
+      <p class="eyebrow">Off the Clock</p>
+      <div class="hero-grid" style="align-items: center;">
+        <div>
+          <h1 class="display-title">
+            Art, photography, and <em>reading.</em>
+          </h1>
+          <p class="lead hero-bio">
+            Outside of work, you'll find me devouring an epic fantasy novel, writing about data
+            science, or working on my digital art and photography skills.
+          </p>
+        </div>
+
+        <div class="portrait-frame" style="justify-self: end;">
+          <img src="/images/profile.jpg" alt="Portrait of Ani" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Art & Photography (recovered polaris000.com copy + gallery) -->
+  <section class="section section--cream" id="art" aria-labelledby="art-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Gallery</p>
+          <h2 class="section-heading" id="art-heading">Art &amp; Photography</h2>
+        </div>
+        <a
+          href="https://instagram.com/polaris000_soc"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-link"
+        >
+          Instagram @polaris000_soc <span class="arrow">↗</span>
+        </a>
+      </div>
+
+      <p class="lead">
+        I enjoy working on my photography and painting skills on the side. I paint on an iPad Pro
+        using a delightful app called Sketchbook, and for photography, I use my top-of-the-line
+        professional… mid-range smartphone camera.
+      </p>
+
+      <div class="gallery-grid">
+        {GALLERY.map((item) => (
+          <figure class:list={['gallery-card', { 'gallery-card--wide': item.wide }]}>
+            <img src={item.src} alt={item.alt} loading="lazy" />
+            <figcaption>
+              <strong>{item.medium}</strong>
+              <span>{item.caption}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Reading (authentic polaris000.com copy, ready for real favorites) -->
+  <section class="section" id="reading" aria-labelledby="reading-heading">
+    <div class="container container--narrow">
+      <div class="section-head" style="margin-bottom: 1.75rem;">
+        <div>
+          <p class="eyebrow">Reading</p>
+          <h2 class="section-heading" id="reading-heading">Books</h2>
+        </div>
+        <span class="mono muted">~1,000 books since age 8</span>
+      </div>
+
+      <p class="lead" style="margin-bottom: 1.25rem;">
+        The first novel I ever read was a book from the <em>Famous Five</em> series at the age of
+        eight. I remember wondering how I'd ever get through those 200 pages.
+      </p>
+      <p class="lead">
+        Fifteen years and almost a thousand books later, I'm putting together a curated collection
+        of my favourites — spanning high fantasy, mystery, non-fiction, and of course, machine
+        learning.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

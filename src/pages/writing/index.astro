@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAllWriting } from '../../lib/writing';
+
+const allPosts = await getAllWriting();
+const mainCount = allPosts.filter((p) => p.category !== "GSoC '19").length;
+const mlCount = allPosts.filter((p) => p.category === 'ML & Statistics').length;
+const engCount = allPosts.filter((p) => p.category === 'Engineering').length;
+const gsocCount = allPosts.filter((p) => p.category === "GSoC '19").length;
+---
+
+<BaseLayout
+  title="Writing"
+  description="Technical essays on statistics, probability, machine learning, and Python — published in Towards Data Science, Medium, and hosted here."
+  currentPath="/writing"
+>
+  <section class="hero" style="padding-bottom: clamp(2rem, 4.5vw, 3.25rem);">
+    <div class="container">
+      <p class="eyebrow">Writing</p>
+      <h1 class="display-title">
+        Essays on statistics, <em>machine learning,</em> and craft.
+      </h1>
+      <p class="lead hero-bio">
+        Articles from <a href="https://towardsdatascience.com/author/polaris000/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; text-underline-offset: 4px;">Towards Data Science</a> and Medium alongside essays and open-source notes hosted directly here.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: clamp(2rem, 4vw, 3rem);">
+    <div class="container">
+      <div class="filter-bar">
+        <div class="filter-tabs" role="tablist" aria-label="Filter articles by topic">
+          <button type="button" class="filter-tab is-active" data-filter="main" role="tab" aria-selected="true">
+            Essays &amp; TDS ({mainCount})
+          </button>
+          <button type="button" class="filter-tab" data-filter="ML & Statistics" role="tab" aria-selected="false">
+            ML &amp; Statistics ({mlCount})
+          </button>
+          <button type="button" class="filter-tab" data-filter="Engineering" role="tab" aria-selected="false">
+            Engineering ({engCount})
+          </button>
+          <button type="button" class="filter-tab" data-filter="GSoC '19" role="tab" aria-selected="false">
+            GSoC '19 ({gsocCount})
+          </button>
+          <button type="button" class="filter-tab" data-filter="all" role="tab" aria-selected="false">
+            All ({allPosts.length})
+          </button>
+        </div>
+
+        <input
+          type="search"
+          id="writing-search"
+          class="search-input"
+          placeholder="Filter by title or topic…"
+          aria-label="Filter articles by title or topic"
+        />
+      </div>
+
+      <ul class="writing-list" id="writing-index">
+        {allPosts.map((post) => (
+          <li
+            class="writing-row"
+            data-category={post.category}
+            data-search={`${post.title} ${post.subtitle} ${post.publication} ${post.category}`.toLowerCase()}
+            hidden={post.category === "GSoC '19"}
+          >
+            <a
+              href={post.href}
+              class="writing-link"
+              target={post.external ? '_blank' : undefined}
+              rel={post.external ? 'noopener noreferrer' : undefined}
+            >
+              <span class="writing-date">{post.dateLabel}</span>
+              <span class="writing-main">
+                <span class="writing-title">{post.title}</span>
+                {post.subtitle && <span class="writing-subtitle">{post.subtitle}</span>}
+              </span>
+              <span class="writing-source">
+                {post.publication}
+                {post.external && <span aria-hidden="true">↗</span>}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <p id="writing-empty" class="lead" style="margin-top: 2rem; display: none;">
+        No articles match that filter.
+      </p>
+    </div>
+  </section>
+
+  <script is:inline>
+    const tabs = Array.from(document.querySelectorAll('.filter-tab'));
+    const rows = Array.from(document.querySelectorAll('#writing-index .writing-row'));
+    const searchInput = document.getElementById('writing-search');
+    const emptyState = document.getElementById('writing-empty');
+
+    let activeFilter = 'main';
+
+    function applyFilter() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      let visible = 0;
+
+      for (const row of rows) {
+        const cat = row.getAttribute('data-category') || '';
+        const text = row.getAttribute('data-search') || '';
+
+        const matchesTab =
+          activeFilter === 'all' ||
+          (activeFilter === 'main' ? cat !== "GSoC '19" : cat === activeFilter);
+        const matchesSearch = !q || text.includes(q);
+
+        const show = matchesTab && matchesSearch;
+        row.hidden = !show;
+        if (show) visible += 1;
+      }
+
+      if (emptyState) {
+        emptyState.style.display = visible === 0 ? 'block' : 'none';
+      }
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        activeFilter = tab.getAttribute('data-filter') || 'main';
+        tabs.forEach((t) => {
+          const isCurrent = t === tab;
+          t.classList.toggle('is-active', isCurrent);
+          t.setAttribute('aria-selected', String(isCurrent));
+        });
+        applyFilter();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', applyFilter);
+    }
+  </script>
+</BaseLayout>

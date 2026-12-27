@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CHANGELOG } from '../data/changelog';
+---
+
+<BaseLayout
+  title="Changelog"
+  description="Version history of polaris000.github.io from v1.2 (2019) through v15.0.0."
+  currentPath="/changelog"
+>
+  <section class="hero" style="padding-bottom: clamp(2rem, 4.5vw, 3.25rem);">
+    <div class="container container--narrow">
+      <p class="eyebrow">Changelog</p>
+      <h1 class="display-title">
+        Release <em>history.</em>
+      </h1>
+      <p class="lead hero-bio">
+        A timeline of how this site has evolved since 2019 — from early Jekyll experiments to
+        today's Astro rebuild.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: clamp(2rem, 4vw, 3rem);">
+    <div class="container container--narrow">
+      <ol class="changelog-list">
+        {CHANGELOG.map((rel) => (
+          <li class="changelog-item">
+            <div class="changelog-meta">
+              {rel.url ? (
+                <a
+                  href={rel.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class:list={['version-pill', { 'version-pill--current': rel.current }]}
+                >
+                  {rel.version} ↗
+                </a>
+              ) : (
+                <span class:list={['version-pill', { 'version-pill--current': rel.current }]}>
+                  {rel.version}
+                </span>
+              )}
+              <span class="changelog-date">{rel.date}</span>
+            </div>
+
+            <div>
+              {rel.summary && <p class="changelog-summary">{rel.summary}</p>}
+              <ul class="changelog-bullets">
+                {rel.changes.map((line) => (
+                  <li>{line}</li>
+                ))}
+              </ul>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+</BaseLayout>

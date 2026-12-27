@@ -1,0 +1,182 @@
+[
+  {
+    "title": "Seizing the Moment: The Hidden Silhouette of Data",
+    "subtitle": "How statistical moments connect the mean, the variance, and higher powers of a distribution.",
+    "date": "2026-09-15",
+    "url": "https://towardsdatascience.com/seizing-the-moment-the-hidden-silhouette-of-data/",
+    "publication": "Towards Data Science",
+    "category": "ML & Statistics",
+    "featured": true
+  },
+  {
+    "title": "A Case for the T-statistic",
+    "subtitle": "And how it compares to the run-of-the-mill z-score when noise must be estimated from data.",
+    "date": "2026-01-21",
+    "url": "https://towardsdatascience.com/a-case-for-the-t-statistic/",
+    "publication": "Towards Data Science",
+    "category": "ML & Statistics",
+    "featured": true
+  },
+  {
+    "title": "Keeping Probabilities Honest: The Jacobian Adjustment",
+    "subtitle": "An intuitive explanation of transforming random variables correctly — from probability density shifts to histogram equalization.",
+    "date": "2025-12-25",
+    "url": "https://towardsdatascience.com/keeping-probabilities-honest-the-jacobian-adjustment/",
+    "publication": "Towards Data Science",
+    "category": "ML & Statistics",
+    "featured": true
+  },
+  {
+    "title": "Advanced OOP in Python",
+    "subtitle": "Patterns, protocols, and design trade-offs for writing cleaner object-oriented Python in production.",
+    "date": "2025-12-15",
+    "url": "https://python.plainenglish.io/advanced-oop-in-python-5c1a39054d46",
+    "publication": "Python in Plain English",
+    "category": "Engineering",
+    "featured": true
+  },
+  {
+    "title": "Histogram Equalization",
+    "subtitle": "An introduction to the simple yet effective image processing technique grounded in probability.",
+    "date": "2025-12-05",
+    "url": "https://polaris000.medium.com/histogram-equalization-c67bfa9e2a3b",
+    "publication": "Medium",
+    "category": "ML & Statistics",
+    "featured": true
+  },
+  {
+    "title": "Understanding Backtracking",
+    "subtitle": "Building mental models for constraint search and recursive state-space exploration.",
+    "date": "2024-05-15",
+    "url": "https://polaris000.medium.com/understanding-backtracking-26d512e34b26",
+    "publication": "Medium",
+    "category": "Engineering",
+    "featured": true
+  },
+  {
+    "title": "Understanding Prefix Trees",
+    "subtitle": "An overview of the Trie data structure and where prefix indexing shines.",
+    "date": "2024-01-15",
+    "url": "https://polaris000.medium.com/understanding-prefix-trees-13da74b3cafb",
+    "publication": "Medium",
+    "category": "Engineering",
+    "featured": false
+  },
+  {
+    "title": "Pandas: apply, map or transform?",
+    "subtitle": "A guide to Pandas' most versatile transformation functions and when each actually performs.",
+    "date": "2023-01-31",
+    "url": "https://medium.com/data-science/pandas-apply-map-or-transform-dd931659e9cf",
+    "publication": "Towards Data Science",
+    "category": "Engineering",
+    "featured": false
+  },
+  {
+    "title": "Improving the Performance of NumPy Code",
+    "subtitle": "",
+    "date": "2022-11-01",
+    "url": "https://medium.com/better-programming/improving-the-performance-of-numpy-code-d8a339a484d9",
+    "publication": "Medium",
+    "category": "ML & Statistics",
+    "featured": false
+  },
+  {
+    "title": "Dissecting the Birthday Paradox",
+    "subtitle": "Why probability intuition breaks down quickly as pairwise collisions scale quadratically.",
+    "date": "2022-04-26",
+    "url": "https://towardsdatascience.com/dissecting-the-birthday-paradox-c26754aff6b5/",
+    "publication": "Towards Data Science",
+    "category": "ML & Statistics",
+    "featured": false
+  },
+  {
+    "title": "How Do Chatbots Understand?",
+    "subtitle": "Building a Chatbot with Rasa — Part IV: custom intent classifiers and NLU pipelines.",
+    "date": "2022-02-28",
+    "url": "https://towardsdatascience.com/how-do-chatbots-understand-87227f9f96a7/",
+    "publication": "Towards Data Science",
+    "category": "ML & Statistics",
+    "featured": false
+  },
+  {
+    "title": "Handling Chatbot Failure Gracefully",
+    "subtitle": "Building Chatbots with Rasa — Part III: designing single-stage and two-stage fallback policies.",
+    "date": "2021-12-22",
+    "url": "https://towardsdatascience.com/handling-chatbot-failure-gracefully-466f0fb1dcc5/",
+    "publication": "Towards Data Science",
+    "category": "ML & Statistics",
+    "featured": false
+  },
+  {
+    "title": "Evaluating Multi-label Classifiers",
+    "subtitle": "And how precision, recall, and averaging schemes shift across multi-label scenarios.",
+    "date": "2021-11-02",
+    "url": "https://towardsdatascience.com/evaluating-multi-label-classifiers-a31be83da6ea/",
+    "publication": "Towards Data Science",
+    "category": "ML & Statistics",
+    "featured": false
+  },
+  {
+    "title": "Are Slots and Entities the Same?",
+    "subtitle": "Building a Chatbot with Rasa — Part II: conversational memory versus extracted spans.",
+    "date": "2021-10-05",
+    "url": "https://towardsdatascience.com/are-slots-and-entities-the-same-f98a38ac328d/",
+    "publication": "Towards Data Science",
+    "category": "ML & Statistics",
+    "featured": false
+  },
+  {
+    "title": "Building a Chatbot with Rasa",
+    "subtitle": "Getting started with context-aware conversational agents.",
+    "date": "2021-09-19",
+    "url": "https://towardsdatascience.com/building-a-chatbot-with-rasa-3f03ecc5b324/",
+    "publication": "Towards Data Science",
+    "category": "ML & Statistics",
+    "featured": false
+  },
+  {
+    "title": "How Imports Work in Python",
+    "subtitle": "Analyzing Python's import system across modules, packages, and nested directory trees.",
+    "date": "2021-06-28",
+    "url": "https://betterprogramming.pub/how-imports-work-in-python-59c2943d87dc?sk=9034d9c99e6b83d93a3c1a37f000f4a7",
+    "publication": "Better Programming",
+    "category": "Engineering",
+    "featured": false
+  },
+  {
+    "title": "Python: Decorators in OOP",
+    "subtitle": "A guide to classmethod, staticmethod, and the property decorator.",
+    "date": "2021-01-27",
+    "url": "https://towardsdatascience.com/python-decorators-in-oop-3189c526ead6/",
+    "publication": "Towards Data Science",
+    "category": "Engineering",
+    "featured": false
+  },
+  {
+    "title": "How Neural Networks Solve the XOR Problem",
+    "subtitle": "Why non-linear hidden layers turn linearly inseparable space into a solvable geometry.",
+    "date": "2020-11-04",
+    "url": "https://towardsdatascience.com/how-neural-networks-solve-the-xor-problem-59763136bdd7/",
+    "publication": "Towards Data Science",
+    "category": "ML & Statistics",
+    "featured": false
+  },
+  {
+    "title": "Understanding Dynamic Programming",
+    "subtitle": "An intuitive guide to overlapping subproblems, memoization, and optimal substructure.",
+    "date": "2020-10-04",
+    "url": "https://towardsdatascience.com/understanding-dynamic-programming-75238de0db0d/",
+    "publication": "Towards Data Science",
+    "category": "Engineering",
+    "featured": false
+  },
+  {
+    "title": "Understanding Maximum Likelihood Estimation",
+    "subtitle": "A clear walkthrough of the mathematics behind likelihood and parameter estimation.",
+    "date": "2020-08-10",
+    "url": "https://polaris000.medium.com/understanding-maximum-likelihood-estimation-e63dff65e5b1",
+    "publication": "Medium",
+    "category": "ML & Statistics",
+    "featured": false
+  }
+]
