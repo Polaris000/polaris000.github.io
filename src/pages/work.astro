@@ -1,0 +1,186 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EXPERIENCE, EDUCATION, PATENT, PROJECTS } from '../data/site';
+
+const featuredProject = PROJECTS.find((p) => p.featured);
+const otherProjects = PROJECTS.filter((p) => !p.featured);
+---
+
+<BaseLayout
+  title="Work & Experience"
+  description="Industry experience at Tesla, Tekion, Samsung Research, and CHAOSS GSoC alongside selected applied machine learning projects."
+  currentPath="/work"
+>
+  <section class="hero" style="padding-bottom: clamp(2.5rem, 5vw, 4rem);">
+    <div class="container">
+      <p class="eyebrow">Work &amp; Experience</p>
+      <h1 class="display-title">
+        Production ML, <em>statistical rigor,</em> and applied systems.
+      </h1>
+      <p class="lead hero-bio">
+        Four+ years across decision sciences, NLP, computer vision, and recommender systems —
+        bridging statistical foundations with systems that ship.
+      </p>
+    </div>
+  </section>
+
+  <!-- Detailed Experience Timeline -->
+  <section class="section" id="experience" aria-labelledby="exp-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Experience</p>
+          <h2 class="section-heading" id="exp-heading">Career timeline</h2>
+        </div>
+      </div>
+
+      <ul class="timeline">
+        {EXPERIENCE.map((item) => (
+          <li class="timeline-item">
+            <span class="timeline-period">{item.period}</span>
+            <div>
+              <h3 class="timeline-org">{item.org}</h3>
+              <p class="timeline-role">{item.role}</p>
+              <p class="timeline-loc">{item.location}</p>
+              {item.summary && <p class="timeline-summary">{item.summary}</p>}
+              {item.highlights && item.highlights.length > 0 && (
+                <ul class="timeline-bullets">
+                  {item.highlights.map((bullet) => (
+                    <li>{bullet}</li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Education & Patent -->
+  <section class="section section--cream" aria-labelledby="edu-heading">
+    <div class="container">
+      <div class="two-col">
+        <div>
+          <p class="eyebrow">Education</p>
+          <h2 class="section-heading" id="edu-heading" style="margin-bottom: 1.75rem;">
+            Academic foundation
+          </h2>
+          <ul class="credential-list">
+            {EDUCATION.map((ed) => (
+              <li style="border-top: 1px solid var(--line); padding-top: 1.15rem;">
+                <p class="credential-title">{ed.school}</p>
+                <p class="credential-sub">{ed.degree} — {ed.focus}</p>
+                <p class="credential-meta">{ed.period}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <p class="eyebrow">Intellectual Property</p>
+          <h2 class="section-heading" style="margin-bottom: 1.75rem;">Patent</h2>
+          <div class="patent-card" style="margin-top: 0.5rem;">
+            <p class="credential-title" style="font-size: 1.25rem; line-height: 1.35;">
+              {PATENT.title}
+            </p>
+            <p class="credential-sub" style="margin-top: 0.65rem;">{PATENT.context}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected Projects -->
+  <section class="section" id="projects" aria-labelledby="proj-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected Projects</p>
+          <h2 class="section-heading" id="proj-heading">
+            Open-source &amp; <em>independent builds</em>
+          </h2>
+        </div>
+        <a
+          href="https://github.com/Polaris000"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-link"
+        >
+          All GitHub repos <span class="arrow">↗</span>
+        </a>
+      </div>
+
+      {featuredProject && (
+        <article class="project-featured">
+          <div>
+            <div class="project-meta">
+              <span class="project-domain">{featuredProject.domain}</span>
+              <span class="project-year">{featuredProject.year}</span>
+            </div>
+            <h3 class="project-title">{featuredProject.name}</h3>
+            <p class="project-desc">{featuredProject.description}</p>
+            <div class="project-metric">{featuredProject.metric}</div>
+            <div class="project-links" style="margin-top: 1.35rem;">
+              <a
+                href={featuredProject.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                View on GitHub <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+
+          {featuredProject.recipes && (
+            <div>
+              <table class="recipe-table" aria-label="NanoVLM progressive architecture recipes">
+                <thead>
+                  <tr>
+                    <th>Recipe</th>
+                    <th>Architectural / Task Step</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {featuredProject.recipes.map((r) => (
+                    <tr>
+                      <td><code>{r.name}</code></td>
+                      <td>{r.detail}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </article>
+      )}
+
+      <div class="projects-grid">
+        {otherProjects.map((proj) => (
+          <article class="project-item">
+            <div>
+              <div class="project-meta">
+                <span class="project-domain">{proj.domain}</span>
+                <span class="project-year">{proj.year}</span>
+              </div>
+              <h3 class="project-title">{proj.name}</h3>
+              <p class="project-desc">{proj.description}</p>
+              <div class="project-metric">{proj.metric}</div>
+            </div>
+            <div class="project-links">
+              <a
+                href={proj.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                View on GitHub <span class="arrow">↗</span>
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

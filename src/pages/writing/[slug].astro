@@ -1,0 +1,79 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatFullDate } from '../../lib/writing';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('writing');
+  const sorted = posts.sort(
+    (a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
+  );
+
+  return sorted.map((post, idx) => ({
+    params: { slug: post.id },
+    props: {
+      post,
+      prev: sorted[idx + 1] ?? null,
+      next: sorted[idx - 1] ?? null,
+    },
+  }));
+}
+
+const { post, prev, next } = Astro.props;
+const { Content } = await render(post);
+const formattedDate = formatFullDate(new Date(post.data.date));
+const wordCount = (post.body ?? '').split(/\s+/).filter(Boolean).length;
+const readMinutes = Math.max(1, Math.round(wordCount / 220));
+---
+
+<BaseLayout
+  title={post.data.title}
+  description={post.data.subtitle ?? post.data.title}
+  currentPath={`/writing/${post.id}`}
+  includeKatex={true}
+>
+  <article class="article-shell">
+    <div class="container container--narrow">
+      <header class="article-header">
+        <a href="/writing" class="article-back">← Back to Writing</a>
+        <h1 class="article-title">{post.data.title}</h1>
+        {post.data.subtitle && (
+          <p class="lead" style="margin-bottom: 1.25rem; font-size: 1.12rem;">
+            {post.data.subtitle}
+          </p>
+        )}
+        <div class="article-meta">
+          <time datetime={new Date(post.data.date).toISOString().slice(0, 10)}>
+            {formattedDate}
+          </time>
+          <span>·</span>
+          <span>{readMinutes} min read</span>
+          <span>·</span>
+          <span>{post.data.series ?? post.data.category}</span>
+        </div>
+      </header>
+
+      <div class="prose">
+        <Content />
+      </div>
+
+      {(prev || next) && (
+        <nav
+          aria-label="Adjacent essays"
+          style="max-width: var(--measure); margin: 3.5rem auto 0; padding-top: 2rem; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.25rem;"
+        >
+          {prev ? (
+            <a href={`/writing/${prev.id}`} class="text-link">
+              ← {prev.data.title}
+            </a>
+          ) : <span />}
+          {next && (
+            <a href={`/writing/${next.id}`} class="text-link">
+              {next.data.title} →
+            </a>
+          )}
+        </nav>
+      )}
+    </div>
+  </article>
+</BaseLayout>

@@ -1,0 +1,285 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE, EXPERIENCE, EDUCATION, PATENT, PROJECTS } from '../data/site';
+import { getAllWriting } from '../lib/writing';
+
+const allPosts = await getAllWriting();
+const featuredWriting = allPosts.filter((p) => p.category !== "GSoC '19").slice(0, 6);
+const featuredProject = PROJECTS.find((p) => p.featured);
+const otherProjects = PROJECTS.filter((p) => !p.featured);
+---
+
+<BaseLayout currentPath="/">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Senior Data Scientist · Fremont, CA</p>
+      <div class="hero-grid">
+        <div>
+          <h1 class="display-title">
+            Statistical modeling, applied ML, and <em>clear mathematical writing.</em>
+          </h1>
+          <p class="lead hero-bio">
+            I'm <strong>Aniruddha Karajgi</strong> — Senior Data Scientist at Tesla, with an M.S. in
+            Computer Science from NYU and four+ years building production systems across decision
+            sciences, NLP, computer vision, and recommender systems.
+          </p>
+          <div class="hero-actions">
+            <a href="/writing" class="pill-btn">Read Writing →</a>
+            <a href="/work" class="text-link">Work &amp; Experience <span class="arrow">→</span></a>
+          </div>
+        </div>
+
+        <aside class="hero-aside" aria-label="Profile overview">
+          <div class="meta-item">
+            <span class="meta-label">Currently</span>
+            <span class="meta-value">Senior Data Scientist, Tesla</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Focus</span>
+            <span class="meta-value">Decision Sciences, Causal Inference, Statistical Modeling &amp; Applied ML</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Education</span>
+            <span class="meta-value">M.S. Computer Science, NYU<br />B.E. Computer Science, BITS Pilani</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Writing</span>
+            <span class="meta-value">13+ articles in Towards Data Science · 150k+ reads</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected Writing -->
+  <section class="section" aria-labelledby="writing-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected Writing</p>
+          <h2 class="section-heading" id="writing-heading">
+            Essays on probability, <em>statistics,</em> and systems.
+          </h2>
+        </div>
+        <a href="/writing" class="text-link">
+          All {allPosts.length} posts <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <ul class="writing-list">
+        {featuredWriting.map((post) => (
+          <li class="writing-row">
+            <a
+              href={post.href}
+              class="writing-link"
+              target={post.external ? '_blank' : undefined}
+              rel={post.external ? 'noopener noreferrer' : undefined}
+            >
+              <span class="writing-date">{post.dateLabel}</span>
+              <span class="writing-main">
+                <span class="writing-title">{post.title}</span>
+                {post.subtitle && <span class="writing-subtitle">{post.subtitle}</span>}
+              </span>
+              <span class="writing-source">
+                {post.publication}
+                {post.external && <span aria-hidden="true">↗</span>}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Selected Work / Technical Projects -->
+  <section class="section" aria-labelledby="work-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected Projects</p>
+          <h2 class="section-heading" id="work-heading">
+            Models built from <em>first principles.</em>
+          </h2>
+        </div>
+        <a href="/work" class="text-link">
+          Full work &amp; experience <span class="arrow">→</span>
+        </a>
+      </div>
+
+      {featuredProject && (
+        <article class="project-featured">
+          <div>
+            <div class="project-meta">
+              <span class="project-domain">{featuredProject.domain}</span>
+              <span class="project-year">{featuredProject.year}</span>
+            </div>
+            <h3 class="project-title">{featuredProject.name}</h3>
+            <p class="project-desc">{featuredProject.description}</p>
+            <div class="project-metric">{featuredProject.metric}</div>
+            <div class="project-links" style="margin-top: 1.35rem;">
+              <a
+                href={featuredProject.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                View Repository <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+
+          {featuredProject.recipes && (
+            <div>
+              <table class="recipe-table" aria-label="NanoVLM progressive architecture recipes">
+                <thead>
+                  <tr>
+                    <th>Recipe</th>
+                    <th>Architectural / Task Step</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {featuredProject.recipes.map((r) => (
+                    <tr>
+                      <td><code>{r.name}</code></td>
+                      <td>{r.detail}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </article>
+      )}
+
+      <div class="projects-grid">
+        {otherProjects.map((proj) => (
+          <article class="project-item">
+            <div>
+              <div class="project-meta">
+                <span class="project-domain">{proj.domain}</span>
+                <span class="project-year">{proj.year}</span>
+              </div>
+              <h3 class="project-title">{proj.name}</h3>
+              <p class="project-desc">{proj.description}</p>
+              <div class="project-metric">{proj.metric}</div>
+            </div>
+            <div class="project-links">
+              <a
+                href={proj.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                GitHub <span class="arrow">↗</span>
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Career & Credentials (Warm Cream Band) -->
+  <section class="section section--cream" aria-labelledby="career-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Experience &amp; Background</p>
+          <h2 class="section-heading" id="career-heading">
+            Industry, research, and <em>open source.</em>
+          </h2>
+        </div>
+        <a href="/work#experience" class="text-link">
+          Detailed timeline <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <div class="career-grid">
+        <div>
+          <ul class="timeline">
+            {EXPERIENCE.slice(0, 4).map((item) => (
+              <li class="timeline-item">
+                <span class="timeline-period">{item.period}</span>
+                <div>
+                  <h3 class="timeline-org">{item.org}</h3>
+                  <p class="timeline-role">{item.role}</p>
+                  {item.summary && <p class="timeline-summary">{item.summary}</p>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <div class="credential-block">
+            <p class="eyebrow">Education</p>
+            <ul class="credential-list">
+              {EDUCATION.map((ed) => (
+                <li>
+                  <p class="credential-title">{ed.school}</p>
+                  <p class="credential-sub">{ed.degree} · {ed.focus}</p>
+                  <p class="credential-meta">{ed.period}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div class="credential-block">
+            <p class="eyebrow">Patent</p>
+            <div class="patent-card">
+              <p class="credential-title">{PATENT.title}</p>
+              <p class="credential-sub">{PATENT.context}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personal / Off the Clock -->
+  <section class="section" aria-labelledby="personal-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Off the Clock</p>
+          <h2 class="section-heading" id="personal-heading">
+            Illustration, photography, and <em>long books.</em>
+          </h2>
+        </div>
+        <a href="/personal" class="text-link">
+          Art &amp; Reading <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <div class="two-col">
+        <div class="personal-panel">
+          <h3>Art &amp; Photography</h3>
+          <p>
+            Outside of models and code, I paint digitally on iPad Pro and shoot candid street and
+            landscape photography. Selected studies and snapshots live on Instagram.
+          </p>
+          <a
+            href="https://instagram.com/polaris000_soc"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+          >
+            @polaris000_soc <span class="arrow">↗</span>
+          </a>
+        </div>
+
+        <div class="personal-panel">
+          <h3>Reading</h3>
+          <p>
+            Nearly a thousand books since age eight — mostly sprawling epic fantasy and classic
+            mysteries, balanced by statistical inference, causal reasoning, and systems design.
+          </p>
+          <a href="/personal#reading" class="text-link">
+            Browse the shelf <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

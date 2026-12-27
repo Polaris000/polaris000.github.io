@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Page Not Found" currentPath="/404">
+  <section class="hero">
+    <div class="container container--narrow">
+      <p class="eyebrow">404</p>
+      <h1 class="display-title">Page <em>not found.</em></h1>
+      <p class="lead hero-bio">
+        The page you're looking for may have moved during the site refresh. Everything current is
+        linked from the homepage or the writing archive.
+      </p>
+      <div class="hero-actions">
+        <a href="/" class="pill-btn">Return Home →</a>
+        <a href="/writing" class="text-link">Browse Writing <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

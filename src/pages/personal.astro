@@ -1,0 +1,113 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { READING_SHELVES } from '../data/site';
+---
+
+<BaseLayout
+  title="Personal — Art & Reading"
+  description="Digital illustration, photography, and a curated reading shelf from Aniruddha Karajgi."
+  currentPath="/personal"
+>
+  <section class="hero" style="padding-bottom: clamp(2.5rem, 5vw, 4rem);">
+    <div class="container">
+      <p class="eyebrow">Off the Clock</p>
+      <div class="hero-grid" style="align-items: start;">
+        <div>
+          <h1 class="display-title">
+            Sketchbooks, cameras, and <em>too many books.</em>
+          </h1>
+          <p class="lead hero-bio">
+            Good engineering benefits from paying attention to things outside engineering. When I'm
+            not building models, I spend my spare hours illustrating on an iPad Pro, taking street
+            and landscape photographs, and working through an endless backlog of fantasy, mystery,
+            and science books.
+          </p>
+        </div>
+
+        <figure class="portrait-frame" style="margin: 0; justify-self: end;">
+          <img src="/images/profile.jpg" alt="Aniruddha Karajgi portrait" loading="eager" />
+          <figcaption class="portrait-caption">Aniruddha Karajgi · Fremont, CA</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Art & Photography -->
+  <section class="section section--cream" id="art" aria-labelledby="art-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Visual Studies</p>
+          <h2 class="section-heading" id="art-heading">Art &amp; Photography</h2>
+        </div>
+        <a
+          href="https://instagram.com/polaris000_soc"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-link"
+        >
+          Instagram @polaris000_soc <span class="arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="two-col">
+        <div class="personal-panel" style="border-top-color: var(--line);">
+          <h3>Digital Illustration</h3>
+          <p>
+            Character studies, lighting sketches, and landscapes painted digitally on iPad Pro with
+            Sketchbook. A quiet counterweight to mathematical rigor — working directly with light,
+            composition, and texture instead of equations.
+          </p>
+        </div>
+
+        <div class="personal-panel" style="border-top-color: var(--line);">
+          <h3>Photography</h3>
+          <p>
+            Mostly minimal smartphone photography focused on framing, shadow geometry, and ordinary
+            moments caught in passing light. Selected pieces are posted on Instagram.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reading Shelf -->
+  <section class="section" id="reading" aria-labelledby="reading-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Library</p>
+          <h2 class="section-heading" id="reading-heading">
+            Reading <em>shelf</em>
+          </h2>
+        </div>
+        <span class="mono muted">~1,000 books since age 8</span>
+      </div>
+
+      <p class="lead" style="margin-bottom: 2.25rem;">
+        A small cross-section of books I keep returning to across epic fantasy, mystery,
+        probabilistic thinking, and engineering craft.
+      </p>
+
+      <div class="shelf-grid">
+        {READING_SHELVES.map((group) => (
+          <div>
+            <h3 class="shelf-title">{group.shelf}</h3>
+            <p style="font-size: 0.9rem; color: var(--muted); margin: 0 0 1.25rem;">
+              {group.description}
+            </p>
+            <ul class="book-list">
+              {group.books.map((book) => (
+                <li class="book-item">
+                  <span class="book-name">{book.title}</span>
+                  <span class="book-author">{book.author}</span>
+                  <p class="book-note">{book.note}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
