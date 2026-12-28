@@ -36,11 +36,11 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Senior Data Scientist',
     period: 'May 2024 — Present',
     location: 'Fremont, CA',
-    // Intentionally left blank — ready to iterate.
+    summary: 'Joined as Data Scientist; promoted to Senior Data Scientist within 6 months.',
   },
   {
     org: 'Tekion Corp',
-    role: 'Data Scientist II → I → Intern',
+    role: 'Data Scientist II',
     period: 'Jan 2021 — Jul 2023',
     location: 'Bengaluru, India',
     summary:
