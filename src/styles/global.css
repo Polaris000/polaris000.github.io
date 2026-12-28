@@ -1540,6 +1540,38 @@ a.version-pill:hover {
   color: #D98A6C;
 }
 
+.footer-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.footer-btn-primary {
+  background: var(--dark-ink);
+  color: var(--dark-bg);
+  border-color: var(--dark-ink);
+}
+
+.footer-btn-primary:hover {
+  background: #D98A6C;
+  border-color: #D98A6C;
+  color: var(--dark-bg);
+}
+
+.footer-btn-ghost {
+  background: transparent;
+  color: var(--dark-ink);
+  border-color: rgba(245, 239, 231, 0.34);
+}
+
+.footer-btn-ghost:hover {
+  background: rgba(245, 239, 231, 0.1);
+  border-color: var(--dark-ink);
+  color: var(--dark-ink);
+}
+
 .footer-note {
   color: var(--dark-muted);
   max-width: 44ch;
