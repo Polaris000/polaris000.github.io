@@ -151,7 +151,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     name: 'Dots & Boxes Q-Learning',
-    year: '2025',
+    year: '2020',
     domain: 'Reinforcement Learning',
     tagline: 'Empirical dynamics of tabular Q-Learning agents across 500,000 games.',
     description:
@@ -181,7 +181,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     name: 'Earthquake Forecasting',
-    year: '2024',
+    year: '2020',
     domain: 'Probabilistic Modeling',
     tagline: 'Inter-event time modeling for seismic activity in the Himalayan belt.',
     description:

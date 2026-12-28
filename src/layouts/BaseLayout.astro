@@ -41,6 +41,7 @@ const isActive = (href: string) => {
     <link rel="canonical" href={new URL(Astro.url.pathname, SITE.url).href} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate icon" type="image/png" href="/images/favicon.png" />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE.name} — Writing`} href="/rss.xml" />
 
     <!-- Open Graph -->
     <meta property="og:title" content={pageTitle} />
