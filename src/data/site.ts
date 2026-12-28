@@ -9,7 +9,7 @@ export const SITE = {
   url: 'https://polaris000.github.io',
   version: 'v15.1.0',
   description:
-    'Aniruddha (Ani) Karajgi — Senior Data Scientist at Tesla. Pretraining, SFT, statistical modeling, applied ML, and 500k+ views across ~50 technical articles.',
+    'Aniruddha (Ani) Karajgi (Polaris000) — Senior Data Scientist at Tesla (M.S. CS, NYU). Pretraining, SFT, statistical modeling, causal inference, US Patent 11,397,973, and 500k+ views across ~50 technical articles.',
   socials: [
     { label: 'GitHub', href: 'https://github.com/Polaris000' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/polaris000' },

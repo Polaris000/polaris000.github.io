@@ -7,6 +7,9 @@ interface Props {
   description?: string;
   currentPath?: string;
   includeKatex?: boolean;
+  ogType?: 'website' | 'article';
+  publishedTime?: string;
+  articleSchema?: Record<string, unknown>;
 }
 
 const {
@@ -14,9 +17,60 @@ const {
   description = SITE.description,
   currentPath = Astro.url.pathname,
   includeKatex = false,
+  ogType = 'website',
+  publishedTime,
+  articleSchema,
 } = Astro.props;
 
-const pageTitle = title ? `${title} — ${SITE.name}` : `${SITE.name} — ${SITE.role}`;
+const pageTitle = title
+  ? `${title} — ${SITE.name}`
+  : `${SITE.name} — ${SITE.role}, ${SITE.company}`;
+
+const canonicalUrl = new URL(Astro.url.pathname, SITE.url).href;
+const ogImageUrl = new URL('/images/profile-cycling.jpg', SITE.url).href;
+
+const personSchema = {
+  '@type': 'Person',
+  '@id': `${SITE.url}/#person`,
+  name: SITE.name,
+  alternateName: [SITE.shortName, 'Ani Karajgi', SITE.handle],
+  url: SITE.url,
+  image: ogImageUrl,
+  jobTitle: SITE.role,
+  worksFor: {
+    '@type': 'Organization',
+    name: SITE.company,
+  },
+  alumniOf: [
+    { '@type': 'CollegeOrUniversity', name: 'New York University' },
+    { '@type': 'CollegeOrUniversity', name: 'BITS Pilani' },
+  ],
+  knowsAbout: [
+    'Machine Learning',
+    'Pretraining',
+    'Supervised Fine-Tuning',
+    'Statistical Modeling',
+    'Causal Inference',
+    'Natural Language Processing',
+    'Computer Vision',
+    'Recommender Systems',
+  ],
+  sameAs: SITE.socials.map((s) => s.href),
+};
+
+const websiteSchema = {
+  '@type': 'WebSite',
+  '@id': `${SITE.url}/#website`,
+  url: SITE.url,
+  name: SITE.name,
+  description: SITE.description,
+  author: { '@id': `${SITE.url}/#person` },
+};
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': articleSchema ? [personSchema, websiteSchema, articleSchema] : [personSchema, websiteSchema],
+};
 
 const navItems = [
   { label: 'Work', href: '/work' },
@@ -38,16 +92,35 @@ const isActive = (href: string) => {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={new URL(Astro.url.pathname, SITE.url).href} />
+    <meta name="author" content={SITE.name} />
+    <meta name="theme-color" content="#F5EFE7" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate icon" type="image/png" href="/images/favicon.png" />
     <link rel="alternate" type="application/rss+xml" title={`${SITE.name} — Writing`} href="/rss.xml" />
 
     <!-- Open Graph -->
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content={new URL(Astro.url.pathname, SITE.url).href} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:alt" content={`${SITE.name} — ${SITE.role}`} />
+    {publishedTime && <meta property="article:published_time" content={publishedTime} />}
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@polaris000_soc" />
+    <meta name="twitter:creator" content="@polaris000_soc" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
     <!-- Typography: Fraunces (display), Newsreader (body), Jost (UI labels), JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -173,6 +246,24 @@ const isActive = (href: string) => {
       </div>
     </footer>
 
+    <button
+      type="button"
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="Back to top"
+      title="Back to top"
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <polyline
+          points="6 15 12 9 18 15"
+          stroke="currentColor"
+          stroke-width="1.65"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+
     <script is:inline>
       const toggle = document.getElementById('nav-toggle');
       const links = document.getElementById('site-nav-links');
@@ -186,6 +277,19 @@ const isActive = (href: string) => {
             links.classList.remove('is-open');
             toggle.setAttribute('aria-expanded', 'false');
           });
+        });
+      }
+
+      const backToTop = document.getElementById('back-to-top');
+      if (backToTop) {
+        const updateVisibility = () => {
+          backToTop.classList.toggle('is-visible', window.scrollY > 280);
+        };
+        window.addEventListener('scroll', updateVisibility, { passive: true });
+        updateVisibility();
+        backToTop.addEventListener('click', () => {
+          const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
         });
       }
     </script>

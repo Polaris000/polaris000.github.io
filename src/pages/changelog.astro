@@ -1,11 +1,12 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { CHANGELOG } from '../data/changelog';
+import { SITE } from '../data/site';
 ---
 
 <BaseLayout
   title="Changelog"
-  description="Version history of polaris000.github.io from v1.2 (2019) through v15.0.0."
+  description={`Release history of polaris000.github.io from v1.2 (2019) through ${SITE.version}.`}
   currentPath="/changelog"
 >
   <section class="hero" style="padding-bottom: clamp(2rem, 4.5vw, 3.25rem);">

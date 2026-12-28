@@ -11,7 +11,7 @@ const gsocCount = allPosts.filter((p) => p.category === "GSoC '19").length;
 
 <BaseLayout
   title="Writing"
-  description="Technical essays on statistics, probability, machine learning, and Python — published in Towards Data Science, Medium, and hosted here."
+  description="Technical essays on statistics, probability, machine learning, and Python by Aniruddha (Ani) Karajgi — published in Towards Data Science, Medium, and hosted here with companion BlogCode notebooks."
   currentPath="/writing"
 >
   <section class="hero" style="padding-bottom: clamp(2rem, 4.5vw, 3.25rem);">
@@ -23,6 +23,21 @@ const gsocCount = allPosts.filter((p) => p.category === "GSoC '19").length;
       <p class="lead hero-bio">
         Articles from <a href="https://towardsdatascience.com/author/polaris000/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; text-underline-offset: 4px;">Towards Data Science</a> and Medium alongside essays and open-source notes hosted directly here.
       </p>
+      <a
+        href="https://github.com/Polaris000/BlogCode"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="companion-repo"
+        style="margin-top: 1.5rem;"
+      >
+        <span class="companion-repo-left">
+          <span class="companion-repo-label">Companion Code</span>
+          <span class="companion-repo-desc">
+            <strong>BlogCode</strong> — reproducible notebooks, simulations, and Colab examples for these articles.
+          </span>
+        </span>
+        <span class="companion-repo-link">Polaris000/BlogCode ↗</span>
+      </a>
     </div>
   </section>
 
