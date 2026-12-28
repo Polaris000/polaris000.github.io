@@ -85,18 +85,21 @@ const otherProjects = PROJECTS.filter((p) => !p.featured);
         ))}
       </ul>
 
-      <div class="edu-inline" aria-label="Education">
-        <div style="min-width: 9.5rem;">
+      <div class="edu-timeline-row" aria-label="Education">
+        <div class="timeline-period" style="padding-top: 0.25rem;">
           <span class="eyebrow" style="margin-bottom: 0;">Education</span>
         </div>
-        {EDUCATION.map((ed) => (
-          <div>
-            <p class="credential-title" style="font-size: 1rem;">{ed.school}</p>
-            <p class="credential-sub" style="font-size: 0.88rem;">
-              {ed.degree} · {ed.focus} <span class="mono muted">({ed.period})</span>
-            </p>
-          </div>
-        ))}
+        <div class="edu-timeline-entries">
+          {EDUCATION.map((ed) => (
+            <div>
+              <h3 class="timeline-org" style="font-size: 1.12rem;">{ed.school}</h3>
+              <p class="credential-sub" style="font-size: 0.92rem; margin-top: 0.2rem;">
+                {ed.degree} · {ed.focus}
+              </p>
+              <p class="credential-meta">{ed.period}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   </section>

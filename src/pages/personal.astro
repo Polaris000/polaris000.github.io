@@ -1,11 +1,11 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { GALLERY } from '../data/site';
+import { GALLERY, READING_SHELVES } from '../data/site';
 ---
 
 <BaseLayout
   title="Personal — Art & Reading"
-  description="Digital painting on iPad Pro, monochrome photography, and reading notes by Ani."
+  description="Digital painting on iPad Pro, monochrome photography, and curated reading shelves by Ani."
   currentPath="/personal"
 >
   <section class="hero" style="padding-bottom: clamp(2.5rem, 5vw, 4rem);">
@@ -17,19 +17,19 @@ import { GALLERY } from '../data/site';
             Art, photography, and <em>reading.</em>
           </h1>
           <p class="lead hero-bio">
-            Outside of work, you'll find me devouring an epic fantasy novel, writing about data
-            science, or working on my digital art and photography skills.
+            Outside of work, you'll find me out on my bike, devouring an epic fantasy novel,
+            writing about data science, or working on digital art and photography.
           </p>
         </div>
 
         <div class="portrait-frame" style="justify-self: end;">
-          <img src="/images/profile.jpg" alt="Portrait of Ani" loading="eager" />
+          <img src="/images/profile-cycling.jpg" alt="Ani cycling in California" loading="eager" />
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Art & Photography (recovered polaris000.com copy + gallery) -->
+  <!-- Art & Photography (Apple Photos–style edge-to-edge seamless gallery) -->
   <section class="section section--cream" id="art" aria-labelledby="art-heading">
     <div class="container">
       <div class="section-head">
@@ -50,13 +50,13 @@ import { GALLERY } from '../data/site';
       <p class="lead">
         I enjoy working on my photography and painting skills on the side. I paint on an iPad Pro
         using a delightful app called Sketchbook, and for photography, I use my top-of-the-line
-        professional… mid-range smartphone camera.
+        professional… Pixel 9 <span class="mono muted" style="font-size: 0.78em;">(50 MP · 1/1.31&Prime; sensor · ƒ/1.68 · 48 MP ultrawide macro)</span>.
       </p>
 
       <div class="gallery-grid">
         {GALLERY.map((item) => (
-          <figure class:list={['gallery-card', { 'gallery-card--wide': item.wide }]}>
-            <img src={item.src} alt={item.alt} loading="lazy" />
+          <figure class:list={['gallery-card', { 'gallery-card--wide': item.wide }]} tabindex="0">
+            <img src={item.src} alt={item.alt} />
             <figcaption>
               <strong>{item.medium}</strong>
               <span>{item.caption}</span>
@@ -67,26 +67,41 @@ import { GALLERY } from '../data/site';
     </div>
   </section>
 
-  <!-- Reading (authentic polaris000.com copy, ready for real favorites) -->
+  <!-- Reading Shelves (15 curated books from Goodreads across 3 shelves) -->
   <section class="section" id="reading" aria-labelledby="reading-heading">
-    <div class="container container--narrow">
+    <div class="container">
       <div class="section-head" style="margin-bottom: 1.75rem;">
         <div>
           <p class="eyebrow">Reading</p>
           <h2 class="section-heading" id="reading-heading">Books</h2>
         </div>
-        <span class="mono muted">~1,000 books since age 8</span>
       </div>
 
-      <p class="lead" style="margin-bottom: 1.25rem;">
+      <p class="lead" style="margin-bottom: 1rem;">
         The first novel I ever read was a book from the <em>Famous Five</em> series at the age of
         eight. I remember wondering how I'd ever get through those 200 pages.
       </p>
       <p class="lead">
-        Fifteen years and almost a thousand books later, I'm putting together a curated collection
-        of my favourites — spanning high fantasy, mystery, non-fiction, and of course, machine
-        learning.
+        Twenty years and a thousand books later, here are fifteen favorites spanning high
+        fantasy, non-fiction, and technical math.
       </p>
+
+      <div class="shelf-grid">
+        {READING_SHELVES.map((group) => (
+          <div>
+            <h3 class="shelf-title">{group.shelf}</h3>
+            <ul class="book-list">
+              {group.books.map((book) => (
+                <li class="book-item">
+                  <span class="book-name">{book.title}</span>
+                  <span class="book-author">{book.author}</span>
+                  <p class="book-note">{book.note}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
     </div>
   </section>
 </BaseLayout>

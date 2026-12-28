@@ -7,7 +7,7 @@ export const SITE = {
   location: 'Fremont, California',
   email: 'akarajgi0@gmail.com',
   url: 'https://polaris000.github.io',
-  version: 'v15.0.0',
+  version: 'v15.1.0',
   description:
     'Aniruddha (Ani) Karajgi — Senior Data Scientist at Tesla. Pretraining, SFT, statistical modeling, applied ML, and 500k+ views across ~50 technical articles.',
   socials: [
@@ -232,3 +232,106 @@ export const GALLERY: GalleryItem[] = [
     caption: 'Pattern Study',
   },
 ];
+
+export interface ReadingShelf {
+  shelf: string;
+  books: {
+    title: string;
+    author: string;
+    note: string;
+  }[];
+}
+
+export const READING_SHELVES: ReadingShelf[] = [
+  {
+    shelf: 'Fantasy & Sci-Fi',
+    books: [
+      {
+        title: 'The Name of the Wind',
+        author: 'Patrick Rothfuss',
+        note: 'A retired legend narrates his own myth — and how he ruined the world.',
+      },
+      {
+        title: 'Eragon (The Inheritance Cycle)',
+        author: 'Christopher Paolini',
+        note: 'Classic dragon-rider epic built around a strict language-based magic system.',
+      },
+      {
+        title: 'Red Rising',
+        author: 'Pierce Brown',
+        note: 'Color-caste Martian dystopia blending Roman military history with brutal political warfare.',
+      },
+      {
+        title: 'The Fifth Season',
+        author: 'N.K. Jemisin',
+        note: 'Second-person geological apocalypse built on ruthless structural and sociopolitical logic.',
+      },
+      {
+        title: 'The Way of Kings',
+        author: 'Brandon Sanderson',
+        note: 'Sprawling storm-swept epic driven by broken oaths, war politics, and intricate worldbuilding.',
+      },
+    ],
+  },
+  {
+    shelf: 'Non-Fiction & Reflections',
+    books: [
+      {
+        title: 'The Secret Letters of the Monk Who Sold His Ferrari',
+        author: 'Robin Sharma',
+        note: 'Epistolary parable tracing a cross-continent search for purpose and deliberate living.',
+      },
+      {
+        title: 'The Alchemist',
+        author: 'Paulo Coelho',
+        note: 'Sparse desert fable about risk, intuition, and following an uncertain calling.',
+      },
+      {
+        title: 'The Anarchy',
+        author: 'William Dalrymple',
+        note: 'Archival history of how a single joint-stock corporation conquered Mughal India.',
+      },
+      {
+        title: 'Who We Are and How We Got Here',
+        author: 'David Reich',
+        note: 'Dense paleogenomics rewriting ancient human migration from DNA evidence.',
+      },
+      {
+        title: 'The Practicing Stoic',
+        author: 'Ward Farnsworth',
+        note: 'Curated Stoic philosophy on judgment, adversity, and detachment — minus modern fluff.',
+      },
+    ],
+  },
+  {
+    shelf: 'Technical & Math',
+    books: [
+      {
+        title: 'Statistical Rethinking',
+        author: 'Richard McElreath',
+        note: 'Bayesian modeling and causal inference built from generative models, skipping cookbook tests.',
+      },
+      {
+        title: 'Deep Learning',
+        author: 'Ian Goodfellow, Yoshua Bengio & Aaron Courville',
+        note: 'Graduate-level mathematical foundation of neural networks, optimization, and representation learning.',
+      },
+      {
+        title: 'Artificial Intelligence: A Modern Approach',
+        author: 'Stuart Russell & Peter Norvig',
+        note: 'Encyclopedic reference spanning search, logic, probabilistic reasoning, and machine learning.',
+      },
+      {
+        title: 'Fooled by Randomness',
+        author: 'Nassim Nicholas Taleb',
+        note: 'Probability, fat tails, and survivorship bias — why markets reward luck disguised as skill.',
+      },
+      {
+        title: 'The Pragmatic Programmer',
+        author: 'Andy Hunt & Dave Thomas',
+        note: 'Enduring software engineering craft focused on orthogonality, debugging, and judgment.',
+      },
+    ],
+  },
+];
+

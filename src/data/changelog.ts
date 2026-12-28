@@ -11,9 +11,23 @@ const RELEASE_BASE = 'https://github.com/Polaris000/polaris000.github.io/release
 
 export const CHANGELOG: ReleaseEntry[] = [
   {
-    version: 'v15.0.0',
+    version: 'v15.1.0',
     date: 'Dec 2026',
     current: true,
+    url: `${RELEASE_BASE}/v15.1.0`,
+    summary: 'Brand mark, Apple Photos–style gallery, curated Goodreads shelves, and layout polish.',
+    changes: [
+      'Replaced star icon with a custom single-stroke looping P brand mark and matching favicon',
+      'Refined hero headline to "Data Scientist. Writer. Serial hobbyist.", elevated the Latest Post pill, and noted citation in Ray Kurzweil\'s The Singularity Is Nearer',
+      'Redesigned Art & Photography gallery into an Apple Photos–style seamless edge-to-edge layout with hover-overlay captions and updated borderless portrait',
+      'Added 15 curated books across Fantasy & Sci-Fi, Non-Fiction & Reflections, and Technical & Math shelves from Goodreads',
+      'Fixed Education timeline grid alignment on /work and linked v15.0.0 release tag',
+    ],
+  },
+  {
+    version: 'v15.0.0',
+    date: 'Dec 2026',
+    url: `${RELEASE_BASE}/v15.0.0`,
     summary: 'Complete ground-up rebuild on Astro — returning home to polaris000.github.io.',
     changes: [
       'Migrated from legacy Jekyll to Astro with a warm off-white editorial monograph design system',
