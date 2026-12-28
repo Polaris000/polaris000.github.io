@@ -27,7 +27,7 @@ const isoDate = postDate.toISOString().slice(0, 10);
 const formattedDate = formatFullDate(postDate);
 const wordCount = (post.body ?? '').split(/\s+/).filter(Boolean).length;
 const readMinutes = Math.max(1, Math.round(wordCount / 220));
-const postUrl = new URL(`/writing/${post.id}`, SITE.url).href;
+const postUrl = new URL(`/writing/${post.id}/`, SITE.url).href;
 
 const articleSchema = {
   '@type': 'BlogPosting',

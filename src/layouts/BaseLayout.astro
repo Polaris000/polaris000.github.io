@@ -26,7 +26,10 @@ const pageTitle = title
   ? `${title} — ${SITE.name}`
   : `${SITE.name} — ${SITE.role}, ${SITE.company}`;
 
-const canonicalUrl = new URL(Astro.url.pathname, SITE.url).href;
+const normalizedPath = Astro.url.pathname.endsWith('/') || Astro.url.pathname.includes('.')
+  ? Astro.url.pathname
+  : `${Astro.url.pathname}/`;
+const canonicalUrl = new URL(normalizedPath, SITE.url).href;
 const ogImageUrl = new URL('/images/profile-cycling.jpg', SITE.url).href;
 
 const personSchema = {

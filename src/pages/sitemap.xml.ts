@@ -8,16 +8,16 @@ export const GET: APIRoute = async () => {
 
   const staticRoutes = [
     { path: '/', lastmod: today, priority: '1.0' },
-    { path: '/work', lastmod: today, priority: '0.9' },
-    { path: '/writing', lastmod: today, priority: '0.9' },
-    { path: '/personal', lastmod: today, priority: '0.7' },
-    { path: '/changelog', lastmod: today, priority: '0.5' },
+    { path: '/work/', lastmod: today, priority: '0.9' },
+    { path: '/writing/', lastmod: today, priority: '0.9' },
+    { path: '/personal/', lastmod: today, priority: '0.7' },
+    { path: '/changelog/', lastmod: today, priority: '0.5' },
   ];
 
   const postRoutes = localPosts
     .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
     .map((post) => ({
-      path: `/writing/${post.id}`,
+      path: `/writing/${post.id}/`,
       lastmod: new Date(post.data.date).toISOString().slice(0, 10),
       priority: post.data.category === "GSoC '19" ? '0.4' : '0.7',
     }));
