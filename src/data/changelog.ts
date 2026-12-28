@@ -11,9 +11,22 @@ const RELEASE_BASE = 'https://github.com/Polaris000/polaris000.github.io/release
 
 export const CHANGELOG: ReleaseEntry[] = [
   {
-    version: 'v15.1.0',
+    version: 'v15.2.0',
     date: 'Dec 2026',
     current: true,
+    url: `${RELEASE_BASE}/v15.2.0`,
+    summary: 'RSS feed, SEO, lightweight analytics, and navigation polish.',
+    changes: [
+      'Added unified /rss.xml feed covering essays and external articles',
+      'SEO pass: sitemap.xml, robots.txt, Open Graph/Twitter metadata, structured JSON-LD, and Search Console verification',
+      'Added privacy-friendly GoatCounter analytics',
+      'Added companion BlogCode repository strip, back-to-top button, and LinkedIn pill beside email in footer',
+      'Fixed section anchor scrolling under the sticky header and refined Experience copy and project metadata',
+    ],
+  },
+  {
+    version: 'v15.1.0',
+    date: 'Dec 2026',
     url: `${RELEASE_BASE}/v15.1.0`,
     summary: 'Visual polish, gallery refresh, and curated reading shelf.',
     changes: [
