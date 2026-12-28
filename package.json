@@ -10,7 +10,7 @@
     "sync:rss": "node scripts/sync-rss.mjs"
   },
   "dependencies": {
-    "astro": "^5.0.0",
+    "astro": "^7.4.7",
     "katex": "^0.16.11",
     "rehype-katex": "^7.0.1",
     "remark-math": "^6.0.0"
