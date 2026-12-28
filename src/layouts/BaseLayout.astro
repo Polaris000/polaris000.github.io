@@ -196,13 +196,20 @@ const isActive = (href: string) => {
             <p class="footer-note">
               Based in {SITE.location}. The fastest way to reach me is email or LinkedIn.
             </p>
-            <div style="margin-top: 1.5rem;">
+            <div class="footer-actions">
               <a
                 href={`mailto:${SITE.email}`}
-                class="pill-btn"
-                style="background: var(--dark-ink); color: var(--dark-bg); border-color: var(--dark-ink);"
+                class="pill-btn footer-btn-primary"
               >
                 {SITE.email} ↗
+              </a>
+              <a
+                href="https://www.linkedin.com/in/polaris000"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="pill-btn footer-btn-ghost"
+              >
+                LinkedIn ↗
               </a>
             </div>
           </div>
@@ -222,13 +229,15 @@ const isActive = (href: string) => {
             <div>
               <h3 class="footer-col-title">Elsewhere</h3>
               <ul class="footer-link-list">
-                {SITE.socials.map((s) => (
-                  <li>
-                    <a href={s.href} target="_blank" rel="noopener noreferrer">
-                      {s.label} ↗
-                    </a>
-                  </li>
-                ))}
+                {SITE.socials
+                  .filter((s) => s.label !== 'LinkedIn')
+                  .map((s) => (
+                    <li>
+                      <a href={s.href} target="_blank" rel="noopener noreferrer">
+                        {s.label} ↗
+                      </a>
+                    </li>
+                  ))}
               </ul>
             </div>
           </div>
