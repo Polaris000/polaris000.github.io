@@ -1,7 +1,5 @@
 /* ==========================================================================
    Editorial Design System — Warm Off-White Monograph
-   Inspired by Discovery Loop (warm paper, editorial serifs, hairlines)
-   and Thinking Machines (publication-first restraint, 64ch reading measure)
    ========================================================================== */
 
 :root {
@@ -958,7 +956,7 @@ a {
   background: var(--accent-soft);
 }
 
-/* Apple Photos–Style Seamless Edge-to-Edge Gallery */
+/* Seamless Edge-to-Edge Gallery */
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -1034,7 +1032,7 @@ a {
   color: #F5EFE7;
 }
 
-/* Home Off-the-Clock Apple-Style 3-photo edge-to-edge strip */
+/* Home Off-the-Clock 3-photo edge-to-edge strip */
 .mini-gallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1292,7 +1290,7 @@ a.version-pill:hover {
 }
 
 /* ==========================================================================
-   Long-form Article Reader (Thinking Machines narrow column)
+   Long-form Article Reader
    ========================================================================== */
 .article-shell {
   padding-block: clamp(3rem, 6vw, 5rem) clamp(4rem, 7vw, 6rem);
@@ -1451,7 +1449,7 @@ a.version-pill:hover {
 }
 
 /* ==========================================================================
-   Dark Ink Footer / Closing Band (Discovery Loop rhythm)
+   Dark Ink Footer / Closing Band
    ========================================================================== */
 .site-footer {
   background-color: var(--dark-bg);
