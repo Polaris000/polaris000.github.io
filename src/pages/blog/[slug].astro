@@ -1,0 +1,76 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import { getCollection } from 'astro:content';
+import { SITE } from '../../data/site';
+
+interface RedirectEntry {
+  slug: string;
+  target: string;
+  title: string;
+}
+
+export async function getStaticPaths() {
+  const entries = new Map<string, RedirectEntry>();
+
+  // 1. Active local essays with legacy /blog/* permalinks
+  const posts = await getCollection('writing');
+  for (const post of posts) {
+    const legacy = post.data.legacyPermalink?.replace(/^\/+|\/+$/g, '');
+    if (!legacy || !legacy.startsWith('blog/')) continue;
+    const slug = legacy.slice('blog/'.length);
+    if (!slug || slug.includes('/')) continue;
+    entries.set(slug, {
+      slug,
+      target: `/writing/${post.id}/`,
+      title: post.data.title,
+    });
+  }
+
+  // 2. Archived Jekyll stubs (e.g. external Medium/TDS posts)
+  const archiveDir = path.resolve(process.cwd(), 'src/content/archive');
+  if (fs.existsSync(archiveDir)) {
+    for (const file of fs.readdirSync(archiveDir)) {
+      if (!file.endsWith('.md') && !file.endsWith('.markdown')) continue;
+      const raw = fs.readFileSync(path.join(archiveDir, file), 'utf-8');
+      const permMatch = raw.match(/^permalink:\s*["']?\/?blog\/([^"'\s/]+)\/?["']?/m);
+      if (!permMatch) continue;
+      const slug = permMatch[1];
+      if (entries.has(slug)) continue;
+
+      const titleMatch = raw.match(/^title:\s*["']?(.+?)["']?\s*$/m);
+      const extMatch = raw.match(/<a\s+href="(https?:\/\/[^"]+)"[^>]*>Read More/i);
+      entries.set(slug, {
+        slug,
+        target: extMatch ? extMatch[1] : '/writing/',
+        title: titleMatch ? titleMatch[1] : 'Writing',
+      });
+    }
+  }
+
+  return Array.from(entries.values()).map((entry) => ({
+    params: { slug: entry.slug },
+    props: entry,
+  }));
+}
+
+const { target, title } = Astro.props;
+const absoluteTarget = target.startsWith('http') ? target : `${SITE.url}${target}`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting — {title}</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={absoluteTarget} />
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <script is:inline define:vars={{ target }}>
+      window.location.replace(target);
+    </script>
+  </head>
+  <body>
+    <p>Moved to <a href={target}>{title}</a>.</p>
+  </body>
+</html>
