@@ -1,0 +1,23 @@
+---
+import { SITE } from '../../data/site';
+
+const target = '/writing/';
+const absoluteTarget = `${SITE.url}${target}`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting — Writing</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={absoluteTarget} />
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <script is:inline>
+      window.location.replace('/writing/');
+    </script>
+  </head>
+  <body>
+    <p>Moved to <a href="/writing/">Writing</a>.</p>
+  </body>
+</html>
